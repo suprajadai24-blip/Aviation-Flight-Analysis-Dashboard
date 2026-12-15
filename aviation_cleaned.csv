@@ -1,0 +1,1001 @@
+Flight_ID,Flight_Date,Year,Month,Day_of_Week,Airline_Code,Airline_Name,Flight_Number,Origin_Airport,Origin_City,Destination_Airport,Destination_City,Scheduled_Departure,Actual_Departure,Departure_Delay_Minutes,Scheduled_Arrival,Actual_Arrival,Arrival_Delay_Minutes,Cancelled,Cancellation_Reason,Weather_Delay_Minutes,Air_System_Delay_Minutes,Airline_Delay_Minutes,Late_Aircraft_Delay_Minutes,Security_Delay_Minutes
+FL100001,2024-01-02,2024,1,Tuesday,B6,JetBlue Airways,6552,SEA,Seattle,DEN,Denver,08:33,08:47,14.0,12:25,12:57,32.0,0,Not Cancelled,0,0,0,7,0
+FL100002,2024-01-02,2024,1,Tuesday,NK,Spirit Airlines,9812,SFO,San Francisco,MCO,Orlando,05:36,06:18,42.0,10:22,10:28,6.0,0,Not Cancelled,0,0,0,0,0
+FL100003,2024-01-02,2024,1,Tuesday,NK,Spirit Airlines,5625,BOS,Boston,ATL,Atlanta,16:17,16:30,13.0,20:15,20:20,5.0,0,Not Cancelled,0,0,0,0,0
+FL100004,2024-01-02,2024,1,Tuesday,UA,United Airlines,7128,BOS,Boston,LAX,Los Angeles,17:17,17:20,3.0,21:03,21:00,-3.0,0,Not Cancelled,0,0,0,0,0
+FL100005,2024-01-03,2024,1,Wednesday,WN,Southwest Airlines,5986,SEA,Seattle,MCO,Orlando,18:54,19:25,31.0,22:08,22:38,30.0,0,Not Cancelled,0,0,0,0,0
+FL100006,2024-01-03,2024,1,Wednesday,AS,Alaska Airlines,4293,ORD,Chicago,BOS,Boston,22:06,21:51,-15.0,00:23,00:15,-8.0,0,Not Cancelled,0,0,0,57,0
+FL100007,2024-01-03,2024,1,Wednesday,DL,Delta Air Lines,9331,JFK,New York,DEN,Denver,13:57,15:07,70.0,16:23,17:25,62.0,0,Not Cancelled,0,0,0,0,0
+FL100008,2024-01-03,2024,1,Wednesday,AS,Alaska Airlines,9608,LAX,Los Angeles,SFO,San Francisco,19:55,20:05,10.0,00:20,00:38,18.0,0,Not Cancelled,0,0,0,62,0
+FL100009,2024-01-03,2024,1,Wednesday,UA,United Airlines,3172,SFO,San Francisco,DFW,Dallas/Fort Worth,17:53,18:08,15.0,19:25,19:29,4.0,0,Not Cancelled,0,0,0,0,0
+FL100010,2024-01-04,2024,1,Thursday,AA,American Airlines,8966,MCO,Orlando,DFW,Dallas/Fort Worth,09:59,10:19,20.0,11:35,12:08,33.0,0,Not Cancelled,0,0,69,0,0
+FL100011,2024-01-05,2024,1,Friday,AA,American Airlines,4566,ORD,Chicago,LAX,Los Angeles,20:12,21:04,52.0,23:08,23:35,27.0,0,Not Cancelled,0,0,0,0,0
+FL100012,2024-01-05,2024,1,Friday,AS,Alaska Airlines,7424,JFK,New York,MCO,Orlando,05:57,06:17,20.0,10:29,10:34,5.0,0,Not Cancelled,0,0,0,76,0
+FL100013,2024-01-06,2024,1,Saturday,AA,American Airlines,5218,ATL,Atlanta,SEA,Seattle,15:46,15:31,-15.0,19:48,19:39,-9.0,0,Not Cancelled,0,0,0,0,0
+FL100014,2024-01-06,2024,1,Saturday,DL,Delta Air Lines,7692,SEA,Seattle,LAX,Los Angeles,21:55,22:31,36.0,01:40,02:22,42.0,0,Not Cancelled,85,0,0,17,0
+FL100015,2024-01-06,2024,1,Saturday,DL,Delta Air Lines,8727,LAX,Los Angeles,DEN,Denver,16:51,16:45,-6.0,20:22,20:13,-9.0,0,Not Cancelled,0,0,78,61,0
+FL100016,2024-01-07,2024,1,Sunday,AA,American Airlines,4293,LAX,Los Angeles,DFW,Dallas/Fort Worth,21:52,22:02,10.0,23:35,23:58,23.0,0,Not Cancelled,0,0,0,0,0
+FL100017,2024-01-07,2024,1,Sunday,DL,Delta Air Lines,7036,JFK,New York,DEN,Denver,06:00,05:45,-15.0,08:39,08:18,-21.0,0,Not Cancelled,0,0,31,0,0
+FL100018,2024-01-08,2024,1,Monday,B6,JetBlue Airways,5122,DEN,Denver,DFW,Dallas/Fort Worth,14:35,14:59,24.0,16:10,16:20,10.0,0,Not Cancelled,0,16,0,0,0
+FL100019,2024-01-08,2024,1,Monday,AA,American Airlines,8009,JFK,New York,DFW,Dallas/Fort Worth,19:03,18:54,-9.0,23:31,23:36,5.0,0,Not Cancelled,65,0,0,0,0
+FL100020,2024-01-08,2024,1,Monday,AS,Alaska Airlines,1996,SEA,Seattle,SFO,San Francisco,16:33,16:36,3.0,20:59,20:48,-11.0,0,Not Cancelled,11,0,83,0,0
+FL100021,2024-01-09,2024,1,Tuesday,AS,Alaska Airlines,7317,ORD,Chicago,DFW,Dallas/Fort Worth,20:50,20:44,-6.0,23:10,23:21,11.0,0,Not Cancelled,0,0,0,0,0
+FL100022,2024-01-09,2024,1,Tuesday,UA,United Airlines,5993,DFW,Dallas/Fort Worth,ATL,Atlanta,13:19,14:11,52.0,15:48,16:41,53.0,0,Not Cancelled,0,0,0,0,0
+FL100023,2024-01-09,2024,1,Tuesday,AA,American Airlines,4568,ORD,Chicago,JFK,New York,17:17,18:12,55.0,19:52,20:15,23.0,0,Not Cancelled,0,0,0,0,0
+FL100024,2024-01-09,2024,1,Tuesday,WN,Southwest Airlines,3761,DFW,Dallas/Fort Worth,ORD,Chicago,12:33,12:39,6.0,17:34,17:40,6.0,0,Not Cancelled,0,0,0,0,0
+FL100025,2024-01-10,2024,1,Wednesday,AA,American Airlines,7045,ORD,Chicago,JFK,New York,20:41,20:50,9.0,00:00,00:00,0.0,0,Not Cancelled,0,0,0,40,0
+FL100026,2024-01-10,2024,1,Wednesday,UA,United Airlines,3539,SFO,San Francisco,DFW,Dallas/Fort Worth,07:09,07:06,-3.0,11:38,11:44,6.0,0,Not Cancelled,0,0,0,0,0
+FL100027,2024-01-11,2024,1,Thursday,F9,Frontier Airlines,425,DFW,Dallas/Fort Worth,DEN,Denver,09:34,10:16,42.0,12:43,13:40,57.0,0,Not Cancelled,0,0,0,0,0
+FL100028,2024-01-12,2024,1,Friday,F9,Frontier Airlines,9486,SEA,Seattle,ORD,Chicago,06:44,06:51,7.0,10:57,10:59,2.0,0,Not Cancelled,0,0,0,0,37
+FL100029,2024-01-12,2024,1,Friday,B6,JetBlue Airways,4533,DEN,Denver,SEA,Seattle,17:38,17:39,1.0,21:07,21:18,11.0,0,Not Cancelled,39,0,0,0,0
+FL100030,2024-01-12,2024,1,Friday,DL,Delta Air Lines,1731,MCO,Orlando,ORD,Chicago,09:11,09:36,25.0,11:37,12:01,24.0,0,Not Cancelled,0,77,0,0,0
+FL100031,2024-01-13,2024,1,Saturday,WN,Southwest Airlines,2334,SEA,Seattle,LAX,Los Angeles,10:42,10:34,-8.0,15:40,15:36,-4.0,0,Not Cancelled,14,0,0,0,0
+FL100032,2024-01-13,2024,1,Saturday,B6,JetBlue Airways,8315,DEN,Denver,JFK,New York,20:03,20:13,10.0,00:18,00:22,4.0,0,Not Cancelled,0,0,0,17,0
+FL100033,2024-01-14,2024,1,Sunday,UA,United Airlines,3382,JFK,New York,DEN,Denver,11:28,11:13,-15.0,15:59,15:35,-24.0,0,Not Cancelled,0,0,0,11,0
+FL100034,2024-01-14,2024,1,Sunday,WN,Southwest Airlines,2886,DFW,Dallas/Fort Worth,ORD,Chicago,07:37,,,12:53,,,1,National Air System,0,0,0,0,0
+FL100035,2024-01-14,2024,1,Sunday,AA,American Airlines,4923,ATL,Atlanta,LAX,Los Angeles,05:22,06:16,54.0,07:40,08:07,27.0,0,Not Cancelled,0,0,0,0,0
+FL100036,2024-01-14,2024,1,Sunday,DL,Delta Air Lines,383,BOS,Boston,ATL,Atlanta,09:04,09:23,19.0,10:42,10:47,5.0,0,Not Cancelled,0,0,0,88,0
+FL100037,2024-01-15,2024,1,Monday,WN,Southwest Airlines,5645,MCO,Orlando,SFO,San Francisco,21:27,22:07,40.0,01:10,02:01,51.0,0,Not Cancelled,15,0,0,0,0
+FL100038,2024-01-16,2024,1,Tuesday,AA,American Airlines,500,DFW,Dallas/Fort Worth,SFO,San Francisco,14:52,14:39,-13.0,17:30,17:24,-6.0,0,Not Cancelled,0,0,0,0,0
+FL100039,2024-01-16,2024,1,Tuesday,AA,American Airlines,8371,DEN,Denver,ORD,Chicago,22:54,23:07,13.0,02:00,02:10,10.0,0,Not Cancelled,0,0,0,0,0
+FL100040,2024-01-16,2024,1,Tuesday,AS,Alaska Airlines,4348,DFW,Dallas/Fort Worth,LAX,Los Angeles,08:52,08:37,-15.0,11:06,11:19,13.0,0,Not Cancelled,0,0,0,0,0
+FL100041,2024-01-16,2024,1,Tuesday,F9,Frontier Airlines,2260,ORD,Chicago,DEN,Denver,11:19,11:29,10.0,14:15,13:54,-21.0,0,Not Cancelled,0,61,0,85,0
+FL100042,2024-01-17,2024,1,Wednesday,WN,Southwest Airlines,4598,DEN,Denver,SFO,San Francisco,07:56,08:20,24.0,10:51,11:26,35.0,0,Not Cancelled,0,0,0,0,0
+FL100043,2024-01-17,2024,1,Wednesday,AS,Alaska Airlines,1837,ORD,Chicago,SEA,Seattle,12:10,12:13,3.0,14:54,14:43,-11.0,0,Not Cancelled,0,0,0,0,0
+FL100044,2024-01-17,2024,1,Wednesday,F9,Frontier Airlines,3270,JFK,New York,ATL,Atlanta,15:08,14:53,-15.0,19:32,19:27,-5.0,0,Not Cancelled,0,0,0,0,0
+FL100045,2024-01-17,2024,1,Wednesday,AA,American Airlines,1394,DFW,Dallas/Fort Worth,LAX,Los Angeles,19:32,19:17,-15.0,23:18,23:00,-18.0,0,Not Cancelled,0,0,0,0,0
+FL100046,2024-01-19,2024,1,Friday,UA,United Airlines,6720,MCO,Orlando,ATL,Atlanta,11:37,11:22,-15.0,14:52,14:27,-25.0,0,Not Cancelled,56,0,0,0,0
+FL100047,2024-01-19,2024,1,Friday,UA,United Airlines,9762,SEA,Seattle,LAX,Los Angeles,18:53,19:11,18.0,20:36,21:11,35.0,0,Not Cancelled,0,0,0,0,0
+FL100048,2024-01-19,2024,1,Friday,AA,American Airlines,4904,SEA,Seattle,DEN,Denver,16:16,17:13,57.0,19:56,21:10,74.0,0,Not Cancelled,0,0,0,0,0
+FL100049,2024-01-20,2024,1,Saturday,B6,JetBlue Airways,1076,DFW,Dallas/Fort Worth,LAX,Los Angeles,10:15,10:59,44.0,12:14,12:51,37.0,0,Not Cancelled,0,0,0,0,0
+FL100050,2024-01-20,2024,1,Saturday,UA,United Airlines,833,SEA,Seattle,LAX,Los Angeles,21:25,21:10,-15.0,00:00,23:53,-7.0,0,Not Cancelled,0,25,0,0,0
+FL100051,2024-01-20,2024,1,Saturday,UA,United Airlines,8337,MCO,Orlando,DEN,Denver,12:48,13:28,40.0,15:48,16:15,27.0,0,Not Cancelled,0,0,0,0,0
+FL100052,2024-01-20,2024,1,Saturday,AA,American Airlines,3545,DFW,Dallas/Fort Worth,LAX,Los Angeles,07:43,08:12,29.0,09:34,10:30,56.0,0,Not Cancelled,0,0,0,0,0
+FL100053,2024-01-21,2024,1,Sunday,AA,American Airlines,3030,SEA,Seattle,SFO,San Francisco,22:19,22:04,-15.0,01:13,00:48,-25.0,0,Not Cancelled,0,0,0,0,7
+FL100054,2024-01-21,2024,1,Sunday,NK,Spirit Airlines,1109,ORD,Chicago,MCO,Orlando,21:26,21:32,6.0,23:49,00:00,11.0,0,Not Cancelled,0,37,0,0,0
+FL100055,2024-01-22,2024,1,Monday,AA,American Airlines,6670,SEA,Seattle,ATL,Atlanta,05:53,06:26,33.0,10:44,10:55,11.0,0,Not Cancelled,0,0,61,0,0
+FL100056,2024-01-23,2024,1,Tuesday,DL,Delta Air Lines,722,LAX,Los Angeles,ORD,Chicago,21:14,21:29,15.0,02:08,01:43,-25.0,0,Not Cancelled,31,0,0,0,0
+FL100057,2024-01-24,2024,1,Wednesday,DL,Delta Air Lines,9050,MCO,Orlando,SEA,Seattle,22:03,21:48,-15.0,23:19,23:03,-16.0,0,Not Cancelled,0,0,0,0,0
+FL100058,2024-01-24,2024,1,Wednesday,UA,United Airlines,2162,DFW,Dallas/Fort Worth,JFK,New York,19:55,20:16,21.0,23:43,00:30,47.0,0,Not Cancelled,40,0,0,0,0
+FL100059,2024-01-25,2024,1,Thursday,WN,Southwest Airlines,783,ORD,Chicago,DFW,Dallas/Fort Worth,09:35,09:20,-15.0,13:33,13:14,-19.0,0,Not Cancelled,0,0,0,0,0
+FL100060,2024-01-25,2024,1,Thursday,UA,United Airlines,7034,DEN,Denver,SFO,San Francisco,16:21,16:22,1.0,19:12,19:27,15.0,0,Not Cancelled,0,0,0,0,0
+FL100061,2024-01-25,2024,1,Thursday,AA,American Airlines,3606,DEN,Denver,DFW,Dallas/Fort Worth,14:41,15:15,34.0,17:55,18:37,42.0,0,Not Cancelled,0,0,0,0,0
+FL100062,2024-01-26,2024,1,Friday,DL,Delta Air Lines,6989,ORD,Chicago,ATL,Atlanta,16:09,16:11,2.0,20:45,20:48,3.0,0,Not Cancelled,0,0,31,45,0
+FL100063,2024-01-27,2024,1,Saturday,AS,Alaska Airlines,493,ORD,Chicago,SFO,San Francisco,16:05,15:54,-11.0,18:56,18:50,-6.0,0,Not Cancelled,0,0,0,0,0
+FL100064,2024-01-28,2024,1,Sunday,WN,Southwest Airlines,8626,DFW,Dallas/Fort Worth,JFK,New York,16:30,16:56,26.0,18:01,18:00,-1.0,0,Not Cancelled,0,0,0,0,0
+FL100065,2024-01-29,2024,1,Monday,WN,Southwest Airlines,3166,SEA,Seattle,SFO,San Francisco,14:15,14:43,28.0,17:04,17:18,14.0,0,Not Cancelled,0,0,0,44,0
+FL100066,2024-01-30,2024,1,Tuesday,WN,Southwest Airlines,7587,JFK,New York,ORD,Chicago,17:25,18:01,36.0,19:44,20:21,37.0,0,Not Cancelled,0,0,0,0,0
+FL100067,2024-01-30,2024,1,Tuesday,B6,JetBlue Airways,9362,MCO,Orlando,SEA,Seattle,14:28,15:00,32.0,17:20,17:39,19.0,0,Not Cancelled,0,0,0,0,0
+FL100068,2024-01-31,2024,1,Wednesday,AA,American Airlines,5400,SEA,Seattle,ORD,Chicago,05:17,05:50,33.0,07:30,07:56,26.0,0,Not Cancelled,0,0,0,0,0
+FL100069,2024-01-31,2024,1,Wednesday,UA,United Airlines,3406,DFW,Dallas/Fort Worth,SEA,Seattle,05:38,06:02,24.0,07:31,07:51,20.0,0,Not Cancelled,0,0,0,0,0
+FL100070,2024-01-31,2024,1,Wednesday,WN,Southwest Airlines,3194,ATL,Atlanta,DFW,Dallas/Fort Worth,22:14,22:25,11.0,03:40,04:23,43.0,0,Not Cancelled,0,0,16,0,0
+FL100071,2024-01-31,2024,1,Wednesday,DL,Delta Air Lines,6894,LAX,Los Angeles,ATL,Atlanta,21:21,21:25,4.0,23:08,23:07,-1.0,0,Not Cancelled,0,0,0,0,0
+FL100072,2024-02-01,2024,2,Thursday,AS,Alaska Airlines,157,LAX,Los Angeles,MCO,Orlando,15:32,15:27,-5.0,19:47,20:11,24.0,0,Not Cancelled,0,11,0,0,0
+FL100073,2024-02-01,2024,2,Thursday,UA,United Airlines,1554,DEN,Denver,MCO,Orlando,08:08,07:53,-15.0,12:25,12:19,-6.0,0,Not Cancelled,0,0,14,0,0
+FL100074,2024-02-01,2024,2,Thursday,B6,JetBlue Airways,6506,SEA,Seattle,BOS,Boston,19:03,18:51,-12.0,22:55,23:17,22.0,0,Not Cancelled,0,0,0,0,0
+FL100075,2024-02-02,2024,2,Friday,AS,Alaska Airlines,354,JFK,New York,DEN,Denver,07:34,07:28,-6.0,12:41,12:20,-21.0,0,Not Cancelled,0,0,0,0,0
+FL100076,2024-02-02,2024,2,Friday,UA,United Airlines,2967,SEA,Seattle,ATL,Atlanta,11:47,11:59,12.0,13:03,13:16,13.0,0,Not Cancelled,0,0,0,0,0
+FL100077,2024-02-02,2024,2,Friday,NK,Spirit Airlines,6511,DFW,Dallas/Fort Worth,BOS,Boston,10:56,11:44,48.0,13:27,14:01,34.0,0,Not Cancelled,0,0,0,62,0
+FL100078,2024-02-02,2024,2,Friday,WN,Southwest Airlines,2575,MCO,Orlando,JFK,New York,05:13,05:17,4.0,07:14,07:20,6.0,0,Not Cancelled,0,0,0,0,0
+FL100079,2024-02-02,2024,2,Friday,AS,Alaska Airlines,9313,DEN,Denver,ORD,Chicago,19:31,19:56,25.0,23:13,23:56,43.0,0,Not Cancelled,0,0,0,42,0
+FL100080,2024-02-03,2024,2,Saturday,DL,Delta Air Lines,9749,LAX,Los Angeles,SEA,Seattle,14:10,14:38,28.0,18:07,18:29,22.0,0,Not Cancelled,0,48,55,88,0
+FL100081,2024-02-03,2024,2,Saturday,UA,United Airlines,432,LAX,Los Angeles,BOS,Boston,10:41,10:41,0.0,15:44,16:06,22.0,0,Not Cancelled,0,0,0,0,0
+FL100082,2024-02-03,2024,2,Saturday,WN,Southwest Airlines,1824,MCO,Orlando,DEN,Denver,14:07,14:26,19.0,16:58,17:07,9.0,0,Not Cancelled,0,0,0,70,0
+FL100083,2024-02-03,2024,2,Saturday,AA,American Airlines,9082,DEN,Denver,SEA,Seattle,05:00,05:01,1.0,07:15,07:04,-11.0,0,Not Cancelled,0,0,0,0,0
+FL100084,2024-02-03,2024,2,Saturday,UA,United Airlines,421,DEN,Denver,MCO,Orlando,12:51,13:29,38.0,18:01,18:22,21.0,0,Not Cancelled,0,0,0,82,0
+FL100085,2024-02-04,2024,2,Sunday,NK,Spirit Airlines,4917,ORD,Chicago,JFK,New York,14:21,14:49,28.0,18:27,18:50,23.0,0,Not Cancelled,0,46,0,0,0
+FL100086,2024-02-04,2024,2,Sunday,WN,Southwest Airlines,9498,ORD,Chicago,SFO,San Francisco,11:06,10:51,-15.0,15:36,15:25,-11.0,0,Not Cancelled,0,0,0,0,0
+FL100087,2024-02-04,2024,2,Sunday,AA,American Airlines,5926,DFW,Dallas/Fort Worth,ORD,Chicago,19:56,20:07,11.0,23:04,22:56,-8.0,0,Not Cancelled,0,0,0,11,0
+FL100088,2024-02-04,2024,2,Sunday,DL,Delta Air Lines,3129,DFW,Dallas/Fort Worth,BOS,Boston,09:29,10:11,42.0,12:38,13:18,40.0,0,Not Cancelled,0,0,0,60,0
+FL100089,2024-02-04,2024,2,Sunday,DL,Delta Air Lines,162,DEN,Denver,BOS,Boston,07:28,07:26,-2.0,10:22,10:17,-5.0,0,Not Cancelled,0,26,0,0,0
+FL100090,2024-02-04,2024,2,Sunday,AA,American Airlines,3994,LAX,Los Angeles,BOS,Boston,14:29,14:47,18.0,18:55,19:33,38.0,0,Not Cancelled,0,0,0,0,0
+FL100091,2024-02-04,2024,2,Sunday,NK,Spirit Airlines,5464,ORD,Chicago,SEA,Seattle,20:58,21:24,26.0,23:06,23:23,17.0,0,Not Cancelled,0,0,0,0,0
+FL100092,2024-02-04,2024,2,Sunday,UA,United Airlines,901,ORD,Chicago,ATL,Atlanta,11:45,11:30,-15.0,17:08,17:08,0.0,0,Not Cancelled,0,0,53,28,0
+FL100093,2024-02-05,2024,2,Monday,DL,Delta Air Lines,5329,SEA,Seattle,ORD,Chicago,05:50,06:04,14.0,07:49,08:12,23.0,0,Not Cancelled,0,0,57,0,0
+FL100094,2024-02-05,2024,2,Monday,WN,Southwest Airlines,4099,DEN,Denver,JFK,New York,22:27,22:12,-15.0,01:39,01:20,-19.0,0,Not Cancelled,0,0,0,49,0
+FL100095,2024-02-05,2024,2,Monday,AA,American Airlines,3325,BOS,Boston,MCO,Orlando,12:59,,,15:34,,,1,Weather,0,0,0,0,0
+FL100096,2024-02-06,2024,2,Tuesday,DL,Delta Air Lines,9724,SEA,Seattle,LAX,Los Angeles,08:06,08:34,28.0,12:04,12:52,48.0,0,Not Cancelled,0,0,0,0,0
+FL100097,2024-02-06,2024,2,Tuesday,B6,JetBlue Airways,8946,DFW,Dallas/Fort Worth,JFK,New York,16:04,16:24,20.0,20:12,20:30,18.0,0,Not Cancelled,0,0,0,0,0
+FL100098,2024-02-07,2024,2,Wednesday,WN,Southwest Airlines,6970,ORD,Chicago,DFW,Dallas/Fort Worth,10:45,10:43,-2.0,15:54,16:09,15.0,0,Not Cancelled,0,11,0,0,0
+FL100099,2024-02-07,2024,2,Wednesday,F9,Frontier Airlines,5948,DFW,Dallas/Fort Worth,MCO,Orlando,21:52,22:18,26.0,02:28,03:03,35.0,0,Not Cancelled,0,0,0,0,0
+FL100100,2024-02-08,2024,2,Thursday,WN,Southwest Airlines,4790,DEN,Denver,LAX,Los Angeles,10:17,10:21,4.0,12:35,12:44,9.0,0,Not Cancelled,0,0,0,0,0
+FL100101,2024-02-08,2024,2,Thursday,UA,United Airlines,796,ORD,Chicago,ATL,Atlanta,14:54,15:00,6.0,17:01,17:10,9.0,0,Not Cancelled,0,0,0,35,0
+FL100102,2024-02-08,2024,2,Thursday,B6,JetBlue Airways,3143,DFW,Dallas/Fort Worth,BOS,Boston,14:46,15:13,27.0,19:47,20:19,32.0,0,Not Cancelled,0,0,0,0,0
+FL100103,2024-02-08,2024,2,Thursday,NK,Spirit Airlines,203,ATL,Atlanta,DEN,Denver,09:21,09:17,-4.0,12:40,12:51,11.0,0,Not Cancelled,0,49,0,21,0
+FL100104,2024-02-09,2024,2,Friday,B6,JetBlue Airways,3723,LAX,Los Angeles,ATL,Atlanta,13:59,14:11,12.0,15:38,15:26,-12.0,0,Not Cancelled,0,0,6,0,0
+FL100105,2024-02-09,2024,2,Friday,F9,Frontier Airlines,4788,SEA,Seattle,ATL,Atlanta,06:57,07:05,8.0,11:42,11:52,10.0,0,Not Cancelled,0,0,0,0,0
+FL100106,2024-02-09,2024,2,Friday,B6,JetBlue Airways,6150,ORD,Chicago,JFK,New York,16:35,16:20,-15.0,20:35,20:20,-15.0,0,Not Cancelled,0,0,0,0,0
+FL100107,2024-02-09,2024,2,Friday,AS,Alaska Airlines,3613,MCO,Orlando,ATL,Atlanta,18:38,18:23,-15.0,19:59,19:46,-13.0,0,Not Cancelled,0,17,0,0,0
+FL100108,2024-02-10,2024,2,Saturday,AA,American Airlines,2618,ORD,Chicago,MCO,Orlando,22:06,22:51,45.0,02:40,03:38,58.0,0,Not Cancelled,0,0,0,0,0
+FL100109,2024-02-11,2024,2,Sunday,B6,JetBlue Airways,7128,BOS,Boston,LAX,Los Angeles,10:51,11:11,20.0,14:40,14:46,6.0,0,Not Cancelled,0,0,0,0,0
+FL100110,2024-02-11,2024,2,Sunday,UA,United Airlines,1604,DEN,Denver,ORD,Chicago,10:08,09:53,-15.0,13:59,13:34,-25.0,0,Not Cancelled,0,0,0,24,0
+FL100111,2024-02-11,2024,2,Sunday,WN,Southwest Airlines,1341,JFK,New York,ATL,Atlanta,14:52,14:37,-15.0,19:47,19:53,6.0,0,Not Cancelled,0,0,82,0,0
+FL100112,2024-02-12,2024,2,Monday,WN,Southwest Airlines,6991,SEA,Seattle,LAX,Los Angeles,17:28,17:30,2.0,20:49,20:29,-20.0,0,Not Cancelled,0,21,0,0,0
+FL100113,2024-02-12,2024,2,Monday,F9,Frontier Airlines,5899,ATL,Atlanta,DEN,Denver,22:51,23:43,52.0,02:03,02:10,7.0,0,Not Cancelled,0,17,75,0,0
+FL100114,2024-02-12,2024,2,Monday,F9,Frontier Airlines,8706,BOS,Boston,MCO,Orlando,05:27,,,09:19,,,1,Weather,0,0,0,0,0
+FL100115,2024-02-13,2024,2,Tuesday,DL,Delta Air Lines,7414,ORD,Chicago,DEN,Denver,09:17,09:50,33.0,11:22,11:54,32.0,0,Not Cancelled,0,0,0,67,0
+FL100116,2024-02-13,2024,2,Tuesday,B6,JetBlue Airways,9024,LAX,Los Angeles,JFK,New York,09:43,10:02,19.0,11:36,12:01,25.0,0,Not Cancelled,0,0,0,0,0
+FL100117,2024-02-13,2024,2,Tuesday,B6,JetBlue Airways,6676,SFO,San Francisco,ATL,Atlanta,09:35,09:57,22.0,14:25,14:40,15.0,0,Not Cancelled,0,68,0,0,0
+FL100118,2024-02-13,2024,2,Tuesday,DL,Delta Air Lines,8429,SFO,San Francisco,DFW,Dallas/Fort Worth,13:20,13:05,-15.0,15:29,15:04,-25.0,0,Not Cancelled,0,0,21,0,0
+FL100119,2024-02-13,2024,2,Tuesday,AA,American Airlines,1774,ATL,Atlanta,DEN,Denver,20:42,21:12,30.0,00:05,00:12,7.0,0,Not Cancelled,0,0,0,33,0
+FL100120,2024-02-13,2024,2,Tuesday,AA,American Airlines,5352,MCO,Orlando,ATL,Atlanta,05:33,05:32,-1.0,07:56,07:53,-3.0,0,Not Cancelled,51,0,0,0,0
+FL100121,2024-02-14,2024,2,Wednesday,B6,JetBlue Airways,9449,SFO,San Francisco,SEA,Seattle,19:41,20:13,32.0,21:54,21:57,3.0,0,Not Cancelled,0,0,77,0,0
+FL100122,2024-02-14,2024,2,Wednesday,UA,United Airlines,7908,BOS,Boston,MCO,Orlando,16:07,15:53,-14.0,19:54,19:50,-4.0,0,Not Cancelled,63,0,0,0,0
+FL100123,2024-02-14,2024,2,Wednesday,F9,Frontier Airlines,4090,LAX,Los Angeles,BOS,Boston,16:04,16:23,19.0,20:43,20:52,9.0,0,Not Cancelled,0,0,0,0,0
+FL100124,2024-02-14,2024,2,Wednesday,UA,United Airlines,9269,SFO,San Francisco,DEN,Denver,17:12,17:26,14.0,20:19,20:32,13.0,0,Not Cancelled,0,0,0,29,0
+FL100125,2024-02-14,2024,2,Wednesday,F9,Frontier Airlines,3193,LAX,Los Angeles,MCO,Orlando,07:04,07:15,11.0,08:54,09:07,13.0,0,Not Cancelled,0,0,0,42,0
+FL100126,2024-02-15,2024,2,Thursday,UA,United Airlines,331,MCO,Orlando,LAX,Los Angeles,18:26,18:42,16.0,20:43,21:01,18.0,0,Not Cancelled,0,35,0,74,0
+FL100127,2024-02-15,2024,2,Thursday,AS,Alaska Airlines,7985,MCO,Orlando,ATL,Atlanta,09:27,09:22,-5.0,11:23,11:30,7.0,0,Not Cancelled,0,0,0,0,0
+FL100128,2024-02-16,2024,2,Friday,AA,American Airlines,4179,BOS,Boston,ATL,Atlanta,14:17,14:08,-9.0,19:17,19:06,-11.0,0,Not Cancelled,0,0,0,0,0
+FL100129,2024-02-16,2024,2,Friday,WN,Southwest Airlines,439,JFK,New York,LAX,Los Angeles,17:11,17:55,44.0,19:47,20:21,34.0,0,Not Cancelled,0,0,0,0,0
+FL100130,2024-02-16,2024,2,Friday,AS,Alaska Airlines,2120,SEA,Seattle,ORD,Chicago,15:52,16:18,26.0,18:42,19:06,24.0,0,Not Cancelled,0,0,0,0,0
+FL100131,2024-02-16,2024,2,Friday,NK,Spirit Airlines,812,ORD,Chicago,ATL,Atlanta,10:48,10:43,-5.0,12:21,11:56,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100132,2024-02-17,2024,2,Saturday,AS,Alaska Airlines,9967,LAX,Los Angeles,BOS,Boston,12:07,12:22,15.0,15:15,15:38,23.0,0,Not Cancelled,0,0,78,0,0
+FL100133,2024-02-17,2024,2,Saturday,AA,American Airlines,8491,SEA,Seattle,SFO,San Francisco,13:34,13:23,-11.0,18:42,18:40,-2.0,0,Not Cancelled,0,0,0,0,0
+FL100134,2024-02-17,2024,2,Saturday,UA,United Airlines,9301,ATL,Atlanta,JFK,New York,05:44,05:29,-15.0,08:43,08:43,0.0,0,Not Cancelled,0,0,0,0,0
+FL100135,2024-02-17,2024,2,Saturday,AA,American Airlines,1901,SEA,Seattle,BOS,Boston,18:04,18:36,32.0,22:05,22:06,1.0,0,Not Cancelled,0,0,0,0,0
+FL100136,2024-02-18,2024,2,Sunday,AA,American Airlines,8040,ATL,Atlanta,BOS,Boston,06:47,06:32,-15.0,08:48,08:33,-15.0,0,Not Cancelled,0,0,0,0,0
+FL100137,2024-02-18,2024,2,Sunday,WN,Southwest Airlines,5680,JFK,New York,BOS,Boston,13:15,13:42,27.0,15:06,15:05,-1.0,0,Not Cancelled,0,72,0,0,0
+FL100138,2024-02-18,2024,2,Sunday,B6,JetBlue Airways,3028,LAX,Los Angeles,DEN,Denver,16:47,16:52,5.0,21:08,21:27,19.0,0,Not Cancelled,0,0,0,0,0
+FL100139,2024-02-19,2024,2,Monday,B6,JetBlue Airways,6721,LAX,Los Angeles,MCO,Orlando,06:26,06:32,6.0,07:57,07:42,-15.0,0,Not Cancelled,0,0,0,0,0
+FL100140,2024-02-19,2024,2,Monday,AS,Alaska Airlines,9524,LAX,Los Angeles,JFK,New York,22:55,23:06,11.0,02:04,01:58,-6.0,0,Not Cancelled,0,26,0,0,0
+FL100141,2024-02-19,2024,2,Monday,B6,JetBlue Airways,4658,LAX,Los Angeles,SEA,Seattle,11:47,12:12,25.0,14:22,14:48,26.0,0,Not Cancelled,0,0,0,10,0
+FL100142,2024-02-20,2024,2,Tuesday,AS,Alaska Airlines,389,LAX,Los Angeles,MCO,Orlando,05:17,05:02,-15.0,06:36,06:18,-18.0,0,Not Cancelled,79,35,0,0,0
+FL100143,2024-02-20,2024,2,Tuesday,AA,American Airlines,8439,LAX,Los Angeles,DFW,Dallas/Fort Worth,16:51,17:15,24.0,20:21,20:28,7.0,0,Not Cancelled,0,0,27,0,0
+FL100144,2024-02-21,2024,2,Wednesday,DL,Delta Air Lines,1961,JFK,New York,LAX,Los Angeles,15:02,15:07,5.0,20:22,20:42,20.0,0,Not Cancelled,0,0,0,0,0
+FL100145,2024-02-21,2024,2,Wednesday,WN,Southwest Airlines,1907,SEA,Seattle,DFW,Dallas/Fort Worth,16:31,16:16,-15.0,18:03,18:08,5.0,0,Not Cancelled,0,0,0,0,0
+FL100146,2024-02-21,2024,2,Wednesday,AS,Alaska Airlines,6206,JFK,New York,DEN,Denver,18:31,18:28,-3.0,23:14,23:25,11.0,0,Not Cancelled,0,0,0,0,0
+FL100147,2024-02-21,2024,2,Wednesday,AA,American Airlines,8008,SFO,San Francisco,ORD,Chicago,13:33,14:13,40.0,17:05,17:48,43.0,0,Not Cancelled,0,0,0,0,0
+FL100148,2024-02-21,2024,2,Wednesday,UA,United Airlines,7949,MCO,Orlando,SEA,Seattle,19:52,20:38,46.0,00:11,00:45,34.0,0,Not Cancelled,0,0,0,0,0
+FL100149,2024-02-21,2024,2,Wednesday,WN,Southwest Airlines,8691,BOS,Boston,SEA,Seattle,11:39,12:01,22.0,13:18,13:31,13.0,0,Not Cancelled,0,0,44,0,0
+FL100150,2024-02-21,2024,2,Wednesday,AA,American Airlines,8847,DFW,Dallas/Fort Worth,LAX,Los Angeles,14:48,14:33,-15.0,19:44,19:24,-20.0,0,Not Cancelled,0,0,0,0,0
+FL100151,2024-02-21,2024,2,Wednesday,UA,United Airlines,1370,SEA,Seattle,DEN,Denver,07:51,08:09,18.0,09:08,09:25,17.0,0,Not Cancelled,59,0,0,0,0
+FL100152,2024-02-22,2024,2,Thursday,NK,Spirit Airlines,3074,DEN,Denver,JFK,New York,16:09,16:42,33.0,21:15,21:36,21.0,0,Not Cancelled,0,0,0,0,0
+FL100153,2024-02-22,2024,2,Thursday,WN,Southwest Airlines,7228,DFW,Dallas/Fort Worth,BOS,Boston,09:42,10:04,22.0,13:44,13:49,5.0,0,Not Cancelled,0,0,70,0,0
+FL100154,2024-02-22,2024,2,Thursday,DL,Delta Air Lines,3968,SEA,Seattle,BOS,Boston,17:32,17:53,21.0,20:13,20:36,23.0,0,Not Cancelled,0,0,0,65,0
+FL100155,2024-02-22,2024,2,Thursday,AS,Alaska Airlines,7187,ATL,Atlanta,ORD,Chicago,19:25,19:35,10.0,20:41,21:08,27.0,0,Not Cancelled,0,0,0,0,0
+FL100156,2024-02-23,2024,2,Friday,DL,Delta Air Lines,4602,MCO,Orlando,DFW,Dallas/Fort Worth,20:27,20:27,0.0,00:17,00:25,8.0,0,Not Cancelled,0,0,0,0,0
+FL100157,2024-02-23,2024,2,Friday,AS,Alaska Airlines,4568,SEA,Seattle,SFO,San Francisco,21:43,21:29,-14.0,23:20,23:41,21.0,0,Not Cancelled,98,0,0,59,0
+FL100158,2024-02-24,2024,2,Saturday,DL,Delta Air Lines,367,BOS,Boston,DEN,Denver,07:12,06:57,-15.0,11:02,10:43,-19.0,0,Not Cancelled,0,0,0,0,0
+FL100159,2024-02-24,2024,2,Saturday,WN,Southwest Airlines,6121,SFO,San Francisco,DFW,Dallas/Fort Worth,07:29,07:42,13.0,12:01,11:42,-19.0,0,Not Cancelled,0,0,0,0,0
+FL100160,2024-02-24,2024,2,Saturday,UA,United Airlines,8652,MCO,Orlando,ATL,Atlanta,21:40,,,00:03,,,1,National Air System,0,0,0,0,0
+FL100161,2024-02-24,2024,2,Saturday,DL,Delta Air Lines,8204,DFW,Dallas/Fort Worth,LAX,Los Angeles,11:51,12:06,15.0,14:06,14:09,3.0,0,Not Cancelled,0,0,0,0,0
+FL100162,2024-02-25,2024,2,Sunday,NK,Spirit Airlines,3445,MCO,Orlando,ORD,Chicago,05:28,05:13,-15.0,07:39,07:23,-16.0,0,Not Cancelled,0,0,0,0,0
+FL100163,2024-02-25,2024,2,Sunday,AA,American Airlines,6799,DFW,Dallas/Fort Worth,SFO,San Francisco,10:09,10:31,22.0,12:21,12:14,-7.0,0,Not Cancelled,0,0,0,0,0
+FL100164,2024-02-25,2024,2,Sunday,AA,American Airlines,2072,ORD,Chicago,DFW,Dallas/Fort Worth,20:03,,,21:47,,,1,Airline/Carrier,0,0,0,0,0
+FL100165,2024-02-26,2024,2,Monday,DL,Delta Air Lines,6371,DFW,Dallas/Fort Worth,SEA,Seattle,11:23,11:27,4.0,13:41,13:21,-20.0,0,Not Cancelled,0,20,0,0,0
+FL100166,2024-02-26,2024,2,Monday,B6,JetBlue Airways,4150,LAX,Los Angeles,SEA,Seattle,06:22,06:32,10.0,10:25,10:26,1.0,0,Not Cancelled,0,0,0,0,0
+FL100167,2024-02-26,2024,2,Monday,AS,Alaska Airlines,9273,SEA,Seattle,LAX,Los Angeles,17:59,18:07,8.0,20:31,20:33,2.0,0,Not Cancelled,0,0,23,0,0
+FL100168,2024-02-26,2024,2,Monday,F9,Frontier Airlines,7133,DEN,Denver,DFW,Dallas/Fort Worth,08:30,09:34,64.0,13:04,13:57,53.0,0,Not Cancelled,0,0,0,0,0
+FL100169,2024-02-26,2024,2,Monday,DL,Delta Air Lines,825,MCO,Orlando,LAX,Los Angeles,11:21,11:06,-15.0,16:04,16:18,14.0,0,Not Cancelled,0,0,0,0,0
+FL100170,2024-02-27,2024,2,Tuesday,UA,United Airlines,8721,SFO,San Francisco,SEA,Seattle,05:04,05:15,11.0,09:33,09:55,22.0,0,Not Cancelled,0,49,0,67,0
+FL100171,2024-02-27,2024,2,Tuesday,AA,American Airlines,7268,SFO,San Francisco,ORD,Chicago,15:50,15:38,-12.0,19:22,18:57,-25.0,0,Not Cancelled,0,0,60,0,0
+FL100172,2024-02-27,2024,2,Tuesday,WN,Southwest Airlines,2232,BOS,Boston,DEN,Denver,13:00,12:52,-8.0,15:35,15:42,7.0,0,Not Cancelled,0,0,24,0,0
+FL100173,2024-02-27,2024,2,Tuesday,F9,Frontier Airlines,2896,LAX,Los Angeles,JFK,New York,20:36,20:50,14.0,01:48,02:00,12.0,0,Not Cancelled,0,0,0,0,0
+FL100174,2024-02-28,2024,2,Wednesday,B6,JetBlue Airways,1808,ORD,Chicago,LAX,Los Angeles,11:01,11:44,43.0,13:08,13:46,38.0,0,Not Cancelled,0,0,0,0,0
+FL100175,2024-02-28,2024,2,Wednesday,WN,Southwest Airlines,3170,BOS,Boston,ORD,Chicago,08:40,09:28,48.0,11:53,12:34,41.0,0,Not Cancelled,0,68,0,0,0
+FL100176,2024-02-29,2024,2,Thursday,UA,United Airlines,9442,JFK,New York,ORD,Chicago,07:59,08:16,17.0,11:09,11:26,17.0,0,Not Cancelled,0,0,0,79,0
+FL100177,2024-03-01,2024,3,Friday,NK,Spirit Airlines,9031,SFO,San Francisco,DEN,Denver,08:36,08:40,4.0,13:01,12:55,-6.0,0,Not Cancelled,0,0,0,0,0
+FL100178,2024-03-01,2024,3,Friday,UA,United Airlines,5553,DEN,Denver,SEA,Seattle,13:07,14:13,66.0,16:41,17:37,56.0,0,Not Cancelled,0,42,49,0,0
+FL100179,2024-03-01,2024,3,Friday,AA,American Airlines,3685,DEN,Denver,JFK,New York,06:34,06:31,-3.0,11:12,11:31,19.0,0,Not Cancelled,0,0,0,0,0
+FL100180,2024-03-01,2024,3,Friday,UA,United Airlines,3720,DFW,Dallas/Fort Worth,JFK,New York,12:14,12:06,-8.0,17:23,17:07,-16.0,0,Not Cancelled,0,18,0,0,0
+FL100181,2024-03-01,2024,3,Friday,AA,American Airlines,9572,DEN,Denver,SFO,San Francisco,20:23,20:08,-15.0,23:17,22:54,-23.0,0,Not Cancelled,0,75,0,0,0
+FL100182,2024-03-01,2024,3,Friday,DL,Delta Air Lines,2073,DFW,Dallas/Fort Worth,LAX,Los Angeles,18:49,19:25,36.0,23:47,00:13,26.0,0,Not Cancelled,0,0,0,60,0
+FL100183,2024-03-02,2024,3,Saturday,AA,American Airlines,7598,SEA,Seattle,ATL,Atlanta,16:28,16:58,30.0,18:26,18:25,-1.0,0,Not Cancelled,0,0,0,0,0
+FL100184,2024-03-02,2024,3,Saturday,UA,United Airlines,9951,ATL,Atlanta,MCO,Orlando,21:04,22:08,64.0,02:12,02:29,17.0,0,Not Cancelled,0,0,0,0,0
+FL100185,2024-03-02,2024,3,Saturday,WN,Southwest Airlines,8566,SFO,San Francisco,ATL,Atlanta,19:02,18:47,-15.0,21:02,20:48,-14.0,0,Not Cancelled,10,0,42,23,0
+FL100186,2024-03-03,2024,3,Sunday,DL,Delta Air Lines,7219,BOS,Boston,JFK,New York,16:44,17:21,37.0,21:35,22:18,43.0,0,Not Cancelled,0,0,33,0,0
+FL100187,2024-03-03,2024,3,Sunday,UA,United Airlines,9007,SEA,Seattle,DEN,Denver,20:32,20:40,8.0,23:26,23:33,7.0,0,Not Cancelled,0,69,19,0,0
+FL100188,2024-03-04,2024,3,Monday,F9,Frontier Airlines,2256,LAX,Los Angeles,DFW,Dallas/Fort Worth,07:14,07:48,34.0,12:34,13:05,31.0,0,Not Cancelled,0,0,0,83,0
+FL100189,2024-03-04,2024,3,Monday,B6,JetBlue Airways,9838,ATL,Atlanta,DFW,Dallas/Fort Worth,19:43,19:28,-15.0,21:30,21:05,-25.0,0,Not Cancelled,0,0,0,11,0
+FL100190,2024-03-04,2024,3,Monday,WN,Southwest Airlines,1003,MCO,Orlando,BOS,Boston,10:19,10:59,40.0,13:32,14:00,28.0,0,Not Cancelled,0,0,0,0,0
+FL100191,2024-03-05,2024,3,Tuesday,DL,Delta Air Lines,236,ATL,Atlanta,LAX,Los Angeles,18:11,18:32,21.0,23:15,23:29,14.0,0,Not Cancelled,0,0,0,0,0
+FL100192,2024-03-05,2024,3,Tuesday,NK,Spirit Airlines,2072,SFO,San Francisco,ORD,Chicago,21:26,21:38,12.0,22:53,22:52,-1.0,0,Not Cancelled,0,0,0,0,0
+FL100193,2024-03-05,2024,3,Tuesday,DL,Delta Air Lines,6127,SFO,San Francisco,SEA,Seattle,13:55,,,16:17,,,1,Airline/Carrier,0,0,0,0,0
+FL100194,2024-03-05,2024,3,Tuesday,DL,Delta Air Lines,2552,DFW,Dallas/Fort Worth,ATL,Atlanta,06:35,06:20,-15.0,08:11,08:02,-9.0,0,Not Cancelled,0,0,29,0,0
+FL100195,2024-03-06,2024,3,Wednesday,NK,Spirit Airlines,6371,SEA,Seattle,JFK,New York,11:39,11:38,-1.0,14:15,13:59,-16.0,0,Not Cancelled,0,0,0,0,0
+FL100196,2024-03-06,2024,3,Wednesday,WN,Southwest Airlines,1199,DFW,Dallas/Fort Worth,JFK,New York,12:19,12:13,-6.0,15:13,15:15,2.0,0,Not Cancelled,0,0,80,0,0
+FL100197,2024-03-07,2024,3,Thursday,B6,JetBlue Airways,7000,DEN,Denver,JFK,New York,21:51,21:36,-15.0,01:43,01:53,10.0,0,Not Cancelled,0,47,0,0,0
+FL100198,2024-03-07,2024,3,Thursday,WN,Southwest Airlines,2373,MCO,Orlando,DFW,Dallas/Fort Worth,21:57,,,00:17,,,1,Airline/Carrier,0,0,0,0,0
+FL100199,2024-03-07,2024,3,Thursday,WN,Southwest Airlines,5281,BOS,Boston,MCO,Orlando,15:13,15:47,34.0,17:08,17:13,5.0,0,Not Cancelled,0,0,0,0,0
+FL100200,2024-03-07,2024,3,Thursday,DL,Delta Air Lines,1256,DEN,Denver,ORD,Chicago,22:06,21:51,-15.0,00:04,23:52,-12.0,0,Not Cancelled,0,38,0,0,0
+FL100201,2024-03-07,2024,3,Thursday,DL,Delta Air Lines,9704,BOS,Boston,SFO,San Francisco,12:51,13:01,10.0,18:05,18:28,23.0,0,Not Cancelled,0,27,0,0,0
+FL100202,2024-03-08,2024,3,Friday,DL,Delta Air Lines,3839,BOS,Boston,SFO,San Francisco,12:24,12:20,-4.0,17:42,17:22,-20.0,0,Not Cancelled,0,0,0,42,0
+FL100203,2024-03-09,2024,3,Saturday,AA,American Airlines,6086,SEA,Seattle,ORD,Chicago,20:03,20:18,15.0,22:14,22:32,18.0,0,Not Cancelled,13,0,0,0,0
+FL100204,2024-03-10,2024,3,Sunday,NK,Spirit Airlines,4912,DFW,Dallas/Fort Worth,DEN,Denver,17:00,16:58,-2.0,19:04,18:54,-10.0,0,Not Cancelled,0,0,0,0,0
+FL100205,2024-03-11,2024,3,Monday,DL,Delta Air Lines,5992,DEN,Denver,ORD,Chicago,14:24,14:09,-15.0,15:52,15:48,-4.0,0,Not Cancelled,0,0,0,78,0
+FL100206,2024-03-11,2024,3,Monday,WN,Southwest Airlines,4606,SFO,San Francisco,MCO,Orlando,13:13,13:43,30.0,18:32,18:49,17.0,0,Not Cancelled,0,0,0,0,0
+FL100207,2024-03-12,2024,3,Tuesday,AS,Alaska Airlines,824,BOS,Boston,MCO,Orlando,17:42,17:41,-1.0,21:57,21:49,-8.0,0,Not Cancelled,0,0,68,0,0
+FL100208,2024-03-12,2024,3,Tuesday,B6,JetBlue Airways,8308,MCO,Orlando,BOS,Boston,18:33,19:33,60.0,23:02,00:01,59.0,0,Not Cancelled,0,0,0,0,0
+FL100209,2024-03-12,2024,3,Tuesday,UA,United Airlines,6459,LAX,Los Angeles,DEN,Denver,13:49,13:56,7.0,16:18,16:04,-14.0,0,Not Cancelled,0,0,0,0,0
+FL100210,2024-03-13,2024,3,Wednesday,UA,United Airlines,2614,DEN,Denver,SFO,San Francisco,05:34,05:19,-15.0,09:32,09:32,0.0,0,Not Cancelled,0,0,0,0,0
+FL100211,2024-03-13,2024,3,Wednesday,F9,Frontier Airlines,931,BOS,Boston,DFW,Dallas/Fort Worth,06:49,07:33,44.0,08:19,09:30,71.0,0,Not Cancelled,0,0,0,0,0
+FL100212,2024-03-14,2024,3,Thursday,WN,Southwest Airlines,8881,DEN,Denver,SEA,Seattle,07:35,07:55,20.0,11:42,12:05,23.0,0,Not Cancelled,0,0,0,0,0
+FL100213,2024-03-14,2024,3,Thursday,AS,Alaska Airlines,3391,ORD,Chicago,LAX,Los Angeles,13:19,13:37,18.0,17:01,16:57,-4.0,0,Not Cancelled,0,0,0,27,0
+FL100214,2024-03-14,2024,3,Thursday,NK,Spirit Airlines,9089,BOS,Boston,SFO,San Francisco,16:03,16:45,42.0,18:42,19:01,19.0,0,Not Cancelled,0,0,0,0,0
+FL100215,2024-03-14,2024,3,Thursday,B6,JetBlue Airways,7681,JFK,New York,SEA,Seattle,19:28,,,23:44,,,1,Weather,0,0,0,0,0
+FL100216,2024-03-15,2024,3,Friday,AA,American Airlines,9601,DEN,Denver,BOS,Boston,09:11,09:15,4.0,13:10,13:18,8.0,0,Not Cancelled,16,0,0,0,0
+FL100217,2024-03-15,2024,3,Friday,WN,Southwest Airlines,6632,ATL,Atlanta,JFK,New York,19:09,19:10,1.0,22:15,22:21,6.0,0,Not Cancelled,0,0,0,0,0
+FL100218,2024-03-15,2024,3,Friday,AA,American Airlines,1891,LAX,Los Angeles,ORD,Chicago,16:59,16:44,-15.0,19:01,18:36,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100219,2024-03-15,2024,3,Friday,WN,Southwest Airlines,450,BOS,Boston,LAX,Los Angeles,05:55,05:54,-1.0,07:16,07:03,-13.0,0,Not Cancelled,0,0,76,0,0
+FL100220,2024-03-17,2024,3,Sunday,F9,Frontier Airlines,2532,LAX,Los Angeles,DFW,Dallas/Fort Worth,11:19,12:06,47.0,16:33,16:53,20.0,0,Not Cancelled,0,0,0,0,0
+FL100221,2024-03-19,2024,3,Tuesday,UA,United Airlines,4448,SFO,San Francisco,DFW,Dallas/Fort Worth,10:26,10:38,12.0,12:52,13:02,10.0,0,Not Cancelled,0,0,0,61,0
+FL100222,2024-03-20,2024,3,Wednesday,UA,United Airlines,6275,DEN,Denver,JFK,New York,20:57,20:42,-15.0,23:28,23:53,25.0,0,Not Cancelled,0,0,0,72,0
+FL100223,2024-03-21,2024,3,Thursday,AA,American Airlines,8968,SEA,Seattle,MCO,Orlando,21:34,21:19,-15.0,01:42,01:19,-23.0,0,Not Cancelled,23,0,0,21,0
+FL100224,2024-03-22,2024,3,Friday,F9,Frontier Airlines,1494,SEA,Seattle,LAX,Los Angeles,19:44,20:39,55.0,22:04,22:40,36.0,0,Not Cancelled,44,57,0,48,0
+FL100225,2024-03-23,2024,3,Saturday,AA,American Airlines,6385,SFO,San Francisco,MCO,Orlando,14:30,14:35,5.0,17:20,17:07,-13.0,0,Not Cancelled,0,0,0,0,0
+FL100226,2024-03-24,2024,3,Sunday,AA,American Airlines,947,SEA,Seattle,DFW,Dallas/Fort Worth,13:52,13:43,-9.0,18:08,18:15,7.0,0,Not Cancelled,0,0,0,0,0
+FL100227,2024-03-24,2024,3,Sunday,DL,Delta Air Lines,4865,JFK,New York,LAX,Los Angeles,10:36,10:31,-5.0,14:22,14:20,-2.0,0,Not Cancelled,0,0,0,0,0
+FL100228,2024-03-24,2024,3,Sunday,AA,American Airlines,829,ORD,Chicago,SFO,San Francisco,18:54,18:39,-15.0,22:56,22:31,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100229,2024-03-25,2024,3,Monday,UA,United Airlines,3801,SEA,Seattle,ORD,Chicago,06:33,07:13,40.0,07:49,08:20,31.0,0,Not Cancelled,0,72,0,27,0
+FL100230,2024-03-25,2024,3,Monday,UA,United Airlines,6100,MCO,Orlando,ATL,Atlanta,09:52,09:49,-3.0,13:02,12:50,-12.0,0,Not Cancelled,0,0,0,0,0
+FL100231,2024-03-26,2024,3,Tuesday,DL,Delta Air Lines,7414,MCO,Orlando,ATL,Atlanta,07:26,08:01,35.0,10:42,11:15,33.0,0,Not Cancelled,0,0,0,0,0
+FL100232,2024-03-26,2024,3,Tuesday,AA,American Airlines,8065,DEN,Denver,BOS,Boston,13:53,,,17:49,,,1,Weather,0,0,0,0,0
+FL100233,2024-03-26,2024,3,Tuesday,AA,American Airlines,5292,SFO,San Francisco,JFK,New York,10:23,11:04,41.0,12:16,12:59,43.0,0,Not Cancelled,0,23,0,0,0
+FL100234,2024-03-27,2024,3,Wednesday,UA,United Airlines,2662,ATL,Atlanta,ORD,Chicago,08:33,08:45,12.0,10:28,10:38,10.0,0,Not Cancelled,0,0,0,14,0
+FL100235,2024-03-27,2024,3,Wednesday,AA,American Airlines,9137,JFK,New York,DEN,Denver,11:46,12:13,27.0,16:15,16:31,16.0,0,Not Cancelled,0,0,0,0,0
+FL100236,2024-03-27,2024,3,Wednesday,WN,Southwest Airlines,9341,JFK,New York,ATL,Atlanta,20:29,20:51,22.0,00:35,00:29,-6.0,0,Not Cancelled,0,0,0,0,0
+FL100237,2024-03-27,2024,3,Wednesday,DL,Delta Air Lines,9678,ORD,Chicago,BOS,Boston,15:02,15:19,17.0,19:43,20:07,24.0,0,Not Cancelled,56,0,0,0,0
+FL100238,2024-03-27,2024,3,Wednesday,DL,Delta Air Lines,7939,BOS,Boston,ATL,Atlanta,19:48,19:58,10.0,22:12,22:32,20.0,0,Not Cancelled,0,67,0,0,0
+FL100239,2024-03-28,2024,3,Thursday,UA,United Airlines,7800,MCO,Orlando,SFO,San Francisco,21:27,21:27,0.0,02:56,02:51,-5.0,0,Not Cancelled,0,17,0,59,0
+FL100240,2024-03-28,2024,3,Thursday,UA,United Airlines,866,ATL,Atlanta,ORD,Chicago,21:14,22:06,52.0,23:38,00:35,57.0,0,Not Cancelled,0,0,58,0,0
+FL100241,2024-03-28,2024,3,Thursday,AA,American Airlines,5767,DEN,Denver,LAX,Los Angeles,11:19,11:04,-15.0,15:19,15:14,-5.0,0,Not Cancelled,0,0,0,0,0
+FL100242,2024-03-28,2024,3,Thursday,AA,American Airlines,4131,DEN,Denver,ORD,Chicago,20:47,20:54,7.0,22:43,23:01,18.0,0,Not Cancelled,0,0,0,0,0
+FL100243,2024-03-29,2024,3,Friday,AS,Alaska Airlines,2663,MCO,Orlando,SEA,Seattle,21:22,21:23,1.0,02:31,02:39,8.0,0,Not Cancelled,0,0,0,0,0
+FL100244,2024-03-29,2024,3,Friday,AA,American Airlines,773,JFK,New York,ATL,Atlanta,22:16,22:33,17.0,00:55,01:02,7.0,0,Not Cancelled,0,0,0,0,26
+FL100245,2024-03-30,2024,3,Saturday,UA,United Airlines,2211,SEA,Seattle,ORD,Chicago,11:19,11:15,-4.0,15:58,15:42,-16.0,0,Not Cancelled,0,0,0,0,0
+FL100246,2024-03-30,2024,3,Saturday,UA,United Airlines,9159,MCO,Orlando,DEN,Denver,09:06,09:20,14.0,11:45,11:56,11.0,0,Not Cancelled,0,0,0,0,0
+FL100247,2024-03-30,2024,3,Saturday,DL,Delta Air Lines,9095,SEA,Seattle,DEN,Denver,15:31,15:29,-2.0,20:07,20:22,15.0,0,Not Cancelled,0,0,0,0,0
+FL100248,2024-03-31,2024,3,Sunday,UA,United Airlines,7452,ATL,Atlanta,DEN,Denver,21:46,21:31,-15.0,00:56,00:41,-15.0,0,Not Cancelled,0,0,76,0,0
+FL100249,2024-03-31,2024,3,Sunday,B6,JetBlue Airways,1105,DFW,Dallas/Fort Worth,BOS,Boston,21:12,21:23,11.0,22:42,22:58,16.0,0,Not Cancelled,0,0,80,0,0
+FL100250,2024-03-31,2024,3,Sunday,AS,Alaska Airlines,6896,ORD,Chicago,LAX,Los Angeles,15:16,15:01,-15.0,17:19,16:54,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100251,2024-03-31,2024,3,Sunday,DL,Delta Air Lines,1355,ORD,Chicago,LAX,Los Angeles,07:41,07:26,-15.0,11:50,11:55,5.0,0,Not Cancelled,63,0,0,0,0
+FL100252,2024-04-01,2024,4,Monday,DL,Delta Air Lines,6858,SEA,Seattle,ORD,Chicago,12:36,12:41,5.0,14:40,14:51,11.0,0,Not Cancelled,0,0,0,0,0
+FL100253,2024-04-01,2024,4,Monday,DL,Delta Air Lines,433,DFW,Dallas/Fort Worth,BOS,Boston,17:51,18:05,14.0,20:16,20:07,-9.0,0,Not Cancelled,28,0,0,0,0
+FL100254,2024-04-01,2024,4,Monday,UA,United Airlines,2923,ORD,Chicago,LAX,Los Angeles,15:05,15:24,19.0,18:38,18:45,7.0,0,Not Cancelled,56,39,0,0,0
+FL100255,2024-04-02,2024,4,Tuesday,WN,Southwest Airlines,1312,DEN,Denver,LAX,Los Angeles,11:13,11:32,19.0,13:32,13:57,25.0,0,Not Cancelled,0,0,0,0,0
+FL100256,2024-04-03,2024,4,Wednesday,DL,Delta Air Lines,9341,DFW,Dallas/Fort Worth,ORD,Chicago,11:10,10:55,-15.0,12:57,12:32,-25.0,0,Not Cancelled,11,0,0,0,0
+FL100257,2024-04-03,2024,4,Wednesday,DL,Delta Air Lines,5730,DFW,Dallas/Fort Worth,ORD,Chicago,06:04,05:49,-15.0,09:58,09:33,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100258,2024-04-04,2024,4,Thursday,NK,Spirit Airlines,9234,DFW,Dallas/Fort Worth,ATL,Atlanta,10:11,11:11,60.0,14:21,15:17,56.0,0,Not Cancelled,0,41,0,0,0
+FL100259,2024-04-05,2024,4,Friday,AA,American Airlines,300,JFK,New York,SFO,San Francisco,17:02,16:47,-15.0,21:23,21:52,29.0,0,Not Cancelled,0,0,0,0,0
+FL100260,2024-04-06,2024,4,Saturday,UA,United Airlines,7420,LAX,Los Angeles,ATL,Atlanta,09:20,09:41,21.0,14:35,14:41,6.0,0,Not Cancelled,0,0,0,0,0
+FL100261,2024-04-06,2024,4,Saturday,B6,JetBlue Airways,4850,LAX,Los Angeles,DEN,Denver,22:52,22:47,-5.0,00:38,00:44,6.0,0,Not Cancelled,0,0,0,0,0
+FL100262,2024-04-07,2024,4,Sunday,AA,American Airlines,4741,LAX,Los Angeles,DFW,Dallas/Fort Worth,06:29,06:38,9.0,09:32,09:45,13.0,0,Not Cancelled,0,0,0,84,0
+FL100263,2024-04-07,2024,4,Sunday,AA,American Airlines,8744,SEA,Seattle,DEN,Denver,15:35,15:27,-8.0,17:49,17:35,-14.0,0,Not Cancelled,0,0,0,0,0
+FL100264,2024-04-07,2024,4,Sunday,AA,American Airlines,566,MCO,Orlando,SFO,San Francisco,13:56,14:16,20.0,19:00,19:14,14.0,0,Not Cancelled,0,0,0,0,0
+FL100265,2024-04-08,2024,4,Monday,NK,Spirit Airlines,9446,JFK,New York,SFO,San Francisco,19:59,20:15,16.0,23:31,23:38,7.0,0,Not Cancelled,0,0,0,0,0
+FL100266,2024-04-09,2024,4,Tuesday,AA,American Airlines,380,SFO,San Francisco,BOS,Boston,20:58,20:54,-4.0,22:38,22:32,-6.0,0,Not Cancelled,0,0,0,0,0
+FL100267,2024-04-09,2024,4,Tuesday,AA,American Airlines,3691,SEA,Seattle,ORD,Chicago,14:46,14:31,-15.0,18:57,18:32,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100268,2024-04-09,2024,4,Tuesday,AA,American Airlines,1467,SFO,San Francisco,BOS,Boston,16:20,16:33,13.0,17:45,17:54,9.0,0,Not Cancelled,0,0,0,0,0
+FL100269,2024-04-09,2024,4,Tuesday,AA,American Airlines,5278,DFW,Dallas/Fort Worth,ATL,Atlanta,17:34,17:19,-15.0,19:58,20:02,4.0,0,Not Cancelled,0,0,0,0,0
+FL100270,2024-04-10,2024,4,Wednesday,WN,Southwest Airlines,5997,BOS,Boston,LAX,Los Angeles,14:22,14:37,15.0,18:40,18:54,14.0,0,Not Cancelled,53,0,0,0,0
+FL100271,2024-04-10,2024,4,Wednesday,DL,Delta Air Lines,6455,DFW,Dallas/Fort Worth,MCO,Orlando,08:19,09:24,65.0,11:43,12:53,70.0,0,Not Cancelled,0,20,0,0,0
+FL100272,2024-04-11,2024,4,Thursday,WN,Southwest Airlines,8000,LAX,Los Angeles,JFK,New York,12:42,13:19,37.0,17:11,17:42,31.0,0,Not Cancelled,0,37,0,0,0
+FL100273,2024-04-11,2024,4,Thursday,WN,Southwest Airlines,7533,SFO,San Francisco,BOS,Boston,09:20,09:42,22.0,13:00,13:18,18.0,0,Not Cancelled,0,0,0,0,0
+FL100274,2024-04-11,2024,4,Thursday,AS,Alaska Airlines,9488,LAX,Los Angeles,DEN,Denver,13:21,13:20,-1.0,18:10,18:01,-9.0,0,Not Cancelled,0,0,0,0,0
+FL100275,2024-04-11,2024,4,Thursday,AA,American Airlines,4550,DEN,Denver,ATL,Atlanta,16:04,,,19:42,,,1,Weather,0,0,0,0,0
+FL100276,2024-04-12,2024,4,Friday,AS,Alaska Airlines,1835,BOS,Boston,SFO,San Francisco,08:46,08:31,-15.0,10:15,09:50,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100277,2024-04-12,2024,4,Friday,WN,Southwest Airlines,1641,ATL,Atlanta,DFW,Dallas/Fort Worth,09:29,10:05,36.0,11:02,11:19,17.0,0,Not Cancelled,0,0,0,0,0
+FL100278,2024-04-12,2024,4,Friday,AA,American Airlines,2827,DEN,Denver,SEA,Seattle,19:48,19:36,-12.0,00:21,00:18,-3.0,0,Not Cancelled,0,0,0,82,0
+FL100279,2024-04-12,2024,4,Friday,B6,JetBlue Airways,6068,BOS,Boston,SFO,San Francisco,11:47,11:41,-6.0,13:11,13:35,24.0,0,Not Cancelled,0,0,0,0,0
+FL100280,2024-04-13,2024,4,Saturday,AS,Alaska Airlines,635,SEA,Seattle,MCO,Orlando,08:34,08:31,-3.0,11:25,11:33,8.0,0,Not Cancelled,0,0,0,0,0
+FL100281,2024-04-13,2024,4,Saturday,DL,Delta Air Lines,9551,ATL,Atlanta,JFK,New York,17:50,17:35,-15.0,19:09,18:45,-24.0,0,Not Cancelled,18,0,68,0,0
+FL100282,2024-04-14,2024,4,Sunday,NK,Spirit Airlines,9890,SEA,Seattle,BOS,Boston,17:53,17:38,-15.0,20:25,20:00,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100283,2024-04-14,2024,4,Sunday,UA,United Airlines,1731,BOS,Boston,DFW,Dallas/Fort Worth,19:52,19:57,5.0,23:38,23:41,3.0,0,Not Cancelled,0,0,0,0,0
+FL100284,2024-04-14,2024,4,Sunday,WN,Southwest Airlines,7830,ATL,Atlanta,LAX,Los Angeles,18:40,18:25,-15.0,20:39,20:42,3.0,0,Not Cancelled,0,0,0,0,0
+FL100285,2024-04-15,2024,4,Monday,F9,Frontier Airlines,6002,LAX,Los Angeles,DFW,Dallas/Fort Worth,22:51,22:48,-3.0,02:04,02:00,-4.0,0,Not Cancelled,0,0,46,0,0
+FL100286,2024-04-15,2024,4,Monday,UA,United Airlines,4858,LAX,Los Angeles,SEA,Seattle,15:20,15:07,-13.0,20:48,20:49,1.0,0,Not Cancelled,0,0,0,0,0
+FL100287,2024-04-15,2024,4,Monday,AS,Alaska Airlines,7372,DFW,Dallas/Fort Worth,SEA,Seattle,10:09,10:23,14.0,11:41,11:48,7.0,0,Not Cancelled,0,23,0,0,0
+FL100288,2024-04-15,2024,4,Monday,DL,Delta Air Lines,5797,DEN,Denver,MCO,Orlando,20:31,20:27,-4.0,22:02,22:12,10.0,0,Not Cancelled,0,0,0,0,0
+FL100289,2024-04-15,2024,4,Monday,AS,Alaska Airlines,3304,DFW,Dallas/Fort Worth,SEA,Seattle,09:46,09:43,-3.0,12:10,11:45,-25.0,0,Not Cancelled,0,0,0,25,0
+FL100290,2024-04-16,2024,4,Tuesday,WN,Southwest Airlines,5664,DFW,Dallas/Fort Worth,ORD,Chicago,10:14,10:33,19.0,14:59,15:40,41.0,0,Not Cancelled,0,19,0,0,0
+FL100291,2024-04-16,2024,4,Tuesday,DL,Delta Air Lines,1443,LAX,Los Angeles,ATL,Atlanta,19:54,19:53,-1.0,22:52,22:35,-17.0,0,Not Cancelled,0,0,0,0,0
+FL100292,2024-04-17,2024,4,Wednesday,UA,United Airlines,2617,LAX,Los Angeles,BOS,Boston,20:52,20:51,-1.0,00:50,01:04,14.0,0,Not Cancelled,0,0,0,75,0
+FL100293,2024-04-17,2024,4,Wednesday,DL,Delta Air Lines,9731,DEN,Denver,JFK,New York,11:06,11:19,13.0,12:29,12:36,7.0,0,Not Cancelled,0,0,0,0,0
+FL100294,2024-04-18,2024,4,Thursday,AA,American Airlines,1935,DEN,Denver,ATL,Atlanta,18:07,18:30,23.0,22:29,22:48,19.0,0,Not Cancelled,28,0,0,0,0
+FL100295,2024-04-18,2024,4,Thursday,AA,American Airlines,6021,DFW,Dallas/Fort Worth,BOS,Boston,21:36,21:39,3.0,23:08,23:08,0.0,0,Not Cancelled,0,0,0,0,0
+FL100296,2024-04-18,2024,4,Thursday,DL,Delta Air Lines,3039,SEA,Seattle,BOS,Boston,19:22,,,23:38,,,1,National Air System,0,0,0,0,0
+FL100297,2024-04-19,2024,4,Friday,AA,American Airlines,4700,DEN,Denver,JFK,New York,05:05,04:53,-12.0,06:57,07:01,4.0,0,Not Cancelled,0,0,0,62,0
+FL100298,2024-04-19,2024,4,Friday,AA,American Airlines,2546,BOS,Boston,SFO,San Francisco,16:57,16:43,-14.0,21:50,21:59,9.0,0,Not Cancelled,0,0,0,0,0
+FL100299,2024-04-19,2024,4,Friday,B6,JetBlue Airways,5730,JFK,New York,ATL,Atlanta,08:03,08:32,29.0,10:33,11:22,49.0,0,Not Cancelled,0,0,0,0,0
+FL100300,2024-04-20,2024,4,Saturday,B6,JetBlue Airways,5618,MCO,Orlando,ATL,Atlanta,20:14,20:36,22.0,22:15,22:36,21.0,0,Not Cancelled,0,0,0,0,0
+FL100301,2024-04-20,2024,4,Saturday,B6,JetBlue Airways,6213,SFO,San Francisco,DEN,Denver,06:12,06:34,22.0,08:52,09:40,48.0,0,Not Cancelled,0,0,0,0,0
+FL100302,2024-04-20,2024,4,Saturday,DL,Delta Air Lines,3150,DEN,Denver,SFO,San Francisco,22:52,23:01,9.0,00:07,00:17,10.0,0,Not Cancelled,0,0,0,55,0
+FL100303,2024-04-20,2024,4,Saturday,NK,Spirit Airlines,5830,SFO,San Francisco,DFW,Dallas/Fort Worth,08:11,08:25,14.0,10:08,10:38,30.0,0,Not Cancelled,0,0,0,0,0
+FL100304,2024-04-20,2024,4,Saturday,WN,Southwest Airlines,7315,DEN,Denver,ATL,Atlanta,12:33,12:55,22.0,16:20,16:42,22.0,0,Not Cancelled,0,0,0,0,0
+FL100305,2024-04-21,2024,4,Sunday,AA,American Airlines,7226,DFW,Dallas/Fort Worth,SEA,Seattle,09:12,09:41,29.0,11:43,11:56,13.0,0,Not Cancelled,0,0,0,56,0
+FL100306,2024-04-21,2024,4,Sunday,AA,American Airlines,5722,DEN,Denver,SEA,Seattle,19:39,20:08,29.0,22:24,22:45,21.0,0,Not Cancelled,0,0,0,0,0
+FL100307,2024-04-21,2024,4,Sunday,WN,Southwest Airlines,3061,DEN,Denver,SEA,Seattle,12:04,12:07,3.0,16:44,16:56,12.0,0,Not Cancelled,0,0,0,0,0
+FL100308,2024-04-22,2024,4,Monday,AA,American Airlines,5368,DFW,Dallas/Fort Worth,MCO,Orlando,18:24,19:04,40.0,20:10,20:31,21.0,0,Not Cancelled,0,0,0,0,0
+FL100309,2024-04-23,2024,4,Tuesday,UA,United Airlines,5415,ATL,Atlanta,MCO,Orlando,06:12,06:23,11.0,09:07,09:21,14.0,0,Not Cancelled,0,0,28,0,0
+FL100310,2024-04-23,2024,4,Tuesday,F9,Frontier Airlines,9516,BOS,Boston,JFK,New York,13:09,13:39,30.0,15:11,15:44,33.0,0,Not Cancelled,0,0,0,0,0
+FL100311,2024-04-23,2024,4,Tuesday,AA,American Airlines,3832,JFK,New York,LAX,Los Angeles,21:23,21:37,14.0,00:41,00:53,12.0,0,Not Cancelled,0,0,36,0,0
+FL100312,2024-04-24,2024,4,Wednesday,AA,American Airlines,3291,LAX,Los Angeles,MCO,Orlando,21:41,21:54,13.0,00:20,23:55,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100313,2024-04-24,2024,4,Wednesday,F9,Frontier Airlines,7523,BOS,Boston,ORD,Chicago,08:45,08:42,-3.0,10:11,10:38,27.0,0,Not Cancelled,0,0,0,0,0
+FL100314,2024-04-24,2024,4,Wednesday,WN,Southwest Airlines,6388,DEN,Denver,ATL,Atlanta,12:05,,,13:37,,,1,Weather,0,0,0,0,0
+FL100315,2024-04-25,2024,4,Thursday,AA,American Airlines,4327,LAX,Los Angeles,SEA,Seattle,12:21,13:36,75.0,17:13,17:55,42.0,0,Not Cancelled,56,0,0,59,0
+FL100316,2024-04-25,2024,4,Thursday,NK,Spirit Airlines,100,MCO,Orlando,DEN,Denver,15:10,15:14,4.0,16:39,16:27,-12.0,0,Not Cancelled,20,0,0,0,0
+FL100317,2024-04-25,2024,4,Thursday,NK,Spirit Airlines,7077,SFO,San Francisco,BOS,Boston,14:40,14:55,15.0,19:14,19:22,8.0,0,Not Cancelled,0,0,0,0,0
+FL100318,2024-04-25,2024,4,Thursday,WN,Southwest Airlines,7394,ORD,Chicago,LAX,Los Angeles,06:54,06:48,-6.0,12:02,11:52,-10.0,0,Not Cancelled,0,0,0,0,0
+FL100319,2024-04-25,2024,4,Thursday,WN,Southwest Airlines,9309,DEN,Denver,MCO,Orlando,18:43,18:36,-7.0,21:56,21:40,-16.0,0,Not Cancelled,0,0,0,0,0
+FL100320,2024-04-26,2024,4,Friday,DL,Delta Air Lines,5074,ATL,Atlanta,DFW,Dallas/Fort Worth,09:03,09:42,39.0,11:37,12:02,25.0,0,Not Cancelled,0,0,0,0,0
+FL100321,2024-04-26,2024,4,Friday,AA,American Airlines,5199,ATL,Atlanta,SFO,San Francisco,10:40,10:31,-9.0,15:12,15:16,4.0,0,Not Cancelled,0,0,0,0,0
+FL100322,2024-04-26,2024,4,Friday,WN,Southwest Airlines,2162,DFW,Dallas/Fort Worth,JFK,New York,20:07,20:01,-6.0,01:32,02:02,30.0,0,Not Cancelled,0,0,0,0,0
+FL100323,2024-04-26,2024,4,Friday,DL,Delta Air Lines,4650,SEA,Seattle,LAX,Los Angeles,17:24,17:09,-15.0,19:09,19:14,5.0,0,Not Cancelled,0,0,0,0,0
+FL100324,2024-04-27,2024,4,Saturday,WN,Southwest Airlines,114,SFO,San Francisco,DEN,Denver,12:08,11:55,-13.0,17:28,17:39,11.0,0,Not Cancelled,0,0,0,20,0
+FL100325,2024-04-27,2024,4,Saturday,AS,Alaska Airlines,5056,LAX,Los Angeles,BOS,Boston,21:25,21:10,-15.0,02:40,02:23,-17.0,0,Not Cancelled,0,0,0,0,0
+FL100326,2024-04-27,2024,4,Saturday,AA,American Airlines,7098,SEA,Seattle,ORD,Chicago,12:05,12:27,22.0,13:56,14:15,19.0,0,Not Cancelled,0,0,0,0,0
+FL100327,2024-04-27,2024,4,Saturday,WN,Southwest Airlines,7879,DFW,Dallas/Fort Worth,MCO,Orlando,15:10,16:22,72.0,16:38,17:26,48.0,0,Not Cancelled,0,26,0,0,0
+FL100328,2024-04-28,2024,4,Sunday,DL,Delta Air Lines,6660,DEN,Denver,LAX,Los Angeles,09:25,09:18,-7.0,13:42,13:30,-12.0,0,Not Cancelled,0,0,0,0,0
+FL100329,2024-04-29,2024,4,Monday,NK,Spirit Airlines,8072,ORD,Chicago,ATL,Atlanta,08:17,08:02,-15.0,09:51,09:38,-13.0,0,Not Cancelled,0,0,0,0,0
+FL100330,2024-04-29,2024,4,Monday,DL,Delta Air Lines,6686,BOS,Boston,SEA,Seattle,13:50,14:14,24.0,17:38,18:07,29.0,0,Not Cancelled,0,0,0,0,0
+FL100331,2024-04-30,2024,4,Tuesday,WN,Southwest Airlines,7819,SFO,San Francisco,DFW,Dallas/Fort Worth,15:08,14:56,-12.0,16:39,16:51,12.0,0,Not Cancelled,0,13,0,0,0
+FL100332,2024-04-30,2024,4,Tuesday,WN,Southwest Airlines,4430,MCO,Orlando,DEN,Denver,19:30,20:06,36.0,23:41,00:16,35.0,0,Not Cancelled,0,0,0,0,0
+FL100333,2024-04-30,2024,4,Tuesday,UA,United Airlines,6061,DEN,Denver,MCO,Orlando,12:02,12:01,-1.0,14:16,13:58,-18.0,0,Not Cancelled,25,69,0,82,0
+FL100334,2024-05-01,2024,5,Wednesday,WN,Southwest Airlines,6428,MCO,Orlando,BOS,Boston,21:06,20:56,-10.0,22:45,22:36,-9.0,0,Not Cancelled,0,0,0,0,0
+FL100335,2024-05-02,2024,5,Thursday,B6,JetBlue Airways,5767,ATL,Atlanta,BOS,Boston,15:55,16:02,7.0,17:26,17:09,-17.0,0,Not Cancelled,0,0,0,0,0
+FL100336,2024-05-02,2024,5,Thursday,WN,Southwest Airlines,5755,DEN,Denver,LAX,Los Angeles,06:15,06:38,23.0,08:18,08:38,20.0,0,Not Cancelled,0,0,0,0,0
+FL100337,2024-05-02,2024,5,Thursday,B6,JetBlue Airways,7839,JFK,New York,SEA,Seattle,18:18,18:24,6.0,21:50,22:01,11.0,0,Not Cancelled,65,0,0,0,0
+FL100338,2024-05-02,2024,5,Thursday,F9,Frontier Airlines,2464,ATL,Atlanta,ORD,Chicago,15:20,15:23,3.0,16:54,16:54,0.0,0,Not Cancelled,0,0,0,79,0
+FL100339,2024-05-03,2024,5,Friday,UA,United Airlines,3236,MCO,Orlando,SFO,San Francisco,12:00,12:01,1.0,16:39,16:46,7.0,0,Not Cancelled,0,0,0,0,0
+FL100340,2024-05-04,2024,5,Saturday,UA,United Airlines,5235,MCO,Orlando,LAX,Los Angeles,13:24,13:09,-15.0,17:13,17:07,-6.0,0,Not Cancelled,0,28,0,0,0
+FL100341,2024-05-05,2024,5,Sunday,AA,American Airlines,6488,JFK,New York,ATL,Atlanta,10:25,10:42,17.0,12:55,13:16,21.0,0,Not Cancelled,0,0,0,25,0
+FL100342,2024-05-05,2024,5,Sunday,AS,Alaska Airlines,5193,ORD,Chicago,LAX,Los Angeles,16:03,15:48,-15.0,21:29,21:04,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100343,2024-05-06,2024,5,Monday,WN,Southwest Airlines,2073,ATL,Atlanta,JFK,New York,15:12,15:06,-6.0,19:14,19:08,-6.0,0,Not Cancelled,0,0,84,0,0
+FL100344,2024-05-07,2024,5,Tuesday,UA,United Airlines,8253,SFO,San Francisco,DEN,Denver,13:03,13:27,24.0,17:09,17:35,26.0,0,Not Cancelled,0,0,0,0,0
+FL100345,2024-05-08,2024,5,Wednesday,AA,American Airlines,5503,JFK,New York,ORD,Chicago,10:08,,,12:07,,,1,Weather,0,0,0,0,0
+FL100346,2024-05-09,2024,5,Thursday,NK,Spirit Airlines,4391,SEA,Seattle,LAX,Los Angeles,12:10,12:37,27.0,16:26,16:46,20.0,0,Not Cancelled,0,0,0,18,0
+FL100347,2024-05-10,2024,5,Friday,UA,United Airlines,8792,SFO,San Francisco,ATL,Atlanta,13:57,14:01,4.0,17:34,17:47,13.0,0,Not Cancelled,0,50,0,0,0
+FL100348,2024-05-12,2024,5,Sunday,WN,Southwest Airlines,4416,DFW,Dallas/Fort Worth,DEN,Denver,13:29,14:02,33.0,18:55,19:29,34.0,0,Not Cancelled,0,0,0,0,0
+FL100349,2024-05-12,2024,5,Sunday,AA,American Airlines,1698,DFW,Dallas/Fort Worth,SEA,Seattle,10:34,11:03,29.0,13:50,14:02,12.0,0,Not Cancelled,0,0,0,0,0
+FL100350,2024-05-12,2024,5,Sunday,F9,Frontier Airlines,9844,SEA,Seattle,ORD,Chicago,15:28,15:54,26.0,19:35,20:15,40.0,0,Not Cancelled,0,0,0,0,0
+FL100351,2024-05-13,2024,5,Monday,AA,American Airlines,3887,DFW,Dallas/Fort Worth,SFO,San Francisco,09:04,09:33,29.0,11:45,12:29,44.0,0,Not Cancelled,0,61,64,0,0
+FL100352,2024-05-13,2024,5,Monday,DL,Delta Air Lines,8954,BOS,Boston,JFK,New York,14:01,14:21,20.0,15:26,15:59,33.0,0,Not Cancelled,0,0,0,0,0
+FL100353,2024-05-13,2024,5,Monday,AS,Alaska Airlines,5216,DFW,Dallas/Fort Worth,JFK,New York,07:11,07:01,-10.0,08:58,09:00,2.0,0,Not Cancelled,0,0,81,0,0
+FL100354,2024-05-14,2024,5,Tuesday,NK,Spirit Airlines,2498,SEA,Seattle,ORD,Chicago,13:29,13:14,-15.0,18:25,18:55,30.0,0,Not Cancelled,0,0,0,0,0
+FL100355,2024-05-14,2024,5,Tuesday,DL,Delta Air Lines,3827,BOS,Boston,LAX,Los Angeles,19:06,19:18,12.0,23:29,23:31,2.0,0,Not Cancelled,0,0,0,8,0
+FL100356,2024-05-14,2024,5,Tuesday,UA,United Airlines,9110,LAX,Los Angeles,MCO,Orlando,19:43,20:02,19.0,22:30,23:15,45.0,0,Not Cancelled,0,0,0,0,0
+FL100357,2024-05-14,2024,5,Tuesday,B6,JetBlue Airways,9451,ATL,Atlanta,BOS,Boston,17:30,18:07,37.0,21:42,22:14,32.0,0,Not Cancelled,0,0,0,0,0
+FL100358,2024-05-14,2024,5,Tuesday,NK,Spirit Airlines,1465,MCO,Orlando,DEN,Denver,18:25,18:16,-9.0,19:41,19:58,17.0,0,Not Cancelled,0,0,0,68,0
+FL100359,2024-05-15,2024,5,Wednesday,UA,United Airlines,9871,DFW,Dallas/Fort Worth,SEA,Seattle,06:11,05:56,-15.0,07:35,07:21,-14.0,0,Not Cancelled,0,0,0,69,0
+FL100360,2024-05-15,2024,5,Wednesday,UA,United Airlines,8547,JFK,New York,BOS,Boston,11:08,11:25,17.0,14:32,15:02,30.0,0,Not Cancelled,0,0,0,0,0
+FL100361,2024-05-15,2024,5,Wednesday,B6,JetBlue Airways,6511,BOS,Boston,ATL,Atlanta,16:46,16:55,9.0,20:40,21:12,32.0,0,Not Cancelled,0,0,0,0,0
+FL100362,2024-05-15,2024,5,Wednesday,B6,JetBlue Airways,1914,SEA,Seattle,MCO,Orlando,19:24,19:09,-15.0,00:37,00:12,-25.0,0,Not Cancelled,0,0,25,0,0
+FL100363,2024-05-16,2024,5,Thursday,B6,JetBlue Airways,5906,ATL,Atlanta,JFK,New York,15:29,15:49,20.0,19:57,20:09,12.0,0,Not Cancelled,0,0,0,0,0
+FL100364,2024-05-16,2024,5,Thursday,WN,Southwest Airlines,4313,MCO,Orlando,BOS,Boston,20:21,20:06,-15.0,22:41,22:16,-25.0,0,Not Cancelled,0,20,0,0,0
+FL100365,2024-05-16,2024,5,Thursday,AA,American Airlines,1332,DFW,Dallas/Fort Worth,SFO,San Francisco,09:54,09:39,-15.0,14:36,14:21,-15.0,0,Not Cancelled,0,0,77,0,0
+FL100366,2024-05-17,2024,5,Friday,NK,Spirit Airlines,9839,SEA,Seattle,MCO,Orlando,07:45,08:30,45.0,11:05,11:17,12.0,0,Not Cancelled,0,0,0,0,0
+FL100367,2024-05-17,2024,5,Friday,AS,Alaska Airlines,6073,SFO,San Francisco,DFW,Dallas/Fort Worth,06:33,07:18,45.0,11:18,11:55,37.0,0,Not Cancelled,0,0,0,0,0
+FL100368,2024-05-18,2024,5,Saturday,AS,Alaska Airlines,1060,DEN,Denver,DFW,Dallas/Fort Worth,15:29,15:14,-15.0,17:28,18:10,42.0,0,Not Cancelled,0,38,78,0,0
+FL100369,2024-05-19,2024,5,Sunday,AA,American Airlines,3482,LAX,Los Angeles,BOS,Boston,16:58,16:57,-1.0,18:19,18:48,29.0,0,Not Cancelled,0,0,0,0,0
+FL100370,2024-05-19,2024,5,Sunday,DL,Delta Air Lines,8413,DFW,Dallas/Fort Worth,JFK,New York,10:08,10:11,3.0,11:37,11:18,-19.0,0,Not Cancelled,0,0,0,0,0
+FL100371,2024-05-20,2024,5,Monday,B6,JetBlue Airways,4477,BOS,Boston,JFK,New York,19:06,,,00:33,,,1,National Air System,0,0,0,0,0
+FL100372,2024-05-20,2024,5,Monday,AA,American Airlines,4997,DEN,Denver,DFW,Dallas/Fort Worth,18:18,18:13,-5.0,19:53,20:04,11.0,0,Not Cancelled,0,0,0,0,0
+FL100373,2024-05-21,2024,5,Tuesday,F9,Frontier Airlines,1510,ORD,Chicago,DEN,Denver,11:28,11:32,4.0,16:42,16:40,-2.0,0,Not Cancelled,0,32,0,70,0
+FL100374,2024-05-23,2024,5,Thursday,UA,United Airlines,1198,JFK,New York,MCO,Orlando,09:17,10:00,43.0,13:37,14:05,28.0,0,Not Cancelled,0,0,63,34,0
+FL100375,2024-05-24,2024,5,Friday,B6,JetBlue Airways,9780,SFO,San Francisco,DEN,Denver,18:21,18:23,2.0,20:13,20:21,8.0,0,Not Cancelled,0,76,0,0,0
+FL100376,2024-05-25,2024,5,Saturday,NK,Spirit Airlines,9528,JFK,New York,SFO,San Francisco,17:05,17:35,30.0,22:00,21:58,-2.0,0,Not Cancelled,0,0,0,71,0
+FL100377,2024-05-26,2024,5,Sunday,UA,United Airlines,1043,JFK,New York,DEN,Denver,08:04,07:49,-15.0,09:55,09:31,-24.0,0,Not Cancelled,0,0,0,0,0
+FL100378,2024-05-27,2024,5,Monday,DL,Delta Air Lines,5536,JFK,New York,DEN,Denver,09:35,09:33,-2.0,11:26,11:29,3.0,0,Not Cancelled,0,9,0,0,0
+FL100379,2024-05-27,2024,5,Monday,WN,Southwest Airlines,6841,MCO,Orlando,DFW,Dallas/Fort Worth,13:44,13:29,-15.0,17:25,17:21,-4.0,0,Not Cancelled,0,0,0,0,0
+FL100380,2024-05-27,2024,5,Monday,WN,Southwest Airlines,8817,ORD,Chicago,BOS,Boston,14:12,13:57,-15.0,16:40,16:21,-19.0,0,Not Cancelled,0,10,0,0,0
+FL100381,2024-05-28,2024,5,Tuesday,UA,United Airlines,5640,MCO,Orlando,BOS,Boston,07:59,08:25,26.0,10:28,10:35,7.0,0,Not Cancelled,0,49,0,0,0
+FL100382,2024-05-28,2024,5,Tuesday,WN,Southwest Airlines,8703,SEA,Seattle,DFW,Dallas/Fort Worth,22:04,22:08,4.0,00:08,00:11,3.0,0,Not Cancelled,0,0,0,0,0
+FL100383,2024-05-29,2024,5,Wednesday,NK,Spirit Airlines,1296,BOS,Boston,ORD,Chicago,11:59,12:04,5.0,15:48,16:07,19.0,0,Not Cancelled,0,0,0,0,0
+FL100384,2024-05-29,2024,5,Wednesday,UA,United Airlines,244,BOS,Boston,JFK,New York,11:51,11:39,-12.0,13:12,13:03,-9.0,0,Not Cancelled,0,0,0,0,0
+FL100385,2024-05-29,2024,5,Wednesday,DL,Delta Air Lines,4702,SEA,Seattle,ORD,Chicago,06:05,06:02,-3.0,08:22,08:48,26.0,0,Not Cancelled,0,0,0,0,0
+FL100386,2024-05-30,2024,5,Thursday,UA,United Airlines,2721,DEN,Denver,SEA,Seattle,20:45,20:58,13.0,00:21,00:23,2.0,0,Not Cancelled,0,0,0,0,0
+FL100387,2024-05-30,2024,5,Thursday,UA,United Airlines,7575,SEA,Seattle,DEN,Denver,09:13,09:43,30.0,12:32,12:57,25.0,0,Not Cancelled,0,0,0,0,0
+FL100388,2024-05-30,2024,5,Thursday,AA,American Airlines,3435,SEA,Seattle,ATL,Atlanta,22:45,22:30,-15.0,02:58,02:43,-15.0,0,Not Cancelled,0,50,0,0,0
+FL100389,2024-05-30,2024,5,Thursday,AA,American Airlines,4129,DEN,Denver,LAX,Los Angeles,13:55,13:42,-13.0,16:05,16:05,0.0,0,Not Cancelled,0,0,0,0,0
+FL100390,2024-05-31,2024,5,Friday,WN,Southwest Airlines,5394,SFO,San Francisco,JFK,New York,20:44,20:53,9.0,00:44,00:41,-3.0,0,Not Cancelled,0,48,0,0,0
+FL100391,2024-06-01,2024,6,Saturday,DL,Delta Air Lines,9617,DEN,Denver,DFW,Dallas/Fort Worth,08:13,08:13,0.0,12:41,13:14,33.0,0,Not Cancelled,0,0,0,0,0
+FL100392,2024-06-01,2024,6,Saturday,F9,Frontier Airlines,811,JFK,New York,MCO,Orlando,07:59,08:24,25.0,10:52,10:42,-10.0,0,Not Cancelled,0,0,0,0,0
+FL100393,2024-06-01,2024,6,Saturday,DL,Delta Air Lines,5569,SEA,Seattle,ATL,Atlanta,19:25,19:33,8.0,21:45,22:22,37.0,0,Not Cancelled,0,0,0,0,0
+FL100394,2024-06-01,2024,6,Saturday,AA,American Airlines,3950,DFW,Dallas/Fort Worth,ATL,Atlanta,19:45,19:45,0.0,23:21,23:24,3.0,0,Not Cancelled,0,0,0,0,0
+FL100395,2024-06-01,2024,6,Saturday,B6,JetBlue Airways,456,ORD,Chicago,JFK,New York,14:46,14:44,-2.0,18:28,18:37,9.0,0,Not Cancelled,0,0,0,0,0
+FL100396,2024-06-02,2024,6,Sunday,NK,Spirit Airlines,8164,SEA,Seattle,LAX,Los Angeles,05:34,05:41,7.0,07:12,07:41,29.0,0,Not Cancelled,0,0,0,0,0
+FL100397,2024-06-02,2024,6,Sunday,DL,Delta Air Lines,9147,LAX,Los Angeles,DEN,Denver,21:59,22:29,30.0,01:38,02:22,44.0,0,Not Cancelled,0,0,0,0,0
+FL100398,2024-06-02,2024,6,Sunday,DL,Delta Air Lines,1814,BOS,Boston,DEN,Denver,12:04,11:49,-15.0,13:58,13:38,-20.0,0,Not Cancelled,0,0,0,0,0
+FL100399,2024-06-02,2024,6,Sunday,AA,American Airlines,7620,ATL,Atlanta,DFW,Dallas/Fort Worth,21:50,21:55,5.0,01:30,01:46,16.0,0,Not Cancelled,0,0,0,0,0
+FL100400,2024-06-02,2024,6,Sunday,WN,Southwest Airlines,7041,SEA,Seattle,JFK,New York,20:40,20:49,9.0,01:52,02:31,39.0,0,Not Cancelled,0,22,0,0,0
+FL100401,2024-06-04,2024,6,Tuesday,UA,United Airlines,7082,MCO,Orlando,ORD,Chicago,20:19,21:02,43.0,23:50,00:13,23.0,0,Not Cancelled,0,0,76,0,0
+FL100402,2024-06-04,2024,6,Tuesday,DL,Delta Air Lines,4656,BOS,Boston,DFW,Dallas/Fort Worth,17:23,17:18,-5.0,21:52,22:24,32.0,0,Not Cancelled,0,0,0,0,0
+FL100403,2024-06-05,2024,6,Wednesday,AA,American Airlines,3269,DFW,Dallas/Fort Worth,LAX,Los Angeles,17:07,17:37,30.0,19:40,20:05,25.0,0,Not Cancelled,0,0,0,0,0
+FL100404,2024-06-06,2024,6,Thursday,UA,United Airlines,799,BOS,Boston,MCO,Orlando,14:35,15:11,36.0,19:45,20:03,18.0,0,Not Cancelled,0,0,0,79,0
+FL100405,2024-06-06,2024,6,Thursday,F9,Frontier Airlines,445,ORD,Chicago,DEN,Denver,05:26,05:39,13.0,10:08,10:04,-4.0,0,Not Cancelled,0,0,0,0,0
+FL100406,2024-06-06,2024,6,Thursday,WN,Southwest Airlines,1855,ORD,Chicago,BOS,Boston,11:58,11:58,0.0,17:06,17:04,-2.0,0,Not Cancelled,0,0,0,0,0
+FL100407,2024-06-07,2024,6,Friday,UA,United Airlines,5325,ORD,Chicago,DEN,Denver,18:08,18:06,-2.0,22:32,22:07,-25.0,0,Not Cancelled,0,0,0,0,35
+FL100408,2024-06-07,2024,6,Friday,AA,American Airlines,1496,SFO,San Francisco,DFW,Dallas/Fort Worth,19:37,19:38,1.0,23:37,23:33,-4.0,0,Not Cancelled,0,76,0,0,0
+FL100409,2024-06-07,2024,6,Friday,DL,Delta Air Lines,6896,SFO,San Francisco,DEN,Denver,15:04,15:27,23.0,18:32,18:49,17.0,0,Not Cancelled,0,0,0,0,0
+FL100410,2024-06-07,2024,6,Friday,DL,Delta Air Lines,6234,LAX,Los Angeles,DEN,Denver,17:46,17:54,8.0,22:57,22:48,-9.0,0,Not Cancelled,0,0,0,0,0
+FL100411,2024-06-07,2024,6,Friday,B6,JetBlue Airways,3510,ATL,Atlanta,DEN,Denver,05:23,05:40,17.0,10:14,10:37,23.0,0,Not Cancelled,0,0,0,0,0
+FL100412,2024-06-07,2024,6,Friday,NK,Spirit Airlines,964,BOS,Boston,JFK,New York,13:25,13:11,-14.0,16:26,16:14,-12.0,0,Not Cancelled,0,0,0,0,0
+FL100413,2024-06-07,2024,6,Friday,NK,Spirit Airlines,5221,DEN,Denver,LAX,Los Angeles,14:08,13:58,-10.0,15:44,15:27,-17.0,0,Not Cancelled,0,0,0,0,0
+FL100414,2024-06-07,2024,6,Friday,F9,Frontier Airlines,8247,ATL,Atlanta,SEA,Seattle,21:03,22:09,66.0,22:18,23:06,48.0,0,Not Cancelled,0,0,0,0,0
+FL100415,2024-06-08,2024,6,Saturday,F9,Frontier Airlines,3997,JFK,New York,LAX,Los Angeles,10:35,10:46,11.0,12:49,13:07,18.0,0,Not Cancelled,0,0,0,0,0
+FL100416,2024-06-08,2024,6,Saturday,F9,Frontier Airlines,8085,LAX,Los Angeles,ORD,Chicago,09:08,09:04,-4.0,10:38,10:37,-1.0,0,Not Cancelled,0,0,18,0,0
+FL100417,2024-06-08,2024,6,Saturday,AA,American Airlines,2933,SFO,San Francisco,LAX,Los Angeles,11:20,12:01,41.0,13:28,13:45,17.0,0,Not Cancelled,0,0,0,81,0
+FL100418,2024-06-08,2024,6,Saturday,AA,American Airlines,892,MCO,Orlando,DFW,Dallas/Fort Worth,08:04,08:18,14.0,09:46,10:01,15.0,0,Not Cancelled,0,0,0,0,0
+FL100419,2024-06-09,2024,6,Sunday,DL,Delta Air Lines,6534,ATL,Atlanta,SEA,Seattle,15:03,15:19,16.0,20:28,20:41,13.0,0,Not Cancelled,0,0,0,0,0
+FL100420,2024-06-09,2024,6,Sunday,WN,Southwest Airlines,8892,DEN,Denver,ATL,Atlanta,16:34,16:36,2.0,18:13,17:58,-15.0,0,Not Cancelled,54,0,80,0,0
+FL100421,2024-06-09,2024,6,Sunday,AA,American Airlines,8847,JFK,New York,SEA,Seattle,19:25,19:24,-1.0,23:19,23:16,-3.0,0,Not Cancelled,0,0,21,0,0
+FL100422,2024-06-09,2024,6,Sunday,AS,Alaska Airlines,9594,SEA,Seattle,BOS,Boston,22:29,22:26,-3.0,01:13,01:23,10.0,0,Not Cancelled,0,0,0,0,0
+FL100423,2024-06-10,2024,6,Monday,WN,Southwest Airlines,1166,SFO,San Francisco,SEA,Seattle,06:19,06:04,-15.0,08:18,08:21,3.0,0,Not Cancelled,0,59,0,0,0
+FL100424,2024-06-10,2024,6,Monday,WN,Southwest Airlines,530,ORD,Chicago,JFK,New York,09:27,09:30,3.0,13:40,13:41,1.0,0,Not Cancelled,0,0,0,0,0
+FL100425,2024-06-11,2024,6,Tuesday,AA,American Airlines,5737,SFO,San Francisco,DEN,Denver,10:24,10:38,14.0,15:46,16:06,20.0,0,Not Cancelled,0,35,42,0,0
+FL100426,2024-06-11,2024,6,Tuesday,DL,Delta Air Lines,9507,BOS,Boston,SEA,Seattle,09:29,10:15,46.0,14:05,14:22,17.0,0,Not Cancelled,0,0,0,0,0
+FL100427,2024-06-11,2024,6,Tuesday,AA,American Airlines,9978,LAX,Los Angeles,DEN,Denver,19:53,20:02,9.0,01:16,01:09,-7.0,0,Not Cancelled,0,0,0,0,0
+FL100428,2024-06-12,2024,6,Wednesday,AS,Alaska Airlines,2866,MCO,Orlando,LAX,Los Angeles,07:30,07:15,-15.0,11:15,11:03,-12.0,0,Not Cancelled,0,0,0,0,0
+FL100429,2024-06-12,2024,6,Wednesday,WN,Southwest Airlines,3814,SEA,Seattle,SFO,San Francisco,05:32,,,09:38,,,1,Airline/Carrier,0,0,0,0,0
+FL100430,2024-06-12,2024,6,Wednesday,B6,JetBlue Airways,6680,ORD,Chicago,BOS,Boston,20:29,21:46,77.0,22:21,23:17,56.0,0,Not Cancelled,0,0,0,0,0
+FL100431,2024-06-12,2024,6,Wednesday,DL,Delta Air Lines,9143,DEN,Denver,BOS,Boston,22:18,22:41,23.0,03:10,03:19,9.0,0,Not Cancelled,0,0,0,86,0
+FL100432,2024-06-12,2024,6,Wednesday,UA,United Airlines,1830,SEA,Seattle,ATL,Atlanta,09:04,08:51,-13.0,13:29,13:43,14.0,0,Not Cancelled,0,68,0,0,0
+FL100433,2024-06-12,2024,6,Wednesday,UA,United Airlines,9758,DEN,Denver,BOS,Boston,10:59,11:19,20.0,13:18,13:33,15.0,0,Not Cancelled,0,0,0,0,0
+FL100434,2024-06-13,2024,6,Thursday,B6,JetBlue Airways,8191,ORD,Chicago,DFW,Dallas/Fort Worth,14:03,13:56,-7.0,16:48,17:20,32.0,0,Not Cancelled,0,0,0,0,0
+FL100435,2024-06-13,2024,6,Thursday,B6,JetBlue Airways,774,DEN,Denver,SFO,San Francisco,14:28,14:13,-15.0,18:18,17:59,-19.0,0,Not Cancelled,0,0,0,0,0
+FL100436,2024-06-13,2024,6,Thursday,DL,Delta Air Lines,8434,SFO,San Francisco,BOS,Boston,22:50,22:44,-6.0,00:08,23:51,-17.0,0,Not Cancelled,0,45,0,0,0
+FL100437,2024-06-13,2024,6,Thursday,F9,Frontier Airlines,6451,DEN,Denver,SFO,San Francisco,12:16,12:33,17.0,16:59,17:12,13.0,0,Not Cancelled,0,0,83,0,0
+FL100438,2024-06-14,2024,6,Friday,AA,American Airlines,9784,SFO,San Francisco,BOS,Boston,05:13,04:58,-15.0,07:39,07:29,-10.0,0,Not Cancelled,0,0,0,0,0
+FL100439,2024-06-15,2024,6,Saturday,NK,Spirit Airlines,2172,BOS,Boston,ORD,Chicago,12:36,12:21,-15.0,14:10,13:49,-21.0,0,Not Cancelled,0,75,0,0,0
+FL100440,2024-06-15,2024,6,Saturday,AA,American Airlines,9925,MCO,Orlando,DEN,Denver,15:01,15:08,7.0,17:40,18:27,47.0,0,Not Cancelled,0,0,0,65,0
+FL100441,2024-06-15,2024,6,Saturday,DL,Delta Air Lines,570,BOS,Boston,DEN,Denver,14:18,14:10,-8.0,19:06,19:06,0.0,0,Not Cancelled,0,0,0,0,0
+FL100442,2024-06-15,2024,6,Saturday,AS,Alaska Airlines,850,ATL,Atlanta,LAX,Los Angeles,14:13,14:23,10.0,16:37,16:52,15.0,0,Not Cancelled,0,0,0,0,0
+FL100443,2024-06-15,2024,6,Saturday,AA,American Airlines,4531,LAX,Los Angeles,SEA,Seattle,21:36,,,01:08,,,1,Airline/Carrier,0,0,0,0,0
+FL100444,2024-06-16,2024,6,Sunday,UA,United Airlines,6613,DEN,Denver,JFK,New York,19:32,,,00:14,,,1,Weather,0,0,0,0,0
+FL100445,2024-06-16,2024,6,Sunday,UA,United Airlines,1752,BOS,Boston,SFO,San Francisco,09:31,09:16,-15.0,10:54,11:00,6.0,0,Not Cancelled,0,0,0,0,0
+FL100446,2024-06-16,2024,6,Sunday,DL,Delta Air Lines,2802,SEA,Seattle,ORD,Chicago,11:23,12:04,41.0,15:51,15:51,0.0,0,Not Cancelled,0,0,0,75,0
+FL100447,2024-06-16,2024,6,Sunday,B6,JetBlue Airways,3959,ORD,Chicago,DEN,Denver,17:00,16:45,-15.0,19:28,19:03,-25.0,0,Not Cancelled,76,0,0,0,0
+FL100448,2024-06-16,2024,6,Sunday,AS,Alaska Airlines,1343,JFK,New York,DFW,Dallas/Fort Worth,12:23,12:08,-15.0,16:35,16:24,-11.0,0,Not Cancelled,0,0,0,0,0
+FL100449,2024-06-17,2024,6,Monday,NK,Spirit Airlines,1841,SFO,San Francisco,LAX,Los Angeles,12:42,13:05,23.0,14:44,15:27,43.0,0,Not Cancelled,0,0,0,0,0
+FL100450,2024-06-17,2024,6,Monday,DL,Delta Air Lines,1572,LAX,Los Angeles,BOS,Boston,08:01,08:43,42.0,09:51,10:11,20.0,0,Not Cancelled,46,56,0,0,0
+FL100451,2024-06-17,2024,6,Monday,WN,Southwest Airlines,9544,LAX,Los Angeles,MCO,Orlando,09:34,09:47,13.0,14:10,14:31,21.0,0,Not Cancelled,0,0,0,0,0
+FL100452,2024-06-18,2024,6,Tuesday,DL,Delta Air Lines,9369,ATL,Atlanta,ORD,Chicago,18:20,18:36,16.0,23:00,23:12,12.0,0,Not Cancelled,0,0,68,0,44
+FL100453,2024-06-18,2024,6,Tuesday,DL,Delta Air Lines,6322,LAX,Los Angeles,JFK,New York,20:10,20:12,2.0,01:35,01:59,24.0,0,Not Cancelled,0,0,0,0,0
+FL100454,2024-06-18,2024,6,Tuesday,AA,American Airlines,6867,ORD,Chicago,SEA,Seattle,19:07,18:52,-15.0,23:14,22:49,-25.0,0,Not Cancelled,0,0,74,83,0
+FL100455,2024-06-18,2024,6,Tuesday,F9,Frontier Airlines,1457,MCO,Orlando,JFK,New York,10:32,10:35,3.0,13:45,14:00,15.0,0,Not Cancelled,0,0,45,0,0
+FL100456,2024-06-18,2024,6,Tuesday,NK,Spirit Airlines,599,MCO,Orlando,ATL,Atlanta,07:27,07:12,-15.0,09:31,09:20,-11.0,0,Not Cancelled,0,0,0,0,0
+FL100457,2024-06-19,2024,6,Wednesday,B6,JetBlue Airways,3831,SEA,Seattle,JFK,New York,07:52,07:37,-15.0,10:22,10:30,8.0,0,Not Cancelled,0,0,0,0,0
+FL100458,2024-06-19,2024,6,Wednesday,UA,United Airlines,9842,ATL,Atlanta,DFW,Dallas/Fort Worth,12:04,12:20,16.0,16:04,16:07,3.0,0,Not Cancelled,0,0,0,0,0
+FL100459,2024-06-19,2024,6,Wednesday,UA,United Airlines,4830,MCO,Orlando,DFW,Dallas/Fort Worth,14:19,14:04,-15.0,17:02,16:54,-8.0,0,Not Cancelled,0,0,0,0,0
+FL100460,2024-06-20,2024,6,Thursday,WN,Southwest Airlines,8096,ORD,Chicago,SFO,San Francisco,21:04,,,00:22,,,1,Weather,0,0,0,0,0
+FL100461,2024-06-20,2024,6,Thursday,WN,Southwest Airlines,3761,LAX,Los Angeles,ATL,Atlanta,21:10,20:55,-15.0,23:07,22:43,-24.0,0,Not Cancelled,0,0,0,0,0
+FL100462,2024-06-20,2024,6,Thursday,UA,United Airlines,3160,BOS,Boston,ORD,Chicago,05:02,05:15,13.0,08:09,07:58,-11.0,0,Not Cancelled,0,0,0,0,0
+FL100463,2024-06-21,2024,6,Friday,AA,American Airlines,8139,MCO,Orlando,JFK,New York,17:44,17:39,-5.0,19:59,19:49,-10.0,0,Not Cancelled,0,0,0,0,0
+FL100464,2024-06-21,2024,6,Friday,AA,American Airlines,4761,ATL,Atlanta,SFO,San Francisco,10:22,11:03,41.0,12:05,12:34,29.0,0,Not Cancelled,0,0,0,0,0
+FL100465,2024-06-22,2024,6,Saturday,F9,Frontier Airlines,7345,ORD,Chicago,JFK,New York,08:33,08:56,23.0,10:21,10:22,1.0,0,Not Cancelled,0,79,0,0,0
+FL100466,2024-06-22,2024,6,Saturday,UA,United Airlines,7292,SEA,Seattle,ATL,Atlanta,14:59,15:35,36.0,18:26,18:42,16.0,0,Not Cancelled,0,0,0,14,0
+FL100467,2024-06-22,2024,6,Saturday,F9,Frontier Airlines,7297,JFK,New York,MCO,Orlando,05:36,05:33,-3.0,08:24,07:59,-25.0,0,Not Cancelled,0,0,63,12,0
+FL100468,2024-06-23,2024,6,Sunday,AA,American Airlines,6792,DEN,Denver,BOS,Boston,11:00,11:08,8.0,12:40,12:42,2.0,0,Not Cancelled,0,0,0,40,0
+FL100469,2024-06-23,2024,6,Sunday,WN,Southwest Airlines,8112,JFK,New York,MCO,Orlando,14:56,14:41,-15.0,18:22,18:27,5.0,0,Not Cancelled,77,35,0,45,0
+FL100470,2024-06-23,2024,6,Sunday,DL,Delta Air Lines,4684,MCO,Orlando,SFO,San Francisco,09:53,09:45,-8.0,11:49,11:58,9.0,0,Not Cancelled,0,0,0,0,0
+FL100471,2024-06-23,2024,6,Sunday,DL,Delta Air Lines,3101,DEN,Denver,LAX,Los Angeles,15:40,15:36,-4.0,16:58,16:55,-3.0,0,Not Cancelled,0,0,0,0,0
+FL100472,2024-06-23,2024,6,Sunday,AA,American Airlines,5172,SEA,Seattle,MCO,Orlando,13:16,13:06,-10.0,15:04,15:04,0.0,0,Not Cancelled,0,0,0,0,0
+FL100473,2024-06-24,2024,6,Monday,AA,American Airlines,3313,SEA,Seattle,LAX,Los Angeles,19:23,19:08,-15.0,22:32,22:13,-19.0,0,Not Cancelled,0,0,0,0,0
+FL100474,2024-06-24,2024,6,Monday,NK,Spirit Airlines,527,MCO,Orlando,DFW,Dallas/Fort Worth,08:16,08:01,-15.0,13:34,13:49,15.0,0,Not Cancelled,0,0,0,0,0
+FL100475,2024-06-25,2024,6,Tuesday,DL,Delta Air Lines,3681,DEN,Denver,MCO,Orlando,06:01,05:46,-15.0,08:17,08:45,28.0,0,Not Cancelled,0,0,0,0,0
+FL100476,2024-06-25,2024,6,Tuesday,WN,Southwest Airlines,5055,DEN,Denver,ORD,Chicago,14:31,14:16,-15.0,16:58,16:53,-5.0,0,Not Cancelled,0,0,0,0,0
+FL100477,2024-06-27,2024,6,Thursday,UA,United Airlines,5251,JFK,New York,BOS,Boston,09:37,09:58,21.0,11:53,12:55,62.0,0,Not Cancelled,0,0,0,0,0
+FL100478,2024-06-27,2024,6,Thursday,UA,United Airlines,3468,JFK,New York,ORD,Chicago,17:43,17:28,-15.0,20:28,20:08,-20.0,0,Not Cancelled,0,0,0,0,0
+FL100479,2024-06-27,2024,6,Thursday,WN,Southwest Airlines,7281,LAX,Los Angeles,MCO,Orlando,06:40,06:25,-15.0,10:57,10:32,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100480,2024-06-28,2024,6,Friday,AA,American Airlines,2921,SEA,Seattle,LAX,Los Angeles,15:21,16:11,50.0,17:58,18:20,22.0,0,Not Cancelled,0,36,0,0,0
+FL100481,2024-06-28,2024,6,Friday,F9,Frontier Airlines,6510,SEA,Seattle,LAX,Los Angeles,22:49,22:49,0.0,02:51,02:49,-2.0,0,Not Cancelled,0,0,0,0,0
+FL100482,2024-06-29,2024,6,Saturday,AS,Alaska Airlines,2768,DEN,Denver,ORD,Chicago,06:40,06:49,9.0,11:44,12:32,48.0,0,Not Cancelled,0,0,63,0,0
+FL100483,2024-06-29,2024,6,Saturday,B6,JetBlue Airways,9866,SEA,Seattle,MCO,Orlando,10:25,10:51,26.0,15:41,15:52,11.0,0,Not Cancelled,31,25,7,0,0
+FL100484,2024-06-29,2024,6,Saturday,UA,United Airlines,6523,DEN,Denver,ATL,Atlanta,20:11,20:33,22.0,23:49,23:50,1.0,0,Not Cancelled,0,0,0,0,0
+FL100485,2024-06-29,2024,6,Saturday,AA,American Airlines,5612,LAX,Los Angeles,JFK,New York,14:36,14:21,-15.0,18:52,18:31,-21.0,0,Not Cancelled,0,0,9,0,0
+FL100486,2024-06-30,2024,6,Sunday,NK,Spirit Airlines,4349,ATL,Atlanta,LAX,Los Angeles,08:08,08:15,7.0,13:17,13:44,27.0,0,Not Cancelled,0,0,0,40,0
+FL100487,2024-06-30,2024,6,Sunday,DL,Delta Air Lines,7583,ORD,Chicago,JFK,New York,08:50,08:35,-15.0,13:25,13:30,5.0,0,Not Cancelled,0,0,0,61,0
+FL100488,2024-07-01,2024,7,Monday,AA,American Airlines,4315,BOS,Boston,DEN,Denver,18:45,19:51,66.0,21:16,21:55,39.0,0,Not Cancelled,0,0,20,0,0
+FL100489,2024-07-01,2024,7,Monday,DL,Delta Air Lines,8051,LAX,Los Angeles,SFO,San Francisco,20:29,20:14,-15.0,22:17,21:52,-25.0,0,Not Cancelled,0,0,0,72,0
+FL100490,2024-07-01,2024,7,Monday,AS,Alaska Airlines,1675,SEA,Seattle,ORD,Chicago,11:29,11:14,-15.0,13:13,12:50,-23.0,0,Not Cancelled,0,0,0,0,0
+FL100491,2024-07-01,2024,7,Monday,WN,Southwest Airlines,8219,DFW,Dallas/Fort Worth,DEN,Denver,13:31,13:16,-15.0,18:30,18:46,16.0,0,Not Cancelled,0,17,0,44,0
+FL100492,2024-07-02,2024,7,Tuesday,B6,JetBlue Airways,9621,SFO,San Francisco,DFW,Dallas/Fort Worth,19:05,18:50,-15.0,22:41,22:47,6.0,0,Not Cancelled,0,0,0,0,0
+FL100493,2024-07-02,2024,7,Tuesday,AS,Alaska Airlines,2501,ORD,Chicago,SEA,Seattle,08:11,08:44,33.0,10:41,11:05,24.0,0,Not Cancelled,0,63,0,0,8
+FL100494,2024-07-02,2024,7,Tuesday,DL,Delta Air Lines,2316,SEA,Seattle,DEN,Denver,08:42,09:42,60.0,11:25,12:26,61.0,0,Not Cancelled,0,12,0,0,0
+FL100495,2024-07-03,2024,7,Wednesday,NK,Spirit Airlines,9552,BOS,Boston,DEN,Denver,18:56,18:58,2.0,21:22,21:57,35.0,0,Not Cancelled,0,0,0,0,0
+FL100496,2024-07-03,2024,7,Wednesday,UA,United Airlines,4120,JFK,New York,SFO,San Francisco,08:21,08:06,-15.0,13:00,12:48,-12.0,0,Not Cancelled,0,0,0,56,0
+FL100497,2024-07-03,2024,7,Wednesday,WN,Southwest Airlines,6983,DFW,Dallas/Fort Worth,ORD,Chicago,18:52,18:37,-15.0,22:43,22:34,-9.0,0,Not Cancelled,0,0,0,34,0
+FL100498,2024-07-03,2024,7,Wednesday,AA,American Airlines,1982,LAX,Los Angeles,ORD,Chicago,13:56,13:57,1.0,18:55,18:48,-7.0,0,Not Cancelled,0,0,0,0,0
+FL100499,2024-07-03,2024,7,Wednesday,F9,Frontier Airlines,4332,DFW,Dallas/Fort Worth,ORD,Chicago,22:49,22:56,7.0,01:20,01:22,2.0,0,Not Cancelled,0,0,0,0,0
+FL100500,2024-07-04,2024,7,Thursday,DL,Delta Air Lines,7060,LAX,Los Angeles,ORD,Chicago,05:35,05:21,-14.0,08:50,08:25,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100501,2024-07-04,2024,7,Thursday,AA,American Airlines,8958,ATL,Atlanta,SEA,Seattle,22:01,22:13,12.0,23:47,23:32,-15.0,0,Not Cancelled,0,30,0,0,0
+FL100502,2024-07-05,2024,7,Friday,UA,United Airlines,4417,SFO,San Francisco,LAX,Los Angeles,09:03,09:18,15.0,14:25,14:06,-19.0,0,Not Cancelled,0,0,0,0,0
+FL100503,2024-07-05,2024,7,Friday,AA,American Airlines,843,ORD,Chicago,BOS,Boston,05:37,05:52,15.0,09:02,09:33,31.0,0,Not Cancelled,0,0,0,21,0
+FL100504,2024-07-05,2024,7,Friday,AA,American Airlines,4194,DEN,Denver,SEA,Seattle,18:01,18:00,-1.0,21:37,21:13,-24.0,0,Not Cancelled,0,0,0,0,0
+FL100505,2024-07-06,2024,7,Saturday,WN,Southwest Airlines,6464,ATL,Atlanta,DFW,Dallas/Fort Worth,14:35,14:20,-15.0,17:35,17:55,20.0,0,Not Cancelled,0,0,0,0,0
+FL100506,2024-07-06,2024,7,Saturday,UA,United Airlines,8762,MCO,Orlando,ORD,Chicago,20:04,20:26,22.0,22:28,22:33,5.0,0,Not Cancelled,0,74,0,0,0
+FL100507,2024-07-07,2024,7,Sunday,NK,Spirit Airlines,8354,MCO,Orlando,DEN,Denver,06:57,07:10,13.0,12:13,12:51,38.0,0,Not Cancelled,0,0,55,0,0
+FL100508,2024-07-07,2024,7,Sunday,DL,Delta Air Lines,7618,MCO,Orlando,JFK,New York,06:27,06:50,23.0,09:46,09:58,12.0,0,Not Cancelled,7,0,58,0,0
+FL100509,2024-07-07,2024,7,Sunday,B6,JetBlue Airways,1736,ATL,Atlanta,ORD,Chicago,15:12,15:42,30.0,19:19,19:12,-7.0,0,Not Cancelled,26,0,0,76,0
+FL100510,2024-07-07,2024,7,Sunday,UA,United Airlines,5246,ORD,Chicago,BOS,Boston,20:52,20:37,-15.0,22:16,22:27,11.0,0,Not Cancelled,0,0,0,0,0
+FL100511,2024-07-08,2024,7,Monday,WN,Southwest Airlines,5802,BOS,Boston,DEN,Denver,12:18,12:03,-15.0,14:43,14:55,12.0,0,Not Cancelled,48,21,0,0,0
+FL100512,2024-07-08,2024,7,Monday,WN,Southwest Airlines,4738,JFK,New York,LAX,Los Angeles,19:21,19:08,-13.0,00:01,23:42,-19.0,0,Not Cancelled,0,79,0,5,0
+FL100513,2024-07-09,2024,7,Tuesday,UA,United Airlines,9237,DFW,Dallas/Fort Worth,DEN,Denver,21:18,21:03,-15.0,22:55,22:43,-12.0,0,Not Cancelled,0,0,0,72,22
+FL100514,2024-07-09,2024,7,Tuesday,F9,Frontier Airlines,9602,DFW,Dallas/Fort Worth,BOS,Boston,20:39,21:12,33.0,22:19,22:36,17.0,0,Not Cancelled,0,0,0,0,0
+FL100515,2024-07-09,2024,7,Tuesday,DL,Delta Air Lines,2181,DEN,Denver,BOS,Boston,14:09,14:19,10.0,18:50,18:57,7.0,0,Not Cancelled,0,0,0,34,0
+FL100516,2024-07-10,2024,7,Wednesday,AA,American Airlines,9568,BOS,Boston,SEA,Seattle,17:34,18:07,33.0,20:07,20:34,27.0,0,Not Cancelled,0,0,0,0,0
+FL100517,2024-07-10,2024,7,Wednesday,WN,Southwest Airlines,8479,DFW,Dallas/Fort Worth,LAX,Los Angeles,14:27,14:42,15.0,16:51,17:00,9.0,0,Not Cancelled,0,0,0,0,0
+FL100518,2024-07-10,2024,7,Wednesday,AS,Alaska Airlines,7076,BOS,Boston,ATL,Atlanta,17:08,17:14,6.0,20:47,20:24,-23.0,0,Not Cancelled,0,0,52,0,0
+FL100519,2024-07-10,2024,7,Wednesday,AA,American Airlines,3875,SFO,San Francisco,SEA,Seattle,15:12,,,17:16,,,1,National Air System,0,0,0,0,0
+FL100520,2024-07-11,2024,7,Thursday,UA,United Airlines,7624,BOS,Boston,ORD,Chicago,14:27,14:44,17.0,15:52,16:20,28.0,0,Not Cancelled,0,18,0,0,0
+FL100521,2024-07-11,2024,7,Thursday,NK,Spirit Airlines,5902,MCO,Orlando,BOS,Boston,12:51,13:06,15.0,14:07,14:19,12.0,0,Not Cancelled,0,0,0,57,0
+FL100522,2024-07-12,2024,7,Friday,B6,JetBlue Airways,9000,ORD,Chicago,SEA,Seattle,16:45,17:32,47.0,18:20,18:39,19.0,0,Not Cancelled,0,0,0,0,0
+FL100523,2024-07-13,2024,7,Saturday,F9,Frontier Airlines,7140,MCO,Orlando,LAX,Los Angeles,18:31,18:49,18.0,20:26,20:22,-4.0,0,Not Cancelled,0,0,0,0,0
+FL100524,2024-07-13,2024,7,Saturday,WN,Southwest Airlines,9645,DFW,Dallas/Fort Worth,BOS,Boston,21:32,21:30,-2.0,01:44,01:35,-9.0,0,Not Cancelled,0,0,63,0,0
+FL100525,2024-07-13,2024,7,Saturday,WN,Southwest Airlines,4249,DEN,Denver,MCO,Orlando,16:02,15:47,-15.0,18:32,18:45,13.0,0,Not Cancelled,0,0,0,0,0
+FL100526,2024-07-13,2024,7,Saturday,DL,Delta Air Lines,914,DEN,Denver,JFK,New York,06:48,07:07,19.0,08:21,08:17,-4.0,0,Not Cancelled,0,76,0,0,0
+FL100527,2024-07-14,2024,7,Sunday,F9,Frontier Airlines,4970,DFW,Dallas/Fort Worth,ATL,Atlanta,15:34,16:19,45.0,16:52,17:38,46.0,0,Not Cancelled,0,0,0,0,0
+FL100528,2024-07-14,2024,7,Sunday,UA,United Airlines,9972,ATL,Atlanta,DFW,Dallas/Fort Worth,10:41,10:46,5.0,13:57,14:04,7.0,0,Not Cancelled,0,0,0,0,0
+FL100529,2024-07-15,2024,7,Monday,B6,JetBlue Airways,6584,DFW,Dallas/Fort Worth,LAX,Los Angeles,05:28,,,10:17,,,1,Weather,0,0,0,0,0
+FL100530,2024-07-15,2024,7,Monday,UA,United Airlines,7059,DFW,Dallas/Fort Worth,SFO,San Francisco,06:18,,,08:59,,,1,Weather,0,0,0,0,0
+FL100531,2024-07-15,2024,7,Monday,WN,Southwest Airlines,6290,ORD,Chicago,ATL,Atlanta,15:38,15:42,4.0,17:09,17:07,-2.0,0,Not Cancelled,0,0,0,0,0
+FL100532,2024-07-16,2024,7,Tuesday,B6,JetBlue Airways,5967,ATL,Atlanta,DEN,Denver,22:00,22:10,10.0,00:13,00:22,9.0,0,Not Cancelled,0,0,0,0,0
+FL100533,2024-07-16,2024,7,Tuesday,UA,United Airlines,707,ATL,Atlanta,SEA,Seattle,14:06,13:55,-11.0,17:28,17:12,-16.0,0,Not Cancelled,0,79,0,27,0
+FL100534,2024-07-17,2024,7,Wednesday,NK,Spirit Airlines,4189,BOS,Boston,SFO,San Francisco,13:00,14:10,70.0,15:03,16:01,58.0,0,Not Cancelled,0,51,0,0,0
+FL100535,2024-07-17,2024,7,Wednesday,UA,United Airlines,955,ATL,Atlanta,DFW,Dallas/Fort Worth,06:35,,,11:59,,,1,Weather,0,0,0,0,0
+FL100536,2024-07-17,2024,7,Wednesday,WN,Southwest Airlines,3429,ATL,Atlanta,JFK,New York,17:09,17:04,-5.0,21:38,22:10,32.0,0,Not Cancelled,0,0,0,35,0
+FL100537,2024-07-17,2024,7,Wednesday,DL,Delta Air Lines,7225,ATL,Atlanta,DFW,Dallas/Fort Worth,05:59,06:02,3.0,08:41,08:49,8.0,0,Not Cancelled,0,0,79,0,0
+FL100538,2024-07-18,2024,7,Thursday,UA,United Airlines,8060,DFW,Dallas/Fort Worth,SEA,Seattle,20:08,19:53,-15.0,01:25,01:00,-25.0,0,Not Cancelled,99,0,0,0,0
+FL100539,2024-07-18,2024,7,Thursday,UA,United Airlines,2313,JFK,New York,MCO,Orlando,19:41,19:29,-12.0,22:18,22:33,15.0,0,Not Cancelled,0,0,0,46,0
+FL100540,2024-07-18,2024,7,Thursday,AA,American Airlines,6578,MCO,Orlando,SEA,Seattle,22:50,23:21,31.0,00:40,01:04,24.0,0,Not Cancelled,0,0,0,54,0
+FL100541,2024-07-18,2024,7,Thursday,AA,American Airlines,2341,SEA,Seattle,JFK,New York,10:07,09:59,-8.0,15:21,15:49,28.0,0,Not Cancelled,0,0,0,0,0
+FL100542,2024-07-19,2024,7,Friday,WN,Southwest Airlines,2086,JFK,New York,SFO,San Francisco,07:54,07:39,-15.0,13:13,13:26,13.0,0,Not Cancelled,0,0,0,37,0
+FL100543,2024-07-19,2024,7,Friday,WN,Southwest Airlines,9603,ATL,Atlanta,BOS,Boston,10:23,10:59,36.0,12:57,13:13,16.0,0,Not Cancelled,0,0,0,0,0
+FL100544,2024-07-19,2024,7,Friday,WN,Southwest Airlines,6137,SEA,Seattle,JFK,New York,19:23,20:00,37.0,23:09,23:47,38.0,0,Not Cancelled,0,0,0,0,0
+FL100545,2024-07-19,2024,7,Friday,AA,American Airlines,2055,ATL,Atlanta,JFK,New York,08:56,09:15,19.0,10:55,10:58,3.0,0,Not Cancelled,0,0,0,0,0
+FL100546,2024-07-19,2024,7,Friday,DL,Delta Air Lines,1497,SFO,San Francisco,SEA,Seattle,20:58,20:49,-9.0,00:56,00:50,-6.0,0,Not Cancelled,0,0,0,0,0
+FL100547,2024-07-19,2024,7,Friday,DL,Delta Air Lines,589,LAX,Los Angeles,SFO,San Francisco,07:46,07:42,-4.0,11:56,12:07,11.0,0,Not Cancelled,0,0,0,0,0
+FL100548,2024-07-21,2024,7,Sunday,B6,JetBlue Airways,5018,MCO,Orlando,SEA,Seattle,05:52,05:44,-8.0,10:08,10:22,14.0,0,Not Cancelled,0,52,0,0,0
+FL100549,2024-07-21,2024,7,Sunday,AS,Alaska Airlines,1102,ORD,Chicago,JFK,New York,08:56,08:41,-15.0,12:36,12:40,4.0,0,Not Cancelled,0,0,0,0,0
+FL100550,2024-07-21,2024,7,Sunday,DL,Delta Air Lines,5875,SFO,San Francisco,MCO,Orlando,18:34,18:19,-15.0,22:48,22:43,-5.0,0,Not Cancelled,0,28,0,0,0
+FL100551,2024-07-21,2024,7,Sunday,WN,Southwest Airlines,4393,LAX,Los Angeles,ATL,Atlanta,15:50,15:40,-10.0,19:26,20:01,35.0,0,Not Cancelled,0,29,0,0,0
+FL100552,2024-07-21,2024,7,Sunday,AA,American Airlines,6392,JFK,New York,ATL,Atlanta,11:23,11:08,-15.0,16:07,15:56,-11.0,0,Not Cancelled,0,0,0,0,0
+FL100553,2024-07-22,2024,7,Monday,DL,Delta Air Lines,2154,BOS,Boston,ATL,Atlanta,16:48,16:33,-15.0,18:48,18:23,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100554,2024-07-22,2024,7,Monday,AA,American Airlines,1537,SEA,Seattle,JFK,New York,16:40,16:52,12.0,19:58,19:49,-9.0,0,Not Cancelled,0,0,51,0,0
+FL100555,2024-07-22,2024,7,Monday,DL,Delta Air Lines,1097,LAX,Los Angeles,SEA,Seattle,14:59,15:07,8.0,18:00,18:31,31.0,0,Not Cancelled,0,0,0,0,37
+FL100556,2024-07-22,2024,7,Monday,WN,Southwest Airlines,1046,LAX,Los Angeles,DFW,Dallas/Fort Worth,14:15,15:01,46.0,17:46,18:30,44.0,0,Not Cancelled,0,0,0,0,0
+FL100557,2024-07-22,2024,7,Monday,NK,Spirit Airlines,815,SEA,Seattle,DFW,Dallas/Fort Worth,06:49,06:46,-3.0,08:40,08:43,3.0,0,Not Cancelled,0,38,39,81,0
+FL100558,2024-07-23,2024,7,Tuesday,DL,Delta Air Lines,2660,ORD,Chicago,MCO,Orlando,09:40,09:49,9.0,12:17,12:16,-1.0,0,Not Cancelled,0,0,0,0,0
+FL100559,2024-07-25,2024,7,Thursday,WN,Southwest Airlines,8023,DFW,Dallas/Fort Worth,SEA,Seattle,14:29,14:42,13.0,19:47,19:53,6.0,0,Not Cancelled,0,0,0,0,0
+FL100560,2024-07-25,2024,7,Thursday,B6,JetBlue Airways,6108,LAX,Los Angeles,SFO,San Francisco,07:26,07:31,5.0,09:07,09:01,-6.0,0,Not Cancelled,0,51,0,0,0
+FL100561,2024-07-25,2024,7,Thursday,F9,Frontier Airlines,2578,ATL,Atlanta,JFK,New York,13:33,14:06,33.0,17:30,18:00,30.0,0,Not Cancelled,0,0,38,0,0
+FL100562,2024-07-25,2024,7,Thursday,WN,Southwest Airlines,9322,DFW,Dallas/Fort Worth,LAX,Los Angeles,07:06,07:30,24.0,11:10,11:29,19.0,0,Not Cancelled,45,10,0,0,0
+FL100563,2024-07-26,2024,7,Friday,DL,Delta Air Lines,7633,LAX,Los Angeles,ATL,Atlanta,19:10,19:20,10.0,22:26,22:44,18.0,0,Not Cancelled,0,53,27,0,0
+FL100564,2024-07-26,2024,7,Friday,WN,Southwest Airlines,7812,SEA,Seattle,DFW,Dallas/Fort Worth,06:51,06:50,-1.0,08:14,08:21,7.0,0,Not Cancelled,0,0,50,0,0
+FL100565,2024-07-27,2024,7,Saturday,DL,Delta Air Lines,8994,SEA,Seattle,BOS,Boston,06:39,06:32,-7.0,08:02,07:52,-10.0,0,Not Cancelled,0,0,0,0,0
+FL100566,2024-07-28,2024,7,Sunday,F9,Frontier Airlines,7481,DEN,Denver,LAX,Los Angeles,16:28,16:13,-15.0,18:53,18:28,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100567,2024-07-28,2024,7,Sunday,UA,United Airlines,9571,LAX,Los Angeles,SEA,Seattle,08:58,08:45,-13.0,10:39,10:14,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100568,2024-07-28,2024,7,Sunday,WN,Southwest Airlines,3368,DFW,Dallas/Fort Worth,SEA,Seattle,11:19,11:09,-10.0,12:58,13:41,43.0,0,Not Cancelled,0,0,0,0,0
+FL100569,2024-07-28,2024,7,Sunday,AA,American Airlines,8575,SEA,Seattle,DEN,Denver,10:39,10:24,-15.0,12:34,12:49,15.0,0,Not Cancelled,0,35,0,0,0
+FL100570,2024-07-28,2024,7,Sunday,UA,United Airlines,1205,DEN,Denver,DFW,Dallas/Fort Worth,08:53,09:10,17.0,10:56,11:29,33.0,0,Not Cancelled,0,37,0,0,0
+FL100571,2024-07-29,2024,7,Monday,NK,Spirit Airlines,3071,SEA,Seattle,SFO,San Francisco,18:42,19:24,42.0,23:30,23:46,16.0,0,Not Cancelled,0,0,0,0,0
+FL100572,2024-07-30,2024,7,Tuesday,WN,Southwest Airlines,8929,MCO,Orlando,ATL,Atlanta,17:27,17:12,-15.0,21:24,21:16,-8.0,0,Not Cancelled,0,0,0,0,0
+FL100573,2024-07-30,2024,7,Tuesday,UA,United Airlines,1420,SFO,San Francisco,LAX,Los Angeles,09:17,09:30,13.0,10:39,10:37,-2.0,0,Not Cancelled,0,0,0,0,0
+FL100574,2024-07-30,2024,7,Tuesday,NK,Spirit Airlines,5057,ORD,Chicago,MCO,Orlando,17:21,17:09,-12.0,21:16,20:51,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100575,2024-07-31,2024,7,Wednesday,AS,Alaska Airlines,3471,BOS,Boston,SFO,San Francisco,17:50,17:44,-6.0,19:39,19:28,-11.0,0,Not Cancelled,0,74,0,0,0
+FL100576,2024-07-31,2024,7,Wednesday,DL,Delta Air Lines,1094,SFO,San Francisco,SEA,Seattle,14:42,14:27,-15.0,17:44,18:00,16.0,0,Not Cancelled,0,0,0,0,0
+FL100577,2024-07-31,2024,7,Wednesday,WN,Southwest Airlines,2435,SFO,San Francisco,ATL,Atlanta,15:24,15:43,19.0,16:48,17:20,32.0,0,Not Cancelled,0,0,0,0,0
+FL100578,2024-07-31,2024,7,Wednesday,UA,United Airlines,5395,MCO,Orlando,DFW,Dallas/Fort Worth,21:49,21:39,-10.0,23:26,23:05,-21.0,0,Not Cancelled,0,50,0,10,0
+FL100579,2024-08-01,2024,8,Thursday,WN,Southwest Airlines,6343,MCO,Orlando,DEN,Denver,13:10,13:39,29.0,14:58,15:10,12.0,0,Not Cancelled,0,0,0,0,0
+FL100580,2024-08-02,2024,8,Friday,DL,Delta Air Lines,6785,ATL,Atlanta,ORD,Chicago,11:56,11:52,-4.0,15:01,15:12,11.0,0,Not Cancelled,0,0,0,0,0
+FL100581,2024-08-03,2024,8,Saturday,DL,Delta Air Lines,1401,MCO,Orlando,DFW,Dallas/Fort Worth,14:42,14:28,-14.0,17:55,17:39,-16.0,0,Not Cancelled,9,0,0,0,0
+FL100582,2024-08-03,2024,8,Saturday,NK,Spirit Airlines,3266,SEA,Seattle,BOS,Boston,20:02,19:47,-15.0,22:46,22:38,-8.0,0,Not Cancelled,0,0,0,33,0
+FL100583,2024-08-03,2024,8,Saturday,NK,Spirit Airlines,1131,DEN,Denver,DFW,Dallas/Fort Worth,17:46,18:05,19.0,21:39,22:02,23.0,0,Not Cancelled,0,0,0,0,0
+FL100584,2024-08-03,2024,8,Saturday,AS,Alaska Airlines,191,ORD,Chicago,SEA,Seattle,06:21,06:43,22.0,10:39,11:04,25.0,0,Not Cancelled,0,0,0,57,0
+FL100585,2024-08-03,2024,8,Saturday,F9,Frontier Airlines,3966,SEA,Seattle,JFK,New York,13:16,13:38,22.0,17:36,18:00,24.0,0,Not Cancelled,0,0,0,0,0
+FL100586,2024-08-04,2024,8,Sunday,B6,JetBlue Airways,6253,DEN,Denver,SFO,San Francisco,18:19,19:24,65.0,22:01,22:25,24.0,0,Not Cancelled,0,30,0,0,0
+FL100587,2024-08-04,2024,8,Sunday,B6,JetBlue Airways,3770,LAX,Los Angeles,DFW,Dallas/Fort Worth,09:01,09:46,45.0,12:35,12:55,20.0,0,Not Cancelled,0,0,0,0,0
+FL100588,2024-08-04,2024,8,Sunday,B6,JetBlue Airways,496,SFO,San Francisco,DEN,Denver,22:47,22:51,4.0,02:07,01:53,-14.0,0,Not Cancelled,0,0,0,19,0
+FL100589,2024-08-05,2024,8,Monday,UA,United Airlines,2277,SFO,San Francisco,JFK,New York,19:32,19:30,-2.0,21:47,21:23,-24.0,0,Not Cancelled,0,51,0,0,0
+FL100590,2024-08-05,2024,8,Monday,UA,United Airlines,4384,BOS,Boston,DEN,Denver,20:14,20:31,17.0,23:33,23:44,11.0,0,Not Cancelled,0,0,0,0,0
+FL100591,2024-08-06,2024,8,Tuesday,DL,Delta Air Lines,3621,DFW,Dallas/Fort Worth,SEA,Seattle,06:28,06:13,-15.0,07:45,07:48,3.0,0,Not Cancelled,0,0,0,0,0
+FL100592,2024-08-06,2024,8,Tuesday,WN,Southwest Airlines,8264,DEN,Denver,ATL,Atlanta,15:26,15:59,33.0,20:47,20:45,-2.0,0,Not Cancelled,0,0,0,0,0
+FL100593,2024-08-06,2024,8,Tuesday,DL,Delta Air Lines,6019,BOS,Boston,ATL,Atlanta,14:30,,,17:19,,,1,Airline/Carrier,0,0,0,0,0
+FL100594,2024-08-07,2024,8,Wednesday,DL,Delta Air Lines,9987,JFK,New York,SEA,Seattle,16:16,16:24,8.0,20:43,21:02,19.0,0,Not Cancelled,0,0,0,0,0
+FL100595,2024-08-07,2024,8,Wednesday,WN,Southwest Airlines,1837,DEN,Denver,SFO,San Francisco,20:18,20:39,21.0,01:36,01:22,-14.0,0,Not Cancelled,0,0,0,0,0
+FL100596,2024-08-07,2024,8,Wednesday,UA,United Airlines,3765,DEN,Denver,ATL,Atlanta,11:21,12:08,47.0,14:42,15:18,36.0,0,Not Cancelled,0,69,0,0,0
+FL100597,2024-08-08,2024,8,Thursday,DL,Delta Air Lines,964,ORD,Chicago,BOS,Boston,14:36,14:42,6.0,19:30,20:01,31.0,0,Not Cancelled,83,0,0,0,0
+FL100598,2024-08-08,2024,8,Thursday,AS,Alaska Airlines,299,JFK,New York,ATL,Atlanta,17:13,17:11,-2.0,20:30,20:40,10.0,0,Not Cancelled,0,5,0,0,0
+FL100599,2024-08-08,2024,8,Thursday,AS,Alaska Airlines,9246,DEN,Denver,BOS,Boston,18:33,19:10,37.0,20:21,20:17,-4.0,0,Not Cancelled,0,11,0,0,0
+FL100600,2024-08-09,2024,8,Friday,AA,American Airlines,4979,SFO,San Francisco,SEA,Seattle,18:52,19:22,30.0,20:13,20:50,37.0,0,Not Cancelled,0,0,0,68,0
+FL100601,2024-08-09,2024,8,Friday,AA,American Airlines,6631,LAX,Los Angeles,BOS,Boston,11:03,11:02,-1.0,12:52,12:41,-11.0,0,Not Cancelled,0,0,0,0,0
+FL100602,2024-08-09,2024,8,Friday,DL,Delta Air Lines,2834,SFO,San Francisco,BOS,Boston,22:58,23:00,2.0,04:13,04:28,15.0,0,Not Cancelled,0,0,0,0,0
+FL100603,2024-08-10,2024,8,Saturday,AS,Alaska Airlines,610,DFW,Dallas/Fort Worth,ORD,Chicago,05:10,05:16,6.0,08:26,08:23,-3.0,0,Not Cancelled,0,71,0,0,0
+FL100604,2024-08-11,2024,8,Sunday,AS,Alaska Airlines,8937,SFO,San Francisco,SEA,Seattle,13:51,14:01,10.0,16:27,16:37,10.0,0,Not Cancelled,39,0,0,0,0
+FL100605,2024-08-11,2024,8,Sunday,AA,American Airlines,6617,BOS,Boston,DFW,Dallas/Fort Worth,15:57,,,19:05,,,1,Weather,0,0,0,0,0
+FL100606,2024-08-12,2024,8,Monday,B6,JetBlue Airways,7143,DFW,Dallas/Fort Worth,JFK,New York,06:06,05:51,-15.0,08:26,08:16,-10.0,0,Not Cancelled,0,74,0,0,0
+FL100607,2024-08-12,2024,8,Monday,AA,American Airlines,5379,ORD,Chicago,DEN,Denver,13:07,12:53,-14.0,18:03,17:49,-14.0,0,Not Cancelled,0,0,0,0,0
+FL100608,2024-08-12,2024,8,Monday,UA,United Airlines,4102,SFO,San Francisco,LAX,Los Angeles,15:43,15:28,-15.0,21:12,20:57,-15.0,0,Not Cancelled,0,63,0,0,0
+FL100609,2024-08-12,2024,8,Monday,F9,Frontier Airlines,4280,SFO,San Francisco,MCO,Orlando,15:56,15:56,0.0,17:32,17:15,-17.0,0,Not Cancelled,0,0,84,0,0
+FL100610,2024-08-12,2024,8,Monday,DL,Delta Air Lines,7643,SFO,San Francisco,ORD,Chicago,07:08,07:25,17.0,11:26,11:45,19.0,0,Not Cancelled,0,0,0,0,0
+FL100611,2024-08-13,2024,8,Tuesday,AA,American Airlines,2349,JFK,New York,ATL,Atlanta,09:59,10:02,3.0,12:39,12:46,7.0,0,Not Cancelled,0,0,0,15,0
+FL100612,2024-08-13,2024,8,Tuesday,UA,United Airlines,3477,SFO,San Francisco,DEN,Denver,09:24,09:35,11.0,10:51,10:36,-15.0,0,Not Cancelled,0,0,0,0,0
+FL100613,2024-08-13,2024,8,Tuesday,WN,Southwest Airlines,3143,SFO,San Francisco,MCO,Orlando,16:31,16:16,-15.0,21:41,21:46,5.0,0,Not Cancelled,0,0,83,0,0
+FL100614,2024-08-13,2024,8,Tuesday,NK,Spirit Airlines,5264,ATL,Atlanta,JFK,New York,10:55,10:57,2.0,12:25,12:26,1.0,0,Not Cancelled,0,0,0,0,0
+FL100615,2024-08-15,2024,8,Thursday,F9,Frontier Airlines,9678,SEA,Seattle,JFK,New York,15:17,15:46,29.0,17:24,17:49,25.0,0,Not Cancelled,24,0,0,61,0
+FL100616,2024-08-15,2024,8,Thursday,AA,American Airlines,9234,LAX,Los Angeles,ORD,Chicago,18:09,18:30,21.0,19:30,20:02,32.0,0,Not Cancelled,86,0,0,0,0
+FL100617,2024-08-16,2024,8,Friday,AA,American Airlines,5493,ATL,Atlanta,ORD,Chicago,19:21,19:11,-10.0,22:36,22:35,-1.0,0,Not Cancelled,0,0,0,0,0
+FL100618,2024-08-17,2024,8,Saturday,AS,Alaska Airlines,2081,LAX,Los Angeles,SFO,San Francisco,08:18,08:23,5.0,12:05,12:30,25.0,0,Not Cancelled,0,0,0,25,0
+FL100619,2024-08-17,2024,8,Saturday,DL,Delta Air Lines,9409,LAX,Los Angeles,SFO,San Francisco,21:15,,,23:51,,,1,Weather,0,0,0,0,0
+FL100620,2024-08-17,2024,8,Saturday,NK,Spirit Airlines,3198,ATL,Atlanta,BOS,Boston,07:59,08:12,13.0,09:32,10:01,29.0,0,Not Cancelled,0,0,0,0,0
+FL100621,2024-08-18,2024,8,Sunday,WN,Southwest Airlines,3627,BOS,Boston,JFK,New York,05:23,05:11,-12.0,07:07,07:00,-7.0,0,Not Cancelled,0,20,0,0,0
+FL100622,2024-08-18,2024,8,Sunday,AA,American Airlines,8866,DEN,Denver,BOS,Boston,05:48,05:51,3.0,11:01,11:13,12.0,0,Not Cancelled,0,0,0,31,0
+FL100623,2024-08-18,2024,8,Sunday,AS,Alaska Airlines,2706,ORD,Chicago,MCO,Orlando,08:37,08:40,3.0,13:17,13:27,10.0,0,Not Cancelled,0,0,10,0,0
+FL100624,2024-08-18,2024,8,Sunday,AA,American Airlines,4672,LAX,Los Angeles,ATL,Atlanta,20:43,20:46,3.0,01:56,02:19,23.0,0,Not Cancelled,0,0,0,0,0
+FL100625,2024-08-19,2024,8,Monday,UA,United Airlines,9175,MCO,Orlando,ORD,Chicago,08:44,,,12:14,,,1,Weather,0,0,0,0,0
+FL100626,2024-08-19,2024,8,Monday,WN,Southwest Airlines,3246,SEA,Seattle,ORD,Chicago,17:28,17:13,-15.0,21:02,20:44,-18.0,0,Not Cancelled,0,0,0,0,0
+FL100627,2024-08-20,2024,8,Tuesday,UA,United Airlines,6280,SEA,Seattle,ATL,Atlanta,12:31,12:16,-15.0,17:06,16:50,-16.0,0,Not Cancelled,0,0,0,0,0
+FL100628,2024-08-20,2024,8,Tuesday,WN,Southwest Airlines,469,DEN,Denver,DFW,Dallas/Fort Worth,05:43,05:44,1.0,09:35,09:37,2.0,0,Not Cancelled,0,0,76,0,0
+FL100629,2024-08-20,2024,8,Tuesday,WN,Southwest Airlines,9955,MCO,Orlando,SFO,San Francisco,12:59,13:00,1.0,16:05,15:55,-10.0,0,Not Cancelled,0,0,0,0,0
+FL100630,2024-08-20,2024,8,Tuesday,F9,Frontier Airlines,4247,MCO,Orlando,ORD,Chicago,05:30,05:31,1.0,07:59,07:45,-14.0,0,Not Cancelled,63,0,0,0,0
+FL100631,2024-08-20,2024,8,Tuesday,F9,Frontier Airlines,6735,LAX,Los Angeles,DFW,Dallas/Fort Worth,13:34,13:45,11.0,16:52,16:29,-23.0,0,Not Cancelled,0,0,0,0,0
+FL100632,2024-08-20,2024,8,Tuesday,UA,United Airlines,5055,JFK,New York,DEN,Denver,15:03,15:10,7.0,16:34,16:16,-18.0,0,Not Cancelled,0,0,0,0,0
+FL100633,2024-08-20,2024,8,Tuesday,AA,American Airlines,4395,ATL,Atlanta,ORD,Chicago,14:23,14:51,28.0,16:27,17:23,56.0,0,Not Cancelled,70,0,0,0,0
+FL100634,2024-08-20,2024,8,Tuesday,B6,JetBlue Airways,4122,SEA,Seattle,DFW,Dallas/Fort Worth,10:05,10:14,9.0,14:28,14:24,-4.0,0,Not Cancelled,17,74,0,0,0
+FL100635,2024-08-21,2024,8,Wednesday,F9,Frontier Airlines,275,BOS,Boston,ATL,Atlanta,18:47,19:12,25.0,23:43,00:37,54.0,0,Not Cancelled,0,0,0,0,0
+FL100636,2024-08-21,2024,8,Wednesday,DL,Delta Air Lines,2846,LAX,Los Angeles,SEA,Seattle,15:44,15:33,-11.0,17:24,17:24,0.0,0,Not Cancelled,0,72,28,0,0
+FL100637,2024-08-22,2024,8,Thursday,UA,United Airlines,3868,JFK,New York,MCO,Orlando,09:35,09:55,20.0,11:14,11:25,11.0,0,Not Cancelled,0,69,0,0,0
+FL100638,2024-08-23,2024,8,Friday,UA,United Airlines,3754,LAX,Los Angeles,JFK,New York,12:49,13:04,15.0,14:25,14:17,-8.0,0,Not Cancelled,0,0,0,51,0
+FL100639,2024-08-23,2024,8,Friday,AA,American Airlines,2807,ATL,Atlanta,SFO,San Francisco,06:57,07:25,28.0,11:33,11:48,15.0,0,Not Cancelled,0,0,0,0,0
+FL100640,2024-08-23,2024,8,Friday,WN,Southwest Airlines,6459,SFO,San Francisco,BOS,Boston,21:37,21:59,22.0,00:11,01:00,49.0,0,Not Cancelled,0,0,0,0,0
+FL100641,2024-08-25,2024,8,Sunday,DL,Delta Air Lines,8307,SEA,Seattle,MCO,Orlando,18:33,18:49,16.0,21:11,21:46,35.0,0,Not Cancelled,0,0,0,0,0
+FL100642,2024-08-25,2024,8,Sunday,B6,JetBlue Airways,8922,BOS,Boston,ATL,Atlanta,10:10,10:19,9.0,11:28,11:42,14.0,0,Not Cancelled,0,0,0,0,0
+FL100643,2024-08-25,2024,8,Sunday,AS,Alaska Airlines,9724,BOS,Boston,MCO,Orlando,17:08,17:15,7.0,22:31,22:18,-13.0,0,Not Cancelled,0,0,0,0,0
+FL100644,2024-08-25,2024,8,Sunday,AS,Alaska Airlines,6531,LAX,Los Angeles,ATL,Atlanta,17:13,17:40,27.0,20:18,20:18,0.0,0,Not Cancelled,0,0,0,0,0
+FL100645,2024-08-26,2024,8,Monday,UA,United Airlines,4168,BOS,Boston,ATL,Atlanta,15:58,15:48,-10.0,20:36,20:18,-18.0,0,Not Cancelled,0,0,0,0,0
+FL100646,2024-08-26,2024,8,Monday,DL,Delta Air Lines,6496,JFK,New York,ORD,Chicago,05:58,05:45,-13.0,10:13,10:23,10.0,0,Not Cancelled,0,0,64,0,0
+FL100647,2024-08-26,2024,8,Monday,B6,JetBlue Airways,1410,SFO,San Francisco,SEA,Seattle,20:48,21:03,15.0,22:39,23:16,37.0,0,Not Cancelled,0,0,0,0,0
+FL100648,2024-08-26,2024,8,Monday,AS,Alaska Airlines,8186,SFO,San Francisco,ATL,Atlanta,22:12,22:23,11.0,02:51,03:04,13.0,0,Not Cancelled,0,0,0,64,0
+FL100649,2024-08-27,2024,8,Tuesday,UA,United Airlines,5395,BOS,Boston,DEN,Denver,22:32,22:18,-14.0,02:07,01:54,-13.0,0,Not Cancelled,0,0,0,0,0
+FL100650,2024-08-27,2024,8,Tuesday,NK,Spirit Airlines,1734,SEA,Seattle,DEN,Denver,22:39,22:50,11.0,02:28,03:04,36.0,0,Not Cancelled,0,0,0,0,0
+FL100651,2024-08-28,2024,8,Wednesday,AA,American Airlines,4315,DFW,Dallas/Fort Worth,LAX,Los Angeles,21:43,21:48,5.0,23:49,23:38,-11.0,0,Not Cancelled,0,0,59,0,0
+FL100652,2024-08-28,2024,8,Wednesday,NK,Spirit Airlines,3080,ATL,Atlanta,BOS,Boston,18:18,18:03,-15.0,23:08,23:00,-8.0,0,Not Cancelled,30,0,0,0,0
+FL100653,2024-08-29,2024,8,Thursday,AA,American Airlines,3560,LAX,Los Angeles,DEN,Denver,06:01,06:03,2.0,11:13,11:24,11.0,0,Not Cancelled,0,0,0,0,0
+FL100654,2024-08-29,2024,8,Thursday,AA,American Airlines,600,JFK,New York,DFW,Dallas/Fort Worth,13:22,13:25,3.0,16:20,16:10,-10.0,0,Not Cancelled,79,0,0,13,0
+FL100655,2024-08-30,2024,8,Friday,WN,Southwest Airlines,258,SFO,San Francisco,DFW,Dallas/Fort Worth,09:24,09:25,1.0,11:02,10:54,-8.0,0,Not Cancelled,0,0,0,62,0
+FL100656,2024-08-30,2024,8,Friday,AA,American Airlines,3561,LAX,Los Angeles,DFW,Dallas/Fort Worth,08:57,09:38,41.0,13:48,14:15,27.0,0,Not Cancelled,35,0,0,0,0
+FL100657,2024-08-30,2024,8,Friday,AA,American Airlines,3086,JFK,New York,DFW,Dallas/Fort Worth,19:57,19:42,-15.0,00:58,01:13,15.0,0,Not Cancelled,0,0,0,0,0
+FL100658,2024-08-30,2024,8,Friday,AA,American Airlines,9987,BOS,Boston,JFK,New York,19:37,19:24,-13.0,23:01,23:25,24.0,0,Not Cancelled,0,0,26,0,0
+FL100659,2024-08-30,2024,8,Friday,UA,United Airlines,2699,ORD,Chicago,LAX,Los Angeles,14:23,14:08,-15.0,18:05,18:00,-5.0,0,Not Cancelled,0,65,0,0,0
+FL100660,2024-08-31,2024,8,Saturday,B6,JetBlue Airways,3359,LAX,Los Angeles,JFK,New York,18:15,18:14,-1.0,20:26,20:23,-3.0,0,Not Cancelled,0,0,27,0,0
+FL100661,2024-08-31,2024,8,Saturday,AA,American Airlines,9159,JFK,New York,MCO,Orlando,07:19,07:17,-2.0,08:51,08:42,-9.0,0,Not Cancelled,44,0,0,0,0
+FL100662,2024-08-31,2024,8,Saturday,WN,Southwest Airlines,8610,LAX,Los Angeles,SFO,San Francisco,08:59,08:52,-7.0,14:14,14:11,-3.0,0,Not Cancelled,0,0,0,0,0
+FL100663,2024-08-31,2024,8,Saturday,AS,Alaska Airlines,662,BOS,Boston,DFW,Dallas/Fort Worth,20:29,,,23:47,,,1,Weather,0,0,0,0,0
+FL100664,2024-08-31,2024,8,Saturday,AA,American Airlines,949,BOS,Boston,ORD,Chicago,13:07,13:35,28.0,15:32,15:51,19.0,0,Not Cancelled,0,0,0,0,0
+FL100665,2024-09-01,2024,9,Sunday,AA,American Airlines,1040,JFK,New York,DEN,Denver,14:50,14:59,9.0,19:01,19:14,13.0,0,Not Cancelled,54,0,0,0,0
+FL100666,2024-09-01,2024,9,Sunday,AS,Alaska Airlines,4650,LAX,Los Angeles,MCO,Orlando,13:19,13:11,-8.0,14:40,14:31,-9.0,0,Not Cancelled,0,0,0,0,0
+FL100667,2024-09-02,2024,9,Monday,AS,Alaska Airlines,5767,JFK,New York,DEN,Denver,08:38,09:04,26.0,10:13,10:26,13.0,0,Not Cancelled,0,0,0,39,0
+FL100668,2024-09-02,2024,9,Monday,WN,Southwest Airlines,3579,DFW,Dallas/Fort Worth,DEN,Denver,19:52,19:57,5.0,22:08,22:10,2.0,0,Not Cancelled,0,0,0,0,0
+FL100669,2024-09-02,2024,9,Monday,AS,Alaska Airlines,228,LAX,Los Angeles,SEA,Seattle,18:38,18:23,-15.0,21:47,21:32,-15.0,0,Not Cancelled,0,0,0,0,0
+FL100670,2024-09-02,2024,9,Monday,AA,American Airlines,2095,DEN,Denver,LAX,Los Angeles,17:18,17:03,-15.0,20:06,19:53,-13.0,0,Not Cancelled,0,45,0,0,0
+FL100671,2024-09-03,2024,9,Tuesday,UA,United Airlines,6183,DFW,Dallas/Fort Worth,ATL,Atlanta,11:21,11:16,-5.0,13:23,13:35,12.0,0,Not Cancelled,0,0,0,0,0
+FL100672,2024-09-05,2024,9,Thursday,B6,JetBlue Airways,3787,ATL,Atlanta,SEA,Seattle,16:34,17:03,29.0,19:18,19:10,-8.0,0,Not Cancelled,0,0,0,0,0
+FL100673,2024-09-05,2024,9,Thursday,DL,Delta Air Lines,1322,JFK,New York,DFW,Dallas/Fort Worth,22:09,,,00:49,,,1,Airline/Carrier,0,0,0,0,0
+FL100674,2024-09-05,2024,9,Thursday,B6,JetBlue Airways,6547,ATL,Atlanta,MCO,Orlando,16:41,16:53,12.0,20:09,20:19,10.0,0,Not Cancelled,0,0,0,0,0
+FL100675,2024-09-05,2024,9,Thursday,UA,United Airlines,6171,SFO,San Francisco,MCO,Orlando,13:53,13:41,-12.0,17:31,17:36,5.0,0,Not Cancelled,0,0,0,52,0
+FL100676,2024-09-06,2024,9,Friday,B6,JetBlue Airways,4953,LAX,Los Angeles,ORD,Chicago,09:52,09:37,-15.0,14:52,14:57,5.0,0,Not Cancelled,0,0,0,0,0
+FL100677,2024-09-06,2024,9,Friday,UA,United Airlines,9406,ORD,Chicago,SFO,San Francisco,14:24,14:43,19.0,19:04,19:08,4.0,0,Not Cancelled,0,0,0,0,0
+FL100678,2024-09-06,2024,9,Friday,UA,United Airlines,8458,SEA,Seattle,JFK,New York,11:41,11:26,-15.0,14:10,13:45,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100679,2024-09-06,2024,9,Friday,DL,Delta Air Lines,493,JFK,New York,SFO,San Francisco,16:00,16:15,15.0,21:05,21:04,-1.0,0,Not Cancelled,0,0,0,0,0
+FL100680,2024-09-07,2024,9,Saturday,DL,Delta Air Lines,9058,SEA,Seattle,ATL,Atlanta,05:49,06:11,22.0,09:16,09:32,16.0,0,Not Cancelled,0,0,0,0,0
+FL100681,2024-09-07,2024,9,Saturday,B6,JetBlue Airways,591,SEA,Seattle,DEN,Denver,08:25,08:46,21.0,10:27,10:56,29.0,0,Not Cancelled,0,0,0,59,0
+FL100682,2024-09-07,2024,9,Saturday,AA,American Airlines,4870,ATL,Atlanta,DEN,Denver,19:09,19:11,2.0,21:50,21:44,-6.0,0,Not Cancelled,0,0,0,0,0
+FL100683,2024-09-08,2024,9,Sunday,AA,American Airlines,9025,DEN,Denver,SEA,Seattle,11:51,12:12,21.0,16:15,16:42,27.0,0,Not Cancelled,0,0,72,0,0
+FL100684,2024-09-08,2024,9,Sunday,AA,American Airlines,9818,JFK,New York,ATL,Atlanta,12:47,12:58,11.0,17:31,17:06,-25.0,0,Not Cancelled,50,0,0,0,0
+FL100685,2024-09-08,2024,9,Sunday,AA,American Airlines,323,BOS,Boston,LAX,Los Angeles,14:47,14:35,-12.0,17:37,17:25,-12.0,0,Not Cancelled,25,0,0,0,0
+FL100686,2024-09-09,2024,9,Monday,AS,Alaska Airlines,812,DFW,Dallas/Fort Worth,SEA,Seattle,12:53,13:38,45.0,14:48,15:36,48.0,0,Not Cancelled,0,0,0,40,0
+FL100687,2024-09-09,2024,9,Monday,UA,United Airlines,2488,DFW,Dallas/Fort Worth,BOS,Boston,18:39,18:37,-2.0,20:42,20:40,-2.0,0,Not Cancelled,32,77,0,38,0
+FL100688,2024-09-11,2024,9,Wednesday,F9,Frontier Airlines,2835,BOS,Boston,DEN,Denver,09:24,09:58,34.0,11:05,11:12,7.0,0,Not Cancelled,76,0,0,0,0
+FL100689,2024-09-11,2024,9,Wednesday,AA,American Airlines,2866,BOS,Boston,ATL,Atlanta,18:39,,,22:52,,,1,Airline/Carrier,0,0,0,0,0
+FL100690,2024-09-11,2024,9,Wednesday,WN,Southwest Airlines,4225,DFW,Dallas/Fort Worth,SEA,Seattle,08:46,09:22,36.0,12:09,11:44,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100691,2024-09-12,2024,9,Thursday,UA,United Airlines,3256,LAX,Los Angeles,ATL,Atlanta,11:40,,,14:50,,,1,Weather,0,0,0,0,0
+FL100692,2024-09-12,2024,9,Thursday,UA,United Airlines,5868,SFO,San Francisco,ATL,Atlanta,15:34,15:41,7.0,19:40,20:05,25.0,0,Not Cancelled,0,0,26,0,0
+FL100693,2024-09-12,2024,9,Thursday,NK,Spirit Airlines,8553,DFW,Dallas/Fort Worth,BOS,Boston,20:56,21:22,26.0,01:42,01:53,11.0,0,Not Cancelled,0,0,69,0,0
+FL100694,2024-09-12,2024,9,Thursday,F9,Frontier Airlines,5504,ORD,Chicago,MCO,Orlando,09:11,09:39,28.0,13:48,13:56,8.0,0,Not Cancelled,0,0,0,8,0
+FL100695,2024-09-13,2024,9,Friday,NK,Spirit Airlines,3385,ORD,Chicago,SEA,Seattle,15:34,15:32,-2.0,17:23,16:58,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100696,2024-09-13,2024,9,Friday,DL,Delta Air Lines,5722,SFO,San Francisco,MCO,Orlando,06:09,,,09:54,,,1,Weather,0,0,0,0,0
+FL100697,2024-09-13,2024,9,Friday,DL,Delta Air Lines,6241,ORD,Chicago,ATL,Atlanta,06:21,06:06,-15.0,11:21,11:28,7.0,0,Not Cancelled,0,0,0,0,0
+FL100698,2024-09-13,2024,9,Friday,WN,Southwest Airlines,8971,LAX,Los Angeles,ATL,Atlanta,18:48,18:38,-10.0,23:20,23:24,4.0,0,Not Cancelled,0,0,0,0,0
+FL100699,2024-09-13,2024,9,Friday,DL,Delta Air Lines,9478,DEN,Denver,ORD,Chicago,17:56,18:25,29.0,20:35,20:40,5.0,0,Not Cancelled,0,0,0,0,0
+FL100700,2024-09-14,2024,9,Saturday,B6,JetBlue Airways,2847,SEA,Seattle,ATL,Atlanta,11:46,12:20,34.0,14:41,14:57,16.0,0,Not Cancelled,0,0,0,0,0
+FL100701,2024-09-15,2024,9,Sunday,WN,Southwest Airlines,9189,DFW,Dallas/Fort Worth,MCO,Orlando,16:12,16:00,-12.0,21:13,21:05,-8.0,0,Not Cancelled,58,0,0,0,0
+FL100702,2024-09-16,2024,9,Monday,WN,Southwest Airlines,8186,DEN,Denver,ATL,Atlanta,11:50,11:37,-13.0,13:13,12:48,-25.0,0,Not Cancelled,0,0,0,12,0
+FL100703,2024-09-16,2024,9,Monday,AS,Alaska Airlines,1368,DEN,Denver,JFK,New York,09:59,09:45,-14.0,13:27,13:02,-25.0,0,Not Cancelled,0,0,52,0,0
+FL100704,2024-09-16,2024,9,Monday,B6,JetBlue Airways,5623,BOS,Boston,SEA,Seattle,12:45,13:14,29.0,14:29,14:45,16.0,0,Not Cancelled,0,60,0,36,0
+FL100705,2024-09-18,2024,9,Wednesday,AA,American Airlines,1606,BOS,Boston,SFO,San Francisco,10:36,10:21,-15.0,15:39,15:43,4.0,0,Not Cancelled,0,0,0,81,0
+FL100706,2024-09-19,2024,9,Thursday,AA,American Airlines,4955,JFK,New York,DEN,Denver,19:40,19:56,16.0,21:04,21:27,23.0,0,Not Cancelled,10,0,0,0,0
+FL100707,2024-09-19,2024,9,Thursday,WN,Southwest Airlines,542,DFW,Dallas/Fort Worth,JFK,New York,12:24,12:47,23.0,13:44,14:20,36.0,0,Not Cancelled,0,0,0,0,0
+FL100708,2024-09-19,2024,9,Thursday,UA,United Airlines,3063,SEA,Seattle,LAX,Los Angeles,10:46,10:50,4.0,13:24,13:04,-20.0,0,Not Cancelled,0,0,0,0,0
+FL100709,2024-09-19,2024,9,Thursday,DL,Delta Air Lines,5921,LAX,Los Angeles,SEA,Seattle,14:39,15:05,26.0,16:45,17:06,21.0,0,Not Cancelled,0,0,50,0,0
+FL100710,2024-09-20,2024,9,Friday,UA,United Airlines,3109,MCO,Orlando,ORD,Chicago,18:38,18:37,-1.0,21:59,21:56,-3.0,0,Not Cancelled,0,0,0,0,0
+FL100711,2024-09-20,2024,9,Friday,B6,JetBlue Airways,199,ORD,Chicago,DEN,Denver,09:55,10:01,6.0,12:26,12:30,4.0,0,Not Cancelled,0,0,0,0,0
+FL100712,2024-09-20,2024,9,Friday,AS,Alaska Airlines,3945,BOS,Boston,SEA,Seattle,21:54,21:39,-15.0,00:39,00:30,-9.0,0,Not Cancelled,0,0,0,0,0
+FL100713,2024-09-21,2024,9,Saturday,WN,Southwest Airlines,5457,MCO,Orlando,SEA,Seattle,13:20,13:49,29.0,16:59,17:17,18.0,0,Not Cancelled,0,0,16,0,0
+FL100714,2024-09-21,2024,9,Saturday,UA,United Airlines,7657,DEN,Denver,JFK,New York,16:53,16:41,-12.0,20:30,20:05,-25.0,0,Not Cancelled,0,33,0,0,0
+FL100715,2024-09-21,2024,9,Saturday,DL,Delta Air Lines,1450,SEA,Seattle,ATL,Atlanta,22:13,22:23,10.0,03:26,03:55,29.0,0,Not Cancelled,0,0,0,0,0
+FL100716,2024-09-21,2024,9,Saturday,WN,Southwest Airlines,4819,DEN,Denver,JFK,New York,12:46,12:49,3.0,16:03,16:12,9.0,0,Not Cancelled,0,0,0,0,0
+FL100717,2024-09-21,2024,9,Saturday,DL,Delta Air Lines,2067,ORD,Chicago,BOS,Boston,08:35,08:20,-15.0,12:13,11:48,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100718,2024-09-21,2024,9,Saturday,WN,Southwest Airlines,1622,DEN,Denver,BOS,Boston,18:27,18:17,-10.0,22:34,22:35,1.0,0,Not Cancelled,0,0,0,0,0
+FL100719,2024-09-22,2024,9,Sunday,WN,Southwest Airlines,1307,SFO,San Francisco,ORD,Chicago,05:07,05:45,38.0,07:06,07:31,25.0,0,Not Cancelled,0,0,0,0,0
+FL100720,2024-09-23,2024,9,Monday,AA,American Airlines,7621,DEN,Denver,DFW,Dallas/Fort Worth,13:14,,,17:19,,,1,Weather,0,0,0,0,0
+FL100721,2024-09-23,2024,9,Monday,AA,American Airlines,9202,SFO,San Francisco,JFK,New York,22:38,22:23,-15.0,03:32,03:11,-21.0,0,Not Cancelled,0,5,10,0,0
+FL100722,2024-09-23,2024,9,Monday,DL,Delta Air Lines,6666,JFK,New York,MCO,Orlando,12:27,12:36,9.0,15:03,15:21,18.0,0,Not Cancelled,0,0,0,0,0
+FL100723,2024-09-24,2024,9,Tuesday,NK,Spirit Airlines,3845,SEA,Seattle,BOS,Boston,17:18,17:27,9.0,19:18,19:15,-3.0,0,Not Cancelled,0,0,0,0,0
+FL100724,2024-09-24,2024,9,Tuesday,WN,Southwest Airlines,9496,BOS,Boston,ATL,Atlanta,14:27,15:55,88.0,17:10,17:59,49.0,0,Not Cancelled,0,62,0,0,0
+FL100725,2024-09-24,2024,9,Tuesday,AA,American Airlines,5021,ATL,Atlanta,ORD,Chicago,08:51,09:05,14.0,11:16,11:46,30.0,0,Not Cancelled,0,0,0,0,0
+FL100726,2024-09-25,2024,9,Wednesday,NK,Spirit Airlines,5340,BOS,Boston,LAX,Los Angeles,10:43,10:47,4.0,14:27,14:29,2.0,0,Not Cancelled,0,0,0,0,0
+FL100727,2024-09-25,2024,9,Wednesday,UA,United Airlines,6381,DFW,Dallas/Fort Worth,ATL,Atlanta,14:25,15:05,40.0,19:20,19:48,28.0,0,Not Cancelled,0,0,0,0,0
+FL100728,2024-09-26,2024,9,Thursday,UA,United Airlines,6578,JFK,New York,MCO,Orlando,06:52,06:37,-15.0,10:39,10:42,3.0,0,Not Cancelled,0,0,0,0,0
+FL100729,2024-09-26,2024,9,Thursday,NK,Spirit Airlines,4971,ORD,Chicago,DFW,Dallas/Fort Worth,12:28,12:43,15.0,14:15,14:14,-1.0,0,Not Cancelled,0,0,0,0,0
+FL100730,2024-09-26,2024,9,Thursday,AA,American Airlines,4844,SFO,San Francisco,JFK,New York,12:28,13:23,55.0,15:03,15:26,23.0,0,Not Cancelled,11,0,0,0,0
+FL100731,2024-09-26,2024,9,Thursday,DL,Delta Air Lines,3247,SEA,Seattle,BOS,Boston,20:01,20:00,-1.0,00:11,00:17,6.0,0,Not Cancelled,0,0,0,0,0
+FL100732,2024-09-26,2024,9,Thursday,WN,Southwest Airlines,6839,MCO,Orlando,SFO,San Francisco,07:13,06:58,-15.0,09:52,09:27,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100733,2024-09-26,2024,9,Thursday,DL,Delta Air Lines,6755,LAX,Los Angeles,SEA,Seattle,20:10,20:02,-8.0,23:54,23:56,2.0,0,Not Cancelled,0,0,0,0,0
+FL100734,2024-09-27,2024,9,Friday,WN,Southwest Airlines,4417,BOS,Boston,DEN,Denver,12:23,13:03,40.0,16:34,17:00,26.0,0,Not Cancelled,0,0,0,74,0
+FL100735,2024-09-27,2024,9,Friday,DL,Delta Air Lines,7148,ORD,Chicago,MCO,Orlando,16:43,16:54,11.0,19:21,19:46,25.0,0,Not Cancelled,0,0,0,0,0
+FL100736,2024-09-27,2024,9,Friday,AA,American Airlines,1464,DEN,Denver,LAX,Los Angeles,15:01,14:48,-13.0,19:01,19:06,5.0,0,Not Cancelled,0,20,0,0,0
+FL100737,2024-09-27,2024,9,Friday,DL,Delta Air Lines,4220,ORD,Chicago,ATL,Atlanta,10:23,10:09,-14.0,13:19,13:19,0.0,0,Not Cancelled,0,0,0,0,0
+FL100738,2024-09-27,2024,9,Friday,UA,United Airlines,9867,JFK,New York,ORD,Chicago,21:45,21:38,-7.0,23:34,23:09,-25.0,0,Not Cancelled,0,0,0,45,0
+FL100739,2024-09-29,2024,9,Sunday,AA,American Airlines,7362,SFO,San Francisco,ORD,Chicago,09:02,09:18,16.0,11:51,12:02,11.0,0,Not Cancelled,0,0,0,0,0
+FL100740,2024-09-29,2024,9,Sunday,AA,American Airlines,7230,MCO,Orlando,LAX,Los Angeles,05:39,06:18,39.0,08:46,08:56,10.0,0,Not Cancelled,0,47,21,0,0
+FL100741,2024-09-29,2024,9,Sunday,AS,Alaska Airlines,8645,DEN,Denver,ORD,Chicago,18:30,18:56,26.0,19:45,20:04,19.0,0,Not Cancelled,0,57,0,0,0
+FL100742,2024-09-30,2024,9,Monday,DL,Delta Air Lines,6124,ORD,Chicago,JFK,New York,16:11,16:24,13.0,21:13,20:48,-25.0,0,Not Cancelled,0,0,0,37,0
+FL100743,2024-09-30,2024,9,Monday,UA,United Airlines,6659,BOS,Boston,ORD,Chicago,21:01,20:46,-15.0,00:30,00:05,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100744,2024-09-30,2024,9,Monday,AA,American Airlines,4865,LAX,Los Angeles,DEN,Denver,13:14,12:59,-15.0,14:38,14:52,14.0,0,Not Cancelled,99,0,0,25,0
+FL100745,2024-09-30,2024,9,Monday,DL,Delta Air Lines,8278,DEN,Denver,SEA,Seattle,05:18,05:33,15.0,10:14,10:32,18.0,0,Not Cancelled,0,79,0,0,0
+FL100746,2024-10-01,2024,10,Tuesday,DL,Delta Air Lines,7142,BOS,Boston,DEN,Denver,05:21,05:06,-15.0,10:14,10:02,-12.0,0,Not Cancelled,0,0,0,0,0
+FL100747,2024-10-01,2024,10,Tuesday,WN,Southwest Airlines,5282,LAX,Los Angeles,SEA,Seattle,12:47,12:47,0.0,14:05,13:52,-13.0,0,Not Cancelled,0,65,0,0,0
+FL100748,2024-10-02,2024,10,Wednesday,DL,Delta Air Lines,1354,BOS,Boston,DEN,Denver,09:29,09:38,9.0,11:25,11:14,-11.0,0,Not Cancelled,0,38,0,0,0
+FL100749,2024-10-04,2024,10,Friday,NK,Spirit Airlines,8078,BOS,Boston,SEA,Seattle,21:35,21:21,-14.0,00:22,00:15,-7.0,0,Not Cancelled,0,0,12,0,0
+FL100750,2024-10-04,2024,10,Friday,NK,Spirit Airlines,3328,BOS,Boston,ORD,Chicago,07:07,06:55,-12.0,10:31,10:21,-10.0,0,Not Cancelled,0,0,0,0,0
+FL100751,2024-10-04,2024,10,Friday,AA,American Airlines,3654,JFK,New York,ATL,Atlanta,20:51,20:56,5.0,01:11,01:41,30.0,0,Not Cancelled,0,0,0,69,0
+FL100752,2024-10-05,2024,10,Saturday,AA,American Airlines,1334,SEA,Seattle,DFW,Dallas/Fort Worth,08:54,09:13,19.0,11:57,12:06,9.0,0,Not Cancelled,0,14,0,0,0
+FL100753,2024-10-05,2024,10,Saturday,AA,American Airlines,2248,BOS,Boston,SEA,Seattle,07:08,07:40,32.0,10:58,11:27,29.0,0,Not Cancelled,0,66,0,0,0
+FL100754,2024-10-06,2024,10,Sunday,WN,Southwest Airlines,1347,DEN,Denver,MCO,Orlando,09:56,10:16,20.0,11:13,11:06,-7.0,0,Not Cancelled,0,0,7,0,0
+FL100755,2024-10-06,2024,10,Sunday,AA,American Airlines,1064,ATL,Atlanta,DEN,Denver,07:35,07:44,9.0,11:37,11:42,5.0,0,Not Cancelled,0,0,0,0,0
+FL100756,2024-10-06,2024,10,Sunday,AS,Alaska Airlines,311,ORD,Chicago,SFO,San Francisco,12:13,11:58,-15.0,17:21,17:14,-7.0,0,Not Cancelled,0,0,68,0,0
+FL100757,2024-10-06,2024,10,Sunday,B6,JetBlue Airways,3017,SFO,San Francisco,JFK,New York,10:56,10:41,-15.0,14:25,14:10,-15.0,0,Not Cancelled,0,0,0,0,0
+FL100758,2024-10-07,2024,10,Monday,AS,Alaska Airlines,7582,JFK,New York,DFW,Dallas/Fort Worth,14:31,14:20,-11.0,17:42,17:28,-14.0,0,Not Cancelled,0,30,0,0,0
+FL100759,2024-10-07,2024,10,Monday,WN,Southwest Airlines,8651,ATL,Atlanta,JFK,New York,14:40,14:55,15.0,17:10,17:24,14.0,0,Not Cancelled,0,0,0,0,0
+FL100760,2024-10-07,2024,10,Monday,F9,Frontier Airlines,2350,JFK,New York,SEA,Seattle,05:01,05:24,23.0,10:19,11:07,48.0,0,Not Cancelled,0,0,0,21,0
+FL100761,2024-10-08,2024,10,Tuesday,AA,American Airlines,4295,DFW,Dallas/Fort Worth,BOS,Boston,07:14,06:59,-15.0,08:37,08:27,-10.0,0,Not Cancelled,0,0,0,60,0
+FL100762,2024-10-08,2024,10,Tuesday,UA,United Airlines,8336,JFK,New York,MCO,Orlando,07:54,07:41,-13.0,10:22,10:35,13.0,0,Not Cancelled,0,65,0,75,0
+FL100763,2024-10-08,2024,10,Tuesday,DL,Delta Air Lines,7097,JFK,New York,ATL,Atlanta,08:30,09:01,31.0,10:20,10:56,36.0,0,Not Cancelled,0,0,0,0,0
+FL100764,2024-10-08,2024,10,Tuesday,F9,Frontier Airlines,9052,SFO,San Francisco,DEN,Denver,06:41,06:58,17.0,11:36,12:05,29.0,0,Not Cancelled,0,0,69,0,0
+FL100765,2024-10-09,2024,10,Wednesday,WN,Southwest Airlines,4262,LAX,Los Angeles,ORD,Chicago,10:39,10:24,-15.0,13:57,13:38,-19.0,0,Not Cancelled,0,0,0,0,0
+FL100766,2024-10-09,2024,10,Wednesday,AS,Alaska Airlines,1768,LAX,Los Angeles,DFW,Dallas/Fort Worth,14:53,15:51,58.0,20:03,20:50,47.0,0,Not Cancelled,0,0,0,81,0
+FL100767,2024-10-09,2024,10,Wednesday,AA,American Airlines,1517,SFO,San Francisco,JFK,New York,10:33,10:39,6.0,14:37,14:41,4.0,0,Not Cancelled,0,0,0,0,0
+FL100768,2024-10-10,2024,10,Thursday,F9,Frontier Airlines,7117,SEA,Seattle,ATL,Atlanta,10:55,11:19,24.0,14:31,14:57,26.0,0,Not Cancelled,0,0,35,0,0
+FL100769,2024-10-10,2024,10,Thursday,UA,United Airlines,360,MCO,Orlando,DFW,Dallas/Fort Worth,13:27,13:43,16.0,16:53,17:20,27.0,0,Not Cancelled,0,0,0,0,0
+FL100770,2024-10-11,2024,10,Friday,UA,United Airlines,4656,ORD,Chicago,ATL,Atlanta,14:52,14:49,-3.0,16:58,17:00,2.0,0,Not Cancelled,0,0,0,0,0
+FL100771,2024-10-11,2024,10,Friday,F9,Frontier Airlines,3597,LAX,Los Angeles,DEN,Denver,10:57,10:55,-2.0,14:35,14:50,15.0,0,Not Cancelled,0,0,0,0,0
+FL100772,2024-10-11,2024,10,Friday,UA,United Airlines,9196,ORD,Chicago,SEA,Seattle,08:59,09:56,57.0,13:08,13:45,37.0,0,Not Cancelled,0,0,45,9,28
+FL100773,2024-10-11,2024,10,Friday,UA,United Airlines,9981,JFK,New York,DFW,Dallas/Fort Worth,12:22,12:52,30.0,17:43,18:22,39.0,0,Not Cancelled,0,72,0,0,0
+FL100774,2024-10-12,2024,10,Saturday,WN,Southwest Airlines,4895,DFW,Dallas/Fort Worth,BOS,Boston,05:26,05:51,25.0,09:00,09:39,39.0,0,Not Cancelled,0,0,0,0,0
+FL100775,2024-10-12,2024,10,Saturday,AA,American Airlines,5842,LAX,Los Angeles,DEN,Denver,13:51,14:12,21.0,19:05,19:38,33.0,0,Not Cancelled,0,0,81,0,0
+FL100776,2024-10-12,2024,10,Saturday,DL,Delta Air Lines,3850,DFW,Dallas/Fort Worth,ATL,Atlanta,21:56,21:41,-15.0,03:11,03:08,-3.0,0,Not Cancelled,0,0,0,22,0
+FL100777,2024-10-12,2024,10,Saturday,DL,Delta Air Lines,7790,JFK,New York,ORD,Chicago,12:09,12:42,33.0,15:37,16:09,32.0,0,Not Cancelled,0,0,0,0,33
+FL100778,2024-10-12,2024,10,Saturday,AA,American Airlines,3015,MCO,Orlando,SFO,San Francisco,06:56,06:43,-13.0,10:03,09:44,-19.0,0,Not Cancelled,78,0,30,0,0
+FL100779,2024-10-12,2024,10,Saturday,AS,Alaska Airlines,7468,BOS,Boston,ATL,Atlanta,17:43,17:51,8.0,19:34,19:43,9.0,0,Not Cancelled,0,0,0,0,0
+FL100780,2024-10-12,2024,10,Saturday,WN,Southwest Airlines,9044,LAX,Los Angeles,ATL,Atlanta,07:17,07:02,-15.0,09:40,09:37,-3.0,0,Not Cancelled,0,0,0,0,0
+FL100781,2024-10-13,2024,10,Sunday,DL,Delta Air Lines,1799,ATL,Atlanta,MCO,Orlando,08:29,08:14,-15.0,13:28,13:03,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100782,2024-10-13,2024,10,Sunday,UA,United Airlines,2338,DEN,Denver,SFO,San Francisco,07:38,07:52,14.0,09:28,09:47,19.0,0,Not Cancelled,0,0,0,0,0
+FL100783,2024-10-13,2024,10,Sunday,UA,United Airlines,3843,DFW,Dallas/Fort Worth,LAX,Los Angeles,20:54,20:41,-13.0,23:50,23:25,-25.0,0,Not Cancelled,54,0,41,0,0
+FL100784,2024-10-13,2024,10,Sunday,WN,Southwest Airlines,8293,SEA,Seattle,SFO,San Francisco,22:39,22:24,-15.0,02:52,02:38,-14.0,0,Not Cancelled,0,17,0,0,0
+FL100785,2024-10-13,2024,10,Sunday,NK,Spirit Airlines,6444,BOS,Boston,SEA,Seattle,15:15,15:41,26.0,17:31,17:49,18.0,0,Not Cancelled,0,0,0,26,0
+FL100786,2024-10-13,2024,10,Sunday,NK,Spirit Airlines,2022,JFK,New York,ORD,Chicago,16:07,17:11,64.0,21:30,22:16,46.0,0,Not Cancelled,0,0,0,0,0
+FL100787,2024-10-14,2024,10,Monday,UA,United Airlines,3743,DFW,Dallas/Fort Worth,SFO,San Francisco,16:37,17:16,39.0,20:37,21:11,34.0,0,Not Cancelled,0,0,0,12,0
+FL100788,2024-10-14,2024,10,Monday,DL,Delta Air Lines,6468,ATL,Atlanta,DFW,Dallas/Fort Worth,15:59,15:55,-4.0,17:21,17:22,1.0,0,Not Cancelled,0,0,0,0,0
+FL100789,2024-10-14,2024,10,Monday,UA,United Airlines,9649,BOS,Boston,DEN,Denver,14:47,14:53,6.0,17:05,16:59,-6.0,0,Not Cancelled,0,0,0,0,0
+FL100790,2024-10-14,2024,10,Monday,WN,Southwest Airlines,4565,ORD,Chicago,SFO,San Francisco,22:45,23:11,26.0,03:08,03:37,29.0,0,Not Cancelled,0,0,0,0,0
+FL100791,2024-10-15,2024,10,Tuesday,UA,United Airlines,837,DFW,Dallas/Fort Worth,DEN,Denver,18:11,18:44,33.0,23:06,23:14,8.0,0,Not Cancelled,0,0,0,0,0
+FL100792,2024-10-15,2024,10,Tuesday,WN,Southwest Airlines,1135,DFW,Dallas/Fort Worth,BOS,Boston,06:35,06:32,-3.0,11:46,12:23,37.0,0,Not Cancelled,0,0,0,0,0
+FL100793,2024-10-15,2024,10,Tuesday,WN,Southwest Airlines,384,DEN,Denver,BOS,Boston,12:03,12:09,6.0,16:55,17:00,5.0,0,Not Cancelled,0,0,0,0,0
+FL100794,2024-10-15,2024,10,Tuesday,DL,Delta Air Lines,1346,SFO,San Francisco,DEN,Denver,22:32,22:41,9.0,00:06,23:55,-11.0,0,Not Cancelled,0,0,0,74,0
+FL100795,2024-10-17,2024,10,Thursday,DL,Delta Air Lines,4183,MCO,Orlando,ORD,Chicago,12:15,12:30,15.0,16:36,16:35,-1.0,0,Not Cancelled,85,0,0,0,0
+FL100796,2024-10-17,2024,10,Thursday,UA,United Airlines,2886,DEN,Denver,DFW,Dallas/Fort Worth,08:40,08:43,3.0,10:23,10:46,23.0,0,Not Cancelled,0,0,0,0,0
+FL100797,2024-10-17,2024,10,Thursday,AA,American Airlines,3079,SFO,San Francisco,LAX,Los Angeles,20:37,20:41,4.0,22:11,22:09,-2.0,0,Not Cancelled,0,0,0,0,0
+FL100798,2024-10-17,2024,10,Thursday,AA,American Airlines,7689,ATL,Atlanta,DEN,Denver,16:12,16:52,40.0,20:23,20:38,15.0,0,Not Cancelled,0,0,31,0,0
+FL100799,2024-10-18,2024,10,Friday,B6,JetBlue Airways,4823,ATL,Atlanta,LAX,Los Angeles,15:07,15:47,40.0,18:23,19:06,43.0,0,Not Cancelled,22,0,0,52,0
+FL100800,2024-10-18,2024,10,Friday,UA,United Airlines,7315,ATL,Atlanta,JFK,New York,12:33,12:50,17.0,16:33,16:40,7.0,0,Not Cancelled,0,0,0,64,0
+FL100801,2024-10-18,2024,10,Friday,DL,Delta Air Lines,5464,BOS,Boston,JFK,New York,07:14,07:57,43.0,12:06,12:40,34.0,0,Not Cancelled,0,0,0,0,0
+FL100802,2024-10-18,2024,10,Friday,WN,Southwest Airlines,2130,JFK,New York,SFO,San Francisco,11:54,11:50,-4.0,13:26,13:40,14.0,0,Not Cancelled,90,11,0,0,0
+FL100803,2024-10-18,2024,10,Friday,B6,JetBlue Airways,9486,MCO,Orlando,DFW,Dallas/Fort Worth,12:52,13:42,50.0,16:21,17:00,39.0,0,Not Cancelled,0,0,0,0,0
+FL100804,2024-10-19,2024,10,Saturday,DL,Delta Air Lines,4813,ATL,Atlanta,MCO,Orlando,21:45,,,02:32,,,1,Weather,0,0,0,0,0
+FL100805,2024-10-20,2024,10,Sunday,AS,Alaska Airlines,8376,ATL,Atlanta,SEA,Seattle,10:31,11:51,80.0,13:38,14:12,34.0,0,Not Cancelled,0,0,0,0,0
+FL100806,2024-10-20,2024,10,Sunday,NK,Spirit Airlines,1060,MCO,Orlando,SFO,San Francisco,07:41,07:26,-15.0,11:09,10:50,-19.0,0,Not Cancelled,0,0,21,0,0
+FL100807,2024-10-20,2024,10,Sunday,WN,Southwest Airlines,8509,DFW,Dallas/Fort Worth,JFK,New York,12:41,12:29,-12.0,16:02,15:53,-9.0,0,Not Cancelled,0,0,65,0,0
+FL100808,2024-10-20,2024,10,Sunday,WN,Southwest Airlines,7187,DFW,Dallas/Fort Worth,BOS,Boston,22:56,23:11,15.0,04:02,04:51,49.0,0,Not Cancelled,0,0,0,0,0
+FL100809,2024-10-20,2024,10,Sunday,AA,American Airlines,2574,JFK,New York,ORD,Chicago,13:40,13:57,17.0,15:07,15:48,41.0,0,Not Cancelled,0,0,0,0,0
+FL100810,2024-10-20,2024,10,Sunday,F9,Frontier Airlines,7952,SFO,San Francisco,MCO,Orlando,11:49,12:51,62.0,16:47,17:57,70.0,0,Not Cancelled,0,0,67,0,0
+FL100811,2024-10-21,2024,10,Monday,UA,United Airlines,7450,DEN,Denver,DFW,Dallas/Fort Worth,17:00,16:50,-10.0,21:43,21:24,-19.0,0,Not Cancelled,0,0,0,0,0
+FL100812,2024-10-21,2024,10,Monday,NK,Spirit Airlines,8944,LAX,Los Angeles,DEN,Denver,16:40,,,21:22,,,1,Airline/Carrier,0,0,0,0,0
+FL100813,2024-10-21,2024,10,Monday,WN,Southwest Airlines,2175,SFO,San Francisco,LAX,Los Angeles,10:23,10:56,33.0,13:23,13:28,5.0,0,Not Cancelled,0,0,0,0,0
+FL100814,2024-10-21,2024,10,Monday,AA,American Airlines,8867,LAX,Los Angeles,SFO,San Francisco,22:25,22:49,24.0,01:51,01:57,6.0,0,Not Cancelled,0,0,0,0,0
+FL100815,2024-10-21,2024,10,Monday,AA,American Airlines,7643,ORD,Chicago,SEA,Seattle,15:40,15:25,-15.0,18:29,18:47,18.0,0,Not Cancelled,0,0,0,0,0
+FL100816,2024-10-22,2024,10,Tuesday,WN,Southwest Airlines,3444,ATL,Atlanta,ORD,Chicago,06:02,06:41,39.0,08:21,08:47,26.0,0,Not Cancelled,0,0,0,0,0
+FL100817,2024-10-22,2024,10,Tuesday,WN,Southwest Airlines,3568,LAX,Los Angeles,MCO,Orlando,12:20,12:55,35.0,17:18,17:47,29.0,0,Not Cancelled,0,0,0,5,0
+FL100818,2024-10-22,2024,10,Tuesday,AA,American Airlines,2619,MCO,Orlando,DEN,Denver,21:36,21:57,21.0,01:00,01:30,30.0,0,Not Cancelled,0,0,0,0,0
+FL100819,2024-10-22,2024,10,Tuesday,B6,JetBlue Airways,4819,SFO,San Francisco,LAX,Los Angeles,12:04,12:20,16.0,16:23,16:09,-14.0,0,Not Cancelled,0,0,20,0,0
+FL100820,2024-10-24,2024,10,Thursday,AS,Alaska Airlines,8975,MCO,Orlando,BOS,Boston,15:13,15:19,6.0,16:53,17:01,8.0,0,Not Cancelled,24,0,49,0,0
+FL100821,2024-10-24,2024,10,Thursday,UA,United Airlines,8392,DFW,Dallas/Fort Worth,JFK,New York,16:01,,,20:37,,,1,Weather,0,0,0,0,0
+FL100822,2024-10-25,2024,10,Friday,UA,United Airlines,1545,ATL,Atlanta,SEA,Seattle,17:40,18:01,21.0,21:43,21:59,16.0,0,Not Cancelled,0,0,0,9,0
+FL100823,2024-10-26,2024,10,Saturday,AA,American Airlines,1399,JFK,New York,BOS,Boston,20:42,20:50,8.0,02:11,02:10,-1.0,0,Not Cancelled,0,0,0,0,0
+FL100824,2024-10-27,2024,10,Sunday,B6,JetBlue Airways,687,DFW,Dallas/Fort Worth,BOS,Boston,07:41,07:32,-9.0,09:30,09:16,-14.0,0,Not Cancelled,50,0,0,0,0
+FL100825,2024-10-27,2024,10,Sunday,DL,Delta Air Lines,6178,JFK,New York,LAX,Los Angeles,14:18,14:03,-15.0,17:50,17:48,-2.0,0,Not Cancelled,0,0,0,0,0
+FL100826,2024-10-27,2024,10,Sunday,NK,Spirit Airlines,3210,BOS,Boston,ORD,Chicago,14:36,14:31,-5.0,18:01,18:04,3.0,0,Not Cancelled,0,0,0,0,0
+FL100827,2024-10-28,2024,10,Monday,UA,United Airlines,7631,ORD,Chicago,DFW,Dallas/Fort Worth,07:44,07:55,11.0,11:16,11:25,9.0,0,Not Cancelled,0,0,0,0,0
+FL100828,2024-10-28,2024,10,Monday,WN,Southwest Airlines,7626,JFK,New York,LAX,Los Angeles,17:07,17:11,4.0,18:35,18:45,10.0,0,Not Cancelled,0,0,9,67,0
+FL100829,2024-10-29,2024,10,Tuesday,DL,Delta Air Lines,2057,SFO,San Francisco,BOS,Boston,07:07,07:14,7.0,10:22,10:16,-6.0,0,Not Cancelled,0,0,0,88,0
+FL100830,2024-10-29,2024,10,Tuesday,AA,American Airlines,6971,DFW,Dallas/Fort Worth,JFK,New York,13:12,13:31,19.0,15:43,16:09,26.0,0,Not Cancelled,0,0,0,70,0
+FL100831,2024-10-29,2024,10,Tuesday,B6,JetBlue Airways,7667,MCO,Orlando,ORD,Chicago,10:56,10:52,-4.0,14:48,14:44,-4.0,0,Not Cancelled,0,0,0,0,0
+FL100832,2024-10-29,2024,10,Tuesday,UA,United Airlines,9870,DEN,Denver,ATL,Atlanta,07:47,08:28,41.0,10:01,10:26,25.0,0,Not Cancelled,0,0,0,0,0
+FL100833,2024-10-29,2024,10,Tuesday,WN,Southwest Airlines,7253,MCO,Orlando,ORD,Chicago,19:48,19:47,-1.0,22:53,22:42,-11.0,0,Not Cancelled,0,0,0,0,0
+FL100834,2024-10-30,2024,10,Wednesday,F9,Frontier Airlines,3659,SFO,San Francisco,DEN,Denver,09:23,09:28,5.0,13:16,13:17,1.0,0,Not Cancelled,0,0,0,0,0
+FL100835,2024-10-30,2024,10,Wednesday,F9,Frontier Airlines,9996,DFW,Dallas/Fort Worth,BOS,Boston,09:35,10:02,27.0,11:06,12:03,57.0,0,Not Cancelled,0,0,0,0,0
+FL100836,2024-10-30,2024,10,Wednesday,AS,Alaska Airlines,2830,SEA,Seattle,LAX,Los Angeles,20:22,20:07,-15.0,00:57,00:49,-8.0,0,Not Cancelled,0,0,0,86,0
+FL100837,2024-10-31,2024,10,Thursday,AA,American Airlines,8071,DFW,Dallas/Fort Worth,DEN,Denver,20:47,20:35,-12.0,01:04,00:39,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100838,2024-10-31,2024,10,Thursday,WN,Southwest Airlines,3843,JFK,New York,ATL,Atlanta,05:37,06:06,29.0,07:06,07:50,44.0,0,Not Cancelled,0,0,22,0,0
+FL100839,2024-10-31,2024,10,Thursday,NK,Spirit Airlines,9355,BOS,Boston,SEA,Seattle,10:00,09:45,-15.0,11:31,11:18,-13.0,0,Not Cancelled,0,0,0,0,0
+FL100840,2024-10-31,2024,10,Thursday,UA,United Airlines,7843,BOS,Boston,MCO,Orlando,17:45,18:18,33.0,22:36,23:06,30.0,0,Not Cancelled,33,0,0,0,0
+FL100841,2024-10-31,2024,10,Thursday,AA,American Airlines,6036,MCO,Orlando,SFO,San Francisco,19:00,19:43,43.0,21:27,21:42,15.0,0,Not Cancelled,0,0,0,0,0
+FL100842,2024-11-01,2024,11,Friday,AS,Alaska Airlines,2221,LAX,Los Angeles,DFW,Dallas/Fort Worth,22:59,22:51,-8.0,03:53,04:09,16.0,0,Not Cancelled,0,15,0,0,0
+FL100843,2024-11-01,2024,11,Friday,UA,United Airlines,1965,JFK,New York,ATL,Atlanta,14:59,15:12,13.0,18:21,18:26,5.0,0,Not Cancelled,0,0,0,0,0
+FL100844,2024-11-02,2024,11,Saturday,WN,Southwest Airlines,9481,ORD,Chicago,DFW,Dallas/Fort Worth,05:08,05:40,32.0,07:50,08:43,53.0,0,Not Cancelled,0,0,0,76,0
+FL100845,2024-11-02,2024,11,Saturday,F9,Frontier Airlines,8035,BOS,Boston,SFO,San Francisco,20:43,20:47,4.0,23:07,22:56,-11.0,0,Not Cancelled,0,0,0,74,0
+FL100846,2024-11-02,2024,11,Saturday,WN,Southwest Airlines,5173,LAX,Los Angeles,SEA,Seattle,07:53,08:19,26.0,11:56,12:08,12.0,0,Not Cancelled,0,0,0,0,0
+FL100847,2024-11-03,2024,11,Sunday,UA,United Airlines,8785,SEA,Seattle,MCO,Orlando,07:10,07:00,-10.0,08:52,09:09,17.0,0,Not Cancelled,0,0,0,0,0
+FL100848,2024-11-03,2024,11,Sunday,UA,United Airlines,7852,ORD,Chicago,ATL,Atlanta,17:08,17:03,-5.0,20:05,20:07,2.0,0,Not Cancelled,0,0,0,0,0
+FL100849,2024-11-03,2024,11,Sunday,UA,United Airlines,3937,SEA,Seattle,DFW,Dallas/Fort Worth,15:52,15:39,-13.0,18:35,19:02,27.0,0,Not Cancelled,0,0,0,0,0
+FL100850,2024-11-03,2024,11,Sunday,AA,American Airlines,8289,DEN,Denver,BOS,Boston,06:04,,,07:58,,,1,Airline/Carrier,0,0,0,0,0
+FL100851,2024-11-04,2024,11,Monday,AS,Alaska Airlines,7979,SEA,Seattle,BOS,Boston,08:02,08:31,29.0,10:46,11:07,21.0,0,Not Cancelled,48,0,0,0,0
+FL100852,2024-11-04,2024,11,Monday,AS,Alaska Airlines,4839,ATL,Atlanta,SEA,Seattle,15:36,15:33,-3.0,19:05,19:36,31.0,0,Not Cancelled,0,0,0,0,0
+FL100853,2024-11-05,2024,11,Tuesday,DL,Delta Air Lines,292,DFW,Dallas/Fort Worth,ATL,Atlanta,09:35,09:20,-15.0,13:42,13:17,-25.0,0,Not Cancelled,0,0,0,0,0
+FL100854,2024-11-05,2024,11,Tuesday,DL,Delta Air Lines,7438,ORD,Chicago,ATL,Atlanta,17:18,17:03,-15.0,18:55,18:30,-25.0,0,Not Cancelled,0,0,0,80,0
+FL100855,2024-11-05,2024,11,Tuesday,NK,Spirit Airlines,3462,LAX,Los Angeles,ATL,Atlanta,12:24,12:46,22.0,17:21,17:21,0.0,0,Not Cancelled,0,0,0,42,0
+FL100856,2024-11-05,2024,11,Tuesday,AA,American Airlines,3710,SEA,Seattle,SFO,San Francisco,15:35,16:26,51.0,20:34,21:34,60.0,0,Not Cancelled,0,0,0,0,0
+FL100857,2024-11-05,2024,11,Tuesday,WN,Southwest Airlines,7164,ORD,Chicago,MCO,Orlando,13:32,13:46,14.0,17:43,17:31,-12.0,0,Not Cancelled,0,0,0,0,0
+FL100858,2024-11-06,2024,11,Wednesday,UA,United Airlines,8127,ATL,Atlanta,SFO,San Francisco,11:34,,,16:44,,,1,Weather,0,0,0,0,0
+FL100859,2024-11-06,2024,11,Wednesday,WN,Southwest Airlines,969,ORD,Chicago,DEN,Denver,11:09,11:32,23.0,14:13,14:43,30.0,0,Not Cancelled,0,0,0,0,0
+FL100860,2024-11-07,2024,11,Thursday,AA,American Airlines,8255,LAX,Los Angeles,SEA,Seattle,17:33,17:34,1.0,22:17,22:52,35.0,0,Not Cancelled,0,0,0,0,0
+FL100861,2024-11-07,2024,11,Thursday,WN,Southwest Airlines,2999,JFK,New York,ATL,Atlanta,14:15,,,18:35,,,1,Airline/Carrier,0,0,0,0,0
+FL100862,2024-11-07,2024,11,Thursday,UA,United Airlines,5704,SFO,San Francisco,MCO,Orlando,15:41,15:26,-15.0,19:19,19:18,-1.0,0,Not Cancelled,0,0,0,83,0
+FL100863,2024-11-07,2024,11,Thursday,WN,Southwest Airlines,8697,DEN,Denver,BOS,Boston,15:23,16:02,39.0,17:23,18:15,52.0,0,Not Cancelled,0,0,0,68,0
+FL100864,2024-11-08,2024,11,Friday,AA,American Airlines,2259,SFO,San Francisco,SEA,Seattle,08:44,08:29,-15.0,12:21,12:22,1.0,0,Not Cancelled,0,0,0,0,0
+FL100865,2024-11-08,2024,11,Friday,UA,United Airlines,2287,SFO,San Francisco,MCO,Orlando,21:26,21:51,25.0,02:30,02:38,8.0,0,Not Cancelled,30,0,0,0,0
+FL100866,2024-11-08,2024,11,Friday,WN,Southwest Airlines,9704,SEA,Seattle,JFK,New York,15:08,15:02,-6.0,20:34,20:13,-21.0,0,Not Cancelled,0,42,0,78,0
+FL100867,2024-11-08,2024,11,Friday,DL,Delta Air Lines,3792,JFK,New York,LAX,Los Angeles,17:55,17:47,-8.0,21:04,20:50,-14.0,0,Not Cancelled,0,0,0,66,0
+FL100868,2024-11-09,2024,11,Saturday,AA,American Airlines,9474,MCO,Orlando,DEN,Denver,20:52,21:40,48.0,23:10,23:51,41.0,0,Not Cancelled,0,0,71,0,0
+FL100869,2024-11-09,2024,11,Saturday,AA,American Airlines,3635,DEN,Denver,BOS,Boston,21:38,21:28,-10.0,02:03,02:02,-1.0,0,Not Cancelled,0,35,0,0,0
+FL100870,2024-11-09,2024,11,Saturday,DL,Delta Air Lines,6235,SEA,Seattle,SFO,San Francisco,17:00,16:46,-14.0,18:34,18:09,-25.0,0,Not Cancelled,0,0,0,78,0
+FL100871,2024-11-10,2024,11,Sunday,AA,American Airlines,5150,ATL,Atlanta,DEN,Denver,19:10,19:14,4.0,21:03,21:05,2.0,0,Not Cancelled,0,0,0,0,0
+FL100872,2024-11-10,2024,11,Sunday,F9,Frontier Airlines,9839,DFW,Dallas/Fort Worth,BOS,Boston,13:29,13:54,25.0,17:07,17:21,14.0,0,Not Cancelled,0,66,0,0,0
+FL100873,2024-11-11,2024,11,Monday,UA,United Airlines,5547,MCO,Orlando,ATL,Atlanta,18:16,18:11,-5.0,23:43,23:51,8.0,0,Not Cancelled,0,0,0,0,0
+FL100874,2024-11-12,2024,11,Tuesday,AS,Alaska Airlines,5077,LAX,Los Angeles,SFO,San Francisco,10:47,10:32,-15.0,13:25,13:43,18.0,0,Not Cancelled,0,0,0,0,0
+FL100875,2024-11-12,2024,11,Tuesday,F9,Frontier Airlines,4716,SFO,San Francisco,DFW,Dallas/Fort Worth,17:48,17:42,-6.0,20:56,20:58,2.0,0,Not Cancelled,0,0,0,0,0
+FL100876,2024-11-13,2024,11,Wednesday,AA,American Airlines,3816,SFO,San Francisco,JFK,New York,06:32,07:10,38.0,09:09,09:21,12.0,0,Not Cancelled,0,0,0,0,0
+FL100877,2024-11-13,2024,11,Wednesday,WN,Southwest Airlines,4456,SFO,San Francisco,ORD,Chicago,21:27,21:34,7.0,00:34,00:10,-24.0,0,Not Cancelled,0,0,0,0,0
+FL100878,2024-11-15,2024,11,Friday,NK,Spirit Airlines,4658,DEN,Denver,LAX,Los Angeles,09:24,09:48,24.0,10:40,11:11,31.0,0,Not Cancelled,73,0,0,0,0
+FL100879,2024-11-16,2024,11,Saturday,WN,Southwest Airlines,7659,DFW,Dallas/Fort Worth,SEA,Seattle,16:49,16:48,-1.0,20:35,20:22,-13.0,0,Not Cancelled,0,0,0,0,0
+FL100880,2024-11-16,2024,11,Saturday,UA,United Airlines,554,ATL,Atlanta,SEA,Seattle,05:12,05:02,-10.0,08:59,09:06,7.0,0,Not Cancelled,0,0,0,0,0
+FL100881,2024-11-17,2024,11,Sunday,UA,United Airlines,5059,MCO,Orlando,ORD,Chicago,07:48,08:34,46.0,10:23,11:23,60.0,0,Not Cancelled,0,42,0,0,0
+FL100882,2024-11-17,2024,11,Sunday,AA,American Airlines,5535,DEN,Denver,BOS,Boston,22:45,22:47,2.0,01:07,00:46,-21.0,0,Not Cancelled,0,0,0,0,0
+FL100883,2024-11-18,2024,11,Monday,WN,Southwest Airlines,7555,JFK,New York,LAX,Los Angeles,20:00,19:54,-6.0,00:29,00:34,5.0,0,Not Cancelled,0,0,0,0,0
+FL100884,2024-11-19,2024,11,Tuesday,F9,Frontier Airlines,6695,LAX,Los Angeles,DFW,Dallas/Fort Worth,09:00,09:41,41.0,11:02,11:58,56.0,0,Not Cancelled,0,0,0,34,0
+FL100885,2024-11-20,2024,11,Wednesday,F9,Frontier Airlines,4375,DFW,Dallas/Fort Worth,ATL,Atlanta,07:21,07:19,-2.0,08:48,09:05,17.0,0,Not Cancelled,0,0,0,0,0
+FL100886,2024-11-20,2024,11,Wednesday,AA,American Airlines,1184,LAX,Los Angeles,DFW,Dallas/Fort Worth,19:40,19:33,-7.0,21:05,20:40,-25.0,0,Not Cancelled,0,0,28,0,0
+FL100887,2024-11-21,2024,11,Thursday,B6,JetBlue Airways,3783,ATL,Atlanta,SEA,Seattle,22:49,23:00,11.0,03:48,03:45,-3.0,0,Not Cancelled,0,0,0,0,0
+FL100888,2024-11-22,2024,11,Friday,DL,Delta Air Lines,2630,DFW,Dallas/Fort Worth,JFK,New York,08:02,08:04,2.0,10:49,10:32,-17.0,0,Not Cancelled,0,0,0,0,0
+FL100889,2024-11-22,2024,11,Friday,NK,Spirit Airlines,2120,DFW,Dallas/Fort Worth,LAX,Los Angeles,16:57,17:16,19.0,18:37,19:02,25.0,0,Not Cancelled,0,23,0,0,0
+FL100890,2024-11-22,2024,11,Friday,AA,American Airlines,7239,MCO,Orlando,LAX,Los Angeles,10:06,,,15:05,,,1,Weather,0,0,0,0,0
+FL100891,2024-11-22,2024,11,Friday,NK,Spirit Airlines,4833,JFK,New York,MCO,Orlando,18:23,18:44,21.0,20:15,19:53,-22.0,0,Not Cancelled,0,0,0,89,0
+FL100892,2024-11-23,2024,11,Saturday,AS,Alaska Airlines,7955,BOS,Boston,JFK,New York,12:31,12:16,-15.0,15:11,14:54,-17.0,0,Not Cancelled,0,0,0,0,0
+FL100893,2024-11-23,2024,11,Saturday,AA,American Airlines,1470,LAX,Los Angeles,ATL,Atlanta,07:15,07:30,15.0,08:35,09:01,26.0,0,Not Cancelled,0,0,0,0,0
+FL100894,2024-11-23,2024,11,Saturday,AA,American Airlines,9859,DEN,Denver,ATL,Atlanta,10:50,10:58,8.0,14:58,15:10,12.0,0,Not Cancelled,0,0,0,0,0
+FL100895,2024-11-24,2024,11,Sunday,AS,Alaska Airlines,4785,SFO,San Francisco,LAX,Los Angeles,14:41,14:43,2.0,18:54,19:00,6.0,0,Not Cancelled,38,0,0,0,0
+FL100896,2024-11-24,2024,11,Sunday,AA,American Airlines,2606,BOS,Boston,ORD,Chicago,19:22,19:35,13.0,23:49,23:51,2.0,0,Not Cancelled,0,0,0,0,0
+FL100897,2024-11-24,2024,11,Sunday,WN,Southwest Airlines,3692,JFK,New York,MCO,Orlando,05:22,,,07:44,,,1,National Air System,0,0,0,0,0
+FL100898,2024-11-25,2024,11,Monday,NK,Spirit Airlines,8429,ATL,Atlanta,SFO,San Francisco,22:14,22:26,12.0,00:52,01:00,8.0,0,Not Cancelled,0,0,0,34,0
+FL100899,2024-11-26,2024,11,Tuesday,WN,Southwest Airlines,7128,ORD,Chicago,SEA,Seattle,16:41,17:01,20.0,21:55,22:10,15.0,0,Not Cancelled,0,0,29,78,0
+FL100900,2024-11-26,2024,11,Tuesday,UA,United Airlines,1803,BOS,Boston,JFK,New York,20:45,20:38,-7.0,01:29,01:37,8.0,0,Not Cancelled,0,0,81,0,0
+FL100901,2024-11-27,2024,11,Wednesday,UA,United Airlines,9901,JFK,New York,ORD,Chicago,21:44,21:29,-15.0,23:08,23:11,3.0,0,Not Cancelled,0,0,0,0,0
+FL100902,2024-11-27,2024,11,Wednesday,AA,American Airlines,1395,BOS,Boston,JFK,New York,07:45,09:05,80.0,11:56,12:36,40.0,0,Not Cancelled,69,0,0,0,0
+FL100903,2024-11-28,2024,11,Thursday,F9,Frontier Airlines,2825,JFK,New York,SFO,San Francisco,06:41,06:39,-2.0,11:23,11:41,18.0,0,Not Cancelled,0,73,0,0,0
+FL100904,2024-11-28,2024,11,Thursday,DL,Delta Air Lines,7318,ATL,Atlanta,SEA,Seattle,18:58,19:02,4.0,22:35,22:33,-2.0,0,Not Cancelled,0,71,0,0,0
+FL100905,2024-11-29,2024,11,Friday,AA,American Airlines,5343,MCO,Orlando,DFW,Dallas/Fort Worth,08:22,08:07,-15.0,12:20,11:55,-25.0,0,Not Cancelled,0,17,0,0,0
+FL100906,2024-11-30,2024,11,Saturday,DL,Delta Air Lines,4513,SEA,Seattle,JFK,New York,07:39,07:44,5.0,08:54,09:08,14.0,0,Not Cancelled,0,0,0,46,0
+FL100907,2024-11-30,2024,11,Saturday,F9,Frontier Airlines,9269,SEA,Seattle,DEN,Denver,13:25,13:18,-7.0,14:47,14:44,-3.0,0,Not Cancelled,0,0,0,0,0
+FL100908,2024-12-01,2024,12,Sunday,AA,American Airlines,7959,BOS,Boston,SEA,Seattle,21:26,21:22,-4.0,22:49,22:56,7.0,0,Not Cancelled,0,55,0,0,0
+FL100909,2024-12-01,2024,12,Sunday,AS,Alaska Airlines,9624,DFW,Dallas/Fort Worth,MCO,Orlando,19:19,,,21:14,,,1,Weather,0,0,0,0,0
+FL100910,2024-12-01,2024,12,Sunday,B6,JetBlue Airways,2897,BOS,Boston,JFK,New York,14:19,14:41,22.0,19:46,20:36,50.0,0,Not Cancelled,0,0,0,0,0
+FL100911,2024-12-02,2024,12,Monday,AS,Alaska Airlines,8520,DEN,Denver,BOS,Boston,08:32,08:47,15.0,12:28,12:49,21.0,0,Not Cancelled,0,38,0,0,0
+FL100912,2024-12-02,2024,12,Monday,F9,Frontier Airlines,2210,BOS,Boston,LAX,Los Angeles,11:03,10:48,-15.0,15:37,15:20,-17.0,0,Not Cancelled,0,0,0,86,0
+FL100913,2024-12-02,2024,12,Monday,AS,Alaska Airlines,8077,DFW,Dallas/Fort Worth,ATL,Atlanta,17:23,18:08,45.0,19:53,20:16,23.0,0,Not Cancelled,0,0,0,59,0
+FL100914,2024-12-02,2024,12,Monday,F9,Frontier Airlines,5532,JFK,New York,SFO,San Francisco,07:49,07:35,-14.0,13:03,13:12,9.0,0,Not Cancelled,96,0,0,0,0
+FL100915,2024-12-03,2024,12,Tuesday,AA,American Airlines,6018,SEA,Seattle,SFO,San Francisco,14:26,15:10,44.0,16:31,16:37,6.0,0,Not Cancelled,0,0,0,33,0
+FL100916,2024-12-03,2024,12,Tuesday,AS,Alaska Airlines,1241,ATL,Atlanta,DFW,Dallas/Fort Worth,05:12,05:38,26.0,10:17,11:07,50.0,0,Not Cancelled,0,0,0,0,0
+FL100917,2024-12-03,2024,12,Tuesday,WN,Southwest Airlines,8803,ATL,Atlanta,DFW,Dallas/Fort Worth,10:51,11:10,19.0,12:13,12:19,6.0,0,Not Cancelled,0,0,0,0,0
+FL100918,2024-12-03,2024,12,Tuesday,WN,Southwest Airlines,2859,MCO,Orlando,DEN,Denver,09:27,09:12,-15.0,10:47,11:07,20.0,0,Not Cancelled,0,0,0,0,0
+FL100919,2024-12-04,2024,12,Wednesday,NK,Spirit Airlines,6020,ATL,Atlanta,MCO,Orlando,17:15,17:32,17.0,18:50,19:04,14.0,0,Not Cancelled,0,0,0,0,0
+FL100920,2024-12-04,2024,12,Wednesday,F9,Frontier Airlines,1745,SFO,San Francisco,LAX,Los Angeles,21:27,21:31,4.0,02:03,02:33,30.0,0,Not Cancelled,0,0,0,0,0
+FL100921,2024-12-04,2024,12,Wednesday,B6,JetBlue Airways,9265,BOS,Boston,MCO,Orlando,07:38,07:50,12.0,09:58,09:56,-2.0,0,Not Cancelled,0,0,0,0,0
+FL100922,2024-12-04,2024,12,Wednesday,UA,United Airlines,3268,SFO,San Francisco,MCO,Orlando,19:21,19:21,0.0,22:31,22:33,2.0,0,Not Cancelled,0,0,0,74,0
+FL100923,2024-12-05,2024,12,Thursday,UA,United Airlines,7650,LAX,Los Angeles,JFK,New York,16:48,16:33,-15.0,20:03,20:08,5.0,0,Not Cancelled,0,0,0,22,0
+FL100924,2024-12-05,2024,12,Thursday,UA,United Airlines,7677,LAX,Los Angeles,SEA,Seattle,22:27,23:00,33.0,03:03,03:33,30.0,0,Not Cancelled,0,0,0,0,0
+FL100925,2024-12-05,2024,12,Thursday,UA,United Airlines,5547,SFO,San Francisco,DEN,Denver,21:24,21:28,4.0,00:07,00:30,23.0,0,Not Cancelled,0,0,0,0,0
+FL100926,2024-12-05,2024,12,Thursday,UA,United Airlines,1295,JFK,New York,ATL,Atlanta,06:48,06:42,-6.0,08:04,07:54,-10.0,0,Not Cancelled,0,0,0,0,0
+FL100927,2024-12-05,2024,12,Thursday,AA,American Airlines,2870,JFK,New York,ORD,Chicago,18:22,18:16,-6.0,21:15,21:13,-2.0,0,Not Cancelled,0,0,0,0,0
+FL100928,2024-12-06,2024,12,Friday,AA,American Airlines,6156,DFW,Dallas/Fort Worth,SFO,San Francisco,15:39,15:55,16.0,18:07,18:40,33.0,0,Not Cancelled,0,0,0,0,0
+FL100929,2024-12-06,2024,12,Friday,B6,JetBlue Airways,5404,SFO,San Francisco,DFW,Dallas/Fort Worth,07:02,06:52,-10.0,11:23,11:08,-15.0,0,Not Cancelled,91,0,0,0,0
+FL100930,2024-12-07,2024,12,Saturday,UA,United Airlines,5888,SEA,Seattle,DFW,Dallas/Fort Worth,09:37,09:22,-15.0,14:03,14:01,-2.0,0,Not Cancelled,0,0,0,0,0
+FL100931,2024-12-07,2024,12,Saturday,NK,Spirit Airlines,2568,SEA,Seattle,ATL,Atlanta,21:41,22:04,23.0,23:19,23:36,17.0,0,Not Cancelled,0,0,0,0,0
+FL100932,2024-12-07,2024,12,Saturday,WN,Southwest Airlines,5426,ATL,Atlanta,SEA,Seattle,14:46,15:03,17.0,19:23,19:42,19.0,0,Not Cancelled,0,0,0,0,0
+FL100933,2024-12-08,2024,12,Sunday,AA,American Airlines,944,SEA,Seattle,BOS,Boston,11:05,11:07,2.0,12:37,12:42,5.0,0,Not Cancelled,0,0,0,0,0
+FL100934,2024-12-08,2024,12,Sunday,AA,American Airlines,4893,SEA,Seattle,MCO,Orlando,10:46,10:31,-15.0,14:39,14:15,-24.0,0,Not Cancelled,0,0,0,0,0
+FL100935,2024-12-08,2024,12,Sunday,DL,Delta Air Lines,1004,DFW,Dallas/Fort Worth,LAX,Los Angeles,20:04,20:08,4.0,22:58,22:58,0.0,0,Not Cancelled,0,0,0,0,0
+FL100936,2024-12-08,2024,12,Sunday,F9,Frontier Airlines,6671,MCO,Orlando,JFK,New York,10:06,09:51,-15.0,12:37,12:32,-5.0,0,Not Cancelled,0,0,0,0,0
+FL100937,2024-12-08,2024,12,Sunday,DL,Delta Air Lines,5710,JFK,New York,BOS,Boston,07:51,07:36,-15.0,11:09,10:57,-12.0,0,Not Cancelled,0,0,0,84,0
+FL100938,2024-12-09,2024,12,Monday,UA,United Airlines,8532,LAX,Los Angeles,SFO,San Francisco,15:19,15:07,-12.0,17:53,18:14,21.0,0,Not Cancelled,71,0,0,0,0
+FL100939,2024-12-09,2024,12,Monday,NK,Spirit Airlines,4673,SEA,Seattle,DEN,Denver,22:51,23:24,33.0,03:28,04:14,46.0,0,Not Cancelled,0,0,0,0,0
+FL100940,2024-12-09,2024,12,Monday,F9,Frontier Airlines,1704,JFK,New York,ORD,Chicago,08:17,08:23,6.0,13:38,13:48,10.0,0,Not Cancelled,0,0,54,0,0
+FL100941,2024-12-10,2024,12,Tuesday,DL,Delta Air Lines,2428,JFK,New York,SEA,Seattle,09:35,,,14:18,,,1,Airline/Carrier,0,0,0,0,0
+FL100942,2024-12-10,2024,12,Tuesday,AA,American Airlines,8159,ORD,Chicago,JFK,New York,13:26,14:20,54.0,16:32,16:47,15.0,0,Not Cancelled,0,0,0,0,0
+FL100943,2024-12-12,2024,12,Thursday,AA,American Airlines,9585,BOS,Boston,SEA,Seattle,08:35,08:50,15.0,11:58,12:45,47.0,0,Not Cancelled,89,0,0,0,0
+FL100944,2024-12-12,2024,12,Thursday,AA,American Airlines,708,BOS,Boston,SEA,Seattle,16:42,16:57,15.0,19:51,19:49,-2.0,0,Not Cancelled,0,0,0,61,0
+FL100945,2024-12-12,2024,12,Thursday,DL,Delta Air Lines,6795,DFW,Dallas/Fort Worth,ATL,Atlanta,09:33,09:26,-7.0,14:10,14:10,0.0,0,Not Cancelled,0,0,0,0,0
+FL100946,2024-12-12,2024,12,Thursday,WN,Southwest Airlines,4872,SEA,Seattle,SFO,San Francisco,07:18,07:09,-9.0,10:53,10:56,3.0,0,Not Cancelled,0,0,0,0,0
+FL100947,2024-12-13,2024,12,Friday,NK,Spirit Airlines,2652,ATL,Atlanta,LAX,Los Angeles,09:42,09:27,-15.0,12:56,12:44,-12.0,0,Not Cancelled,0,0,0,0,0
+FL100948,2024-12-13,2024,12,Friday,WN,Southwest Airlines,5162,ORD,Chicago,JFK,New York,21:45,22:13,28.0,00:44,00:46,2.0,0,Not Cancelled,40,0,0,0,0
+FL100949,2024-12-13,2024,12,Friday,WN,Southwest Airlines,9363,BOS,Boston,DEN,Denver,21:49,22:05,16.0,00:39,00:42,3.0,0,Not Cancelled,0,0,0,37,0
+FL100950,2024-12-13,2024,12,Friday,DL,Delta Air Lines,2055,DFW,Dallas/Fort Worth,LAX,Los Angeles,14:06,14:04,-2.0,17:41,17:33,-8.0,0,Not Cancelled,54,0,40,0,0
+FL100951,2024-12-14,2024,12,Saturday,AS,Alaska Airlines,8386,ORD,Chicago,DEN,Denver,12:12,12:10,-2.0,16:22,16:12,-10.0,0,Not Cancelled,0,0,8,0,0
+FL100952,2024-12-14,2024,12,Saturday,WN,Southwest Airlines,987,DEN,Denver,ATL,Atlanta,19:45,20:08,23.0,22:50,23:24,34.0,0,Not Cancelled,0,0,68,0,0
+FL100953,2024-12-14,2024,12,Saturday,AS,Alaska Airlines,7233,SEA,Seattle,MCO,Orlando,08:29,08:14,-15.0,13:09,13:00,-9.0,0,Not Cancelled,0,26,0,0,0
+FL100954,2024-12-15,2024,12,Sunday,F9,Frontier Airlines,841,LAX,Los Angeles,DFW,Dallas/Fort Worth,16:46,16:47,1.0,21:31,21:25,-6.0,0,Not Cancelled,0,21,0,0,0
+FL100955,2024-12-15,2024,12,Sunday,DL,Delta Air Lines,700,JFK,New York,ORD,Chicago,17:14,16:59,-15.0,20:18,20:10,-8.0,0,Not Cancelled,0,0,0,0,0
+FL100956,2024-12-16,2024,12,Monday,AA,American Airlines,468,BOS,Boston,DFW,Dallas/Fort Worth,17:46,18:36,50.0,22:52,23:41,49.0,0,Not Cancelled,0,0,0,0,0
+FL100957,2024-12-16,2024,12,Monday,DL,Delta Air Lines,8066,JFK,New York,DFW,Dallas/Fort Worth,08:55,09:18,23.0,10:54,11:12,18.0,0,Not Cancelled,0,0,0,0,0
+FL100958,2024-12-17,2024,12,Tuesday,UA,United Airlines,5777,SEA,Seattle,ORD,Chicago,17:53,17:38,-15.0,23:05,23:11,6.0,0,Not Cancelled,0,0,0,0,0
+FL100959,2024-12-17,2024,12,Tuesday,F9,Frontier Airlines,6933,ATL,Atlanta,BOS,Boston,16:00,15:45,-15.0,18:29,18:04,-25.0,0,Not Cancelled,38,0,0,0,0
+FL100960,2024-12-17,2024,12,Tuesday,UA,United Airlines,1639,DEN,Denver,BOS,Boston,20:45,,,00:23,,,1,Airline/Carrier,0,0,0,0,0
+FL100961,2024-12-17,2024,12,Tuesday,B6,JetBlue Airways,9221,BOS,Boston,ORD,Chicago,08:08,08:08,0.0,10:35,10:37,2.0,0,Not Cancelled,0,0,0,0,0
+FL100962,2024-12-17,2024,12,Tuesday,WN,Southwest Airlines,8105,MCO,Orlando,LAX,Los Angeles,16:02,15:47,-15.0,19:09,18:57,-12.0,0,Not Cancelled,0,0,0,0,0
+FL100963,2024-12-17,2024,12,Tuesday,AA,American Airlines,4936,SFO,San Francisco,BOS,Boston,19:56,20:50,54.0,22:37,23:08,31.0,0,Not Cancelled,0,0,0,0,0
+FL100964,2024-12-18,2024,12,Wednesday,DL,Delta Air Lines,8998,ORD,Chicago,DEN,Denver,10:00,10:10,10.0,14:14,14:04,-10.0,0,Not Cancelled,0,0,0,0,0
+FL100965,2024-12-18,2024,12,Wednesday,WN,Southwest Airlines,1515,DFW,Dallas/Fort Worth,BOS,Boston,18:23,18:39,16.0,19:58,19:42,-16.0,0,Not Cancelled,0,0,0,0,0
+FL100966,2024-12-18,2024,12,Wednesday,WN,Southwest Airlines,2994,MCO,Orlando,ATL,Atlanta,06:47,06:35,-12.0,11:35,11:17,-18.0,0,Not Cancelled,0,0,0,76,0
+FL100967,2024-12-18,2024,12,Wednesday,UA,United Airlines,579,SEA,Seattle,DEN,Denver,17:55,18:18,23.0,23:00,23:32,32.0,0,Not Cancelled,0,14,0,20,0
+FL100968,2024-12-18,2024,12,Wednesday,DL,Delta Air Lines,1728,DEN,Denver,LAX,Los Angeles,15:54,15:47,-7.0,19:32,19:15,-17.0,0,Not Cancelled,0,0,0,5,0
+FL100969,2024-12-19,2024,12,Thursday,B6,JetBlue Airways,8429,JFK,New York,ATL,Atlanta,08:27,08:31,4.0,12:01,11:40,-21.0,0,Not Cancelled,0,0,0,0,0
+FL100970,2024-12-19,2024,12,Thursday,AA,American Airlines,4154,SFO,San Francisco,MCO,Orlando,06:11,06:33,22.0,10:24,10:24,0.0,0,Not Cancelled,0,0,0,0,0
+FL100971,2024-12-20,2024,12,Friday,NK,Spirit Airlines,6488,LAX,Los Angeles,MCO,Orlando,18:25,18:10,-15.0,20:30,20:15,-15.0,0,Not Cancelled,0,0,0,0,0
+FL100972,2024-12-20,2024,12,Friday,AA,American Airlines,8826,BOS,Boston,ORD,Chicago,09:20,10:05,45.0,13:46,14:21,35.0,0,Not Cancelled,0,0,0,9,0
+FL100973,2024-12-20,2024,12,Friday,AA,American Airlines,7663,DFW,Dallas/Fort Worth,MCO,Orlando,13:57,14:08,11.0,16:07,16:15,8.0,0,Not Cancelled,0,0,11,0,0
+FL100974,2024-12-20,2024,12,Friday,UA,United Airlines,4057,DEN,Denver,SEA,Seattle,06:05,06:42,37.0,10:12,11:04,52.0,0,Not Cancelled,0,76,0,0,0
+FL100975,2024-12-20,2024,12,Friday,UA,United Airlines,3547,ATL,Atlanta,MCO,Orlando,22:20,22:05,-15.0,00:52,01:04,12.0,0,Not Cancelled,0,0,73,0,0
+FL100976,2024-12-20,2024,12,Friday,UA,United Airlines,1172,SFO,San Francisco,MCO,Orlando,14:52,14:37,-15.0,19:17,19:41,24.0,0,Not Cancelled,0,0,79,0,0
+FL100977,2024-12-21,2024,12,Saturday,UA,United Airlines,8312,SFO,San Francisco,JFK,New York,21:46,21:31,-15.0,02:22,01:57,-25.0,0,Not Cancelled,15,0,0,0,0
+FL100978,2024-12-21,2024,12,Saturday,F9,Frontier Airlines,9847,BOS,Boston,ATL,Atlanta,07:53,08:14,21.0,10:01,10:01,0.0,0,Not Cancelled,0,0,0,39,43
+FL100979,2024-12-21,2024,12,Saturday,UA,United Airlines,5051,JFK,New York,BOS,Boston,08:42,08:50,8.0,12:34,12:54,20.0,0,Not Cancelled,0,0,0,0,0
+FL100980,2024-12-22,2024,12,Sunday,UA,United Airlines,5046,DFW,Dallas/Fort Worth,SFO,San Francisco,15:59,15:54,-5.0,19:21,19:13,-8.0,0,Not Cancelled,0,0,0,0,0
+FL100981,2024-12-22,2024,12,Sunday,UA,United Airlines,8498,LAX,Los Angeles,BOS,Boston,15:52,15:37,-15.0,18:21,18:28,7.0,0,Not Cancelled,0,0,0,0,0
+FL100982,2024-12-22,2024,12,Sunday,AA,American Airlines,3489,ATL,Atlanta,BOS,Boston,19:14,18:59,-15.0,22:59,22:51,-8.0,0,Not Cancelled,0,0,0,0,0
+FL100983,2024-12-23,2024,12,Monday,WN,Southwest Airlines,4124,SFO,San Francisco,DFW,Dallas/Fort Worth,21:42,21:46,4.0,03:10,03:40,30.0,0,Not Cancelled,0,0,0,0,0
+FL100984,2024-12-24,2024,12,Tuesday,DL,Delta Air Lines,8945,SFO,San Francisco,ORD,Chicago,19:47,19:38,-9.0,21:02,21:16,14.0,0,Not Cancelled,0,71,0,0,0
+FL100985,2024-12-24,2024,12,Tuesday,WN,Southwest Airlines,3855,MCO,Orlando,DFW,Dallas/Fort Worth,07:31,07:20,-11.0,12:50,13:00,10.0,0,Not Cancelled,0,0,0,0,0
+FL100986,2024-12-24,2024,12,Tuesday,AA,American Airlines,9280,ORD,Chicago,ATL,Atlanta,10:34,11:18,44.0,15:27,15:53,26.0,0,Not Cancelled,0,9,0,0,0
+FL100987,2024-12-24,2024,12,Tuesday,F9,Frontier Airlines,1697,ORD,Chicago,BOS,Boston,21:26,,,00:55,,,1,National Air System,0,0,0,0,0
+FL100988,2024-12-25,2024,12,Wednesday,UA,United Airlines,5017,ATL,Atlanta,BOS,Boston,14:52,15:28,36.0,18:42,19:08,26.0,0,Not Cancelled,0,0,22,0,0
+FL100989,2024-12-26,2024,12,Thursday,NK,Spirit Airlines,4947,LAX,Los Angeles,BOS,Boston,20:36,20:36,0.0,23:25,23:03,-22.0,0,Not Cancelled,0,0,0,0,0
+FL100990,2024-12-27,2024,12,Friday,UA,United Airlines,3136,LAX,Los Angeles,MCO,Orlando,15:08,15:20,12.0,16:55,17:27,32.0,0,Not Cancelled,0,0,0,0,0
+FL100991,2024-12-28,2024,12,Saturday,AA,American Airlines,9633,SEA,Seattle,JFK,New York,05:53,05:59,6.0,09:33,09:50,17.0,0,Not Cancelled,0,0,0,63,0
+FL100992,2024-12-28,2024,12,Saturday,AS,Alaska Airlines,4877,SEA,Seattle,LAX,Los Angeles,13:30,13:15,-15.0,18:13,17:57,-16.0,0,Not Cancelled,0,0,0,0,0
+FL100993,2024-12-29,2024,12,Sunday,WN,Southwest Airlines,8801,DFW,Dallas/Fort Worth,BOS,Boston,19:50,20:29,39.0,22:03,22:53,50.0,0,Not Cancelled,0,0,0,0,0
+FL100994,2024-12-29,2024,12,Sunday,B6,JetBlue Airways,2270,DEN,Denver,JFK,New York,16:47,16:55,8.0,21:04,21:03,-1.0,0,Not Cancelled,0,0,0,0,0
+FL100995,2024-12-30,2024,12,Monday,UA,United Airlines,3554,JFK,New York,SFO,San Francisco,07:23,07:47,24.0,11:48,11:38,-10.0,0,Not Cancelled,0,0,0,0,0
+FL100996,2024-12-30,2024,12,Monday,WN,Southwest Airlines,4834,ORD,Chicago,DFW,Dallas/Fort Worth,08:46,08:33,-13.0,13:14,13:24,10.0,0,Not Cancelled,0,0,0,0,0
+FL100997,2024-12-30,2024,12,Monday,AS,Alaska Airlines,5682,ATL,Atlanta,SEA,Seattle,20:22,20:19,-3.0,23:03,22:43,-20.0,0,Not Cancelled,0,0,0,0,0
+FL100998,2024-12-30,2024,12,Monday,WN,Southwest Airlines,2371,MCO,Orlando,SEA,Seattle,22:37,22:22,-15.0,01:31,01:22,-9.0,0,Not Cancelled,0,0,0,77,0
+FL100999,2024-12-31,2024,12,Tuesday,DL,Delta Air Lines,3199,SEA,Seattle,SFO,San Francisco,18:33,19:05,32.0,21:34,22:00,26.0,0,Not Cancelled,0,0,0,22,0
+FL101000,2024-12-31,2024,12,Tuesday,WN,Southwest Airlines,6259,JFK,New York,LAX,Los Angeles,06:45,06:57,12.0,11:37,11:54,17.0,0,Not Cancelled,0,0,0,0,0
